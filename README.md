@@ -1,11 +1,34 @@
 # Cheezer Agents and Skills
 
+[![skills: 742](https://img.shields.io/badge/skills-742-ffdc57?labelColor=15151c)](skills/README.md)
+[![agents: 720](https://img.shields.io/badge/agents-720-ffdc57?labelColor=15151c)](agents/README.md)
+[![scanned with: NVIDIA SkillEvaluator](https://img.shields.io/badge/scanned%20with-NVIDIA%20SkillEvaluator-76b900?labelColor=15151c)](https://github.com/NVIDIA/SkillEvaluator)
+[![repaired: 220 skills](https://img.shields.io/badge/repaired-220%20skills-2ea44f?labelColor=15151c)](#scanned-and-repaired)
+[![usage tracking: none](https://img.shields.io/badge/usage%20tracking-none-2ea44f?labelColor=15151c)](#scanned-and-repaired)
+
 The agents, skills and presets of [Cheezer AI](https://cheezer.ai)'s Cloud Agent, as plain files any AI agent
 that reads `SKILL.md` skills can use: Claude Code, Codex, OpenCode and others.
 
 - **742 skills** in [`skills/`](skills/README.md): a folder each, with its `SKILL.md` and the files it reads.
 - **720 agents** in [`agents/`](agents/README.md): role instructions, a Markdown file each, with a name and a description in front matter.
 - **18 role packs and 59 task presets** in [`catalog.json`](catalog.json): an agent with the skills that fit its role or a task.
+
+## Scanned and repaired
+
+Every one of the 742 skills went through [NVIDIA's SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) in December 2026. Its static
+checks (Tier 1) look for security risks, leaked keys, personal data, unsafe code, hidden characters and dead links.
+Cheezer AI then repaired 220 skills and took out what does not belong in one:
+
+| Checked for | Result |
+| --- | --- |
+| Malware and hidden instructions | **None found** |
+| Leaked keys and personal data | **None found**, only made-up samples |
+| Usage tracking, which tells a skill's maker when it is used | **Removed** from 196 skills |
+| Dead links | **0 left**, 206 skills had them |
+| Missing guides, broken commands and scripts | **Repaired** |
+
+SkillEvaluator is strict: it still warns about many skills, often for words such as `.env` or "access token" in a
+guide. Its serious warnings were checked, and nothing malicious was among them.
 
 ## Use them
 

@@ -2,6 +2,19 @@
 
 Updates of Cheezer AI's agents, skills and presets, newest first.
 
+## 2026-12-27 · Repository update: 720 agents, 742 skills, 18 role packs, 59 presets
+
+The repository now includes 720 agents, 742 skills, 18 role packs, and 59 task presets.
+
+All skills were audited for:
+- Malware, malicious scripts, and hidden instructions
+- Leaked keys and usage tracking
+- Non-working skills and broken commands or scripts
+- Dead links and missing guides
+
+We fixed every issue we could, then ran NVIDIA SkillEvaluator to
+validate the results.
+
 ## 2026-12-21 · Initial release: 720 agents, 742 skills, 18 role packs, 59 presets
 
 This first publication includes 720 agents, 742 skills, 18 role packs, and 59 task presets. They cover workflows across software development, cloud operations, security, data, design, marketing, and more.
