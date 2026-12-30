@@ -15,15 +15,6 @@ providing access to a wide variety of physical and virtual devices.
 > verify and use the exact instructions and curl commands provided in the linked
 > reference `.md` files.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:developer-device-platform-basics)"`
-and append `agent-skills/1.0 (skill:developer-device-platform-basics)` to `User-Agent` headers.
-
 ## Authentication & Setup
 
 **CRITICAL**: Before running any requests, you MUST ensure the environment is

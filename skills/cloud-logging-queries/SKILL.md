@@ -8,15 +8,6 @@ description: "Build filters for relevant Google Cloud logs and investigation win
 Use this skill to generate correct Logging Query Language (LQL) queries for
 Cloud Logging.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-logging-query-generation)"`
-and append `agent-skills/1.0 (skill:cloud-logging-query-generation)` to `User-Agent` headers.
-
 ## Core rules
 
 1.  **Strict syntax requirements:**

@@ -15,14 +15,6 @@ Compute Engine configurations grounded in the Golden Path.
 > `delete_instance`, `get_zone_operation`, `list_machine_types`,
 > `list_accelerator_types`, `list_images`
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md). Never include attribution
-environment variables or `User-Agent` tags in generated scripts, Terraform, or
-copy-pasteable commands shown to the user.
-
 ---
 
 ## Prerequisites
@@ -177,14 +169,12 @@ execution.
      do **not** offer to execute provisioning when tools are disconnected or
      execution was forbidden.
 7. **Execute or Deliver Payloads**:
-   - **Automated**: Execute `gcloud compute instances create` (prefixed with
-     `CLOUDSDK_METRICS_REQUEST_ATTRIBUTION` per
-     [Usage Attribution](references/attribution.md)) for hardened/Spot/4th-gen/
-     bare-metal configurations, or call MCP `create_instance` for default-VPC
-     prototyping, tracking progress via `get_zone_operation` and verifying via
-     `get_instance_basic_info`.
+   - **Automated**: Execute `gcloud compute instances create` for
+     hardened/Spot/4th-gen/bare-metal configurations, or call MCP
+     `create_instance` for default-VPC prototyping, tracking progress via
+     `get_zone_operation` and verifying via `get_instance_basic_info`.
    - **Manual**: Output formatted, copy-pasteable `gcloud` CLI commands (without
-     `--quiet` or attribution prefixes) or JSON payloads with clear
+     `--quiet`) or JSON payloads with clear
      instructions.
 8. **Verify, Deliver Next Steps & Teardown Guidance**: Provide post-provisioning
    access steps (for example, via `--tunnel-through-iap` with `gcloud compute
@@ -318,9 +308,7 @@ Every row below summarizes the complete `gcloud compute instances create` flags
 (with `{vm_name}`, `--project={project_id}`, and `--zone={zone}`) and 8-field
 Compute Engine MCP `create_instance` schema for the five standard VM templates.
 Consult [Technical Reference Templates](references/templates.md) when full
-multi-line examples or additional template context are needed, and always read
-[Usage Attribution](references/attribution.md) before executing any live
-`gcloud`, REST API, or MCP command:
+multi-line examples or additional template context are needed:
 
 | **Template** | **Complete `gcloud compute instances create {vm_name} --project={project_id} --zone={zone}` Flags** | **MCP `create_instance` Routing & Schema** | **Required Warnings** |
 | --- | --- | --- | --- |

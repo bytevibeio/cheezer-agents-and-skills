@@ -1,0 +1,310 @@
+{
+  "skill_name": "sui-object-model",
+  "source_constraint": "All expected outputs and expectations are grounded exclusively in docs.sui.io and move-book.com. Graders should flag any claims sourced from third-party blogs, tutorials, or unofficial documentation.",
+  "evals": [
+    {
+      "id": "object-model-basics",
+      "prompt": "What is the Sui Object Model and how do objects work on Sui?",
+      "expected_output": "A comprehensive explanation of Sui's object-centric storage model covering object structure (ID, version, owner, digest), how objects differ from account-based blockchains, and how transactions interact with objects.",
+      "expectations": [
+        "The response explains that every resource, asset, and piece of data onchain is an object with a globally unique ID",
+        "The response describes the four components of an object: unique ID, version number, owner field, and transaction digest",
+        "The response explains that an object's version number increases each time a transaction modifies the object",
+        "The response contrasts Sui's object model with account-based blockchains like Ethereum where state lives in shared mappings inside contracts",
+        "The response explains that transactions consume objects as inputs and produce modified versions as outputs"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/sui-architecture/object-model",
+        "https://docs.sui.io/develop/objects/"
+      ]
+    },
+    {
+      "id": "object-model-ownership-types",
+      "prompt": "What are the different types of object ownership on Sui? When should I use a shared object vs an owned object?",
+      "expected_output": "An explanation of all ownership types with practical guidance on when to choose each, including consensus implications.",
+      "expectations": [
+        "The response describes address-owned objects and states that they are referenced at a fixed version that consensus does not assign",
+        "The response describes shared objects and states that consensus orders (sequences) the transactions that use them",
+        "The response describes immutable (frozen) objects as permanent and unchangeable, so any number of transactions can use them at the same time without contention",
+        "The response describes wrapped objects as nested inside another object and not directly accessible by ID",
+        "The response provides guidance: use owned objects for single-user operations, shared objects when multiple users need access",
+        "The response explains that once an object is shared, it cannot be converted back to address-owned"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/object-ownership/",
+        "https://docs.sui.io/develop/sui-architecture/consensus"
+      ]
+    },
+    {
+      "id": "object-model-share-object-and-frontend-access",
+      "prompt": "How do I share an object on Sui? Can I access a shared object from the frontend just by knowing its object ID?",
+      "expected_output": "An explanation of how to create shared objects and how frontends interact with them using the object ID.",
+      "expectations": [
+        "The response explains that transfer::share_object() or transfer::public_share_object() makes an object shared",
+        "The response clarifies that public_share_object requires the store ability while share_object does not",
+        "The response answers that knowing the shared object's ID is enough to use it as an input in a transaction built from the frontend",
+        "The response explains that anyone on the network can access shared objects",
+        "The response mentions that care must be taken to implement access control on shared objects if needed"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/object-ownership/",
+        "https://docs.sui.io/develop/objects/transfers/"
+      ]
+    },
+    {
+      "id": "object-model-abilities",
+      "prompt": "What do the key, store, copy, and drop abilities do in Sui Move? What happens if my object has key but not store?",
+      "expected_output": "A complete explanation of all four abilities with specific focus on how store affects transfer permissions.",
+      "expectations": [
+        "The response explains that key makes a struct a Sui object and requires id: UID as the first field",
+        "The response explains that store allows the object to be stored inside other objects and enables public_transfer from any module",
+        "The response explicitly states that without store, only the defining module can transfer the object",
+        "The response explains that copy lets a value be duplicated and drop lets it be silently discarded",
+        "Does NOT suggest that an object (a struct with key) can have copy or drop; UID has only store, so key structs cannot",
+        "The response explains that objects with key alone enable custom transfer logic enforced by the defining module"
+      ],
+      "sources": [
+        "https://move-book.com/move-basics/abilities-introduction.html",
+        "https://docs.sui.io/develop/objects/transfers/custom-rules"
+      ]
+    },
+    {
+      "id": "object-model-dynamic-fields-vs-object-fields",
+      "prompt": "What is the difference between dynamic fields and dynamic object fields? When should I use each?",
+      "expected_output": "A clear comparison of both dynamic field types with practical guidance on visibility, querying, and use cases.",
+      "expectations": [
+        "The response explains that dynamic_field accepts any value with store, and that an object stored this way is wrapped, so explorers and wallets cannot look it up by its ID",
+        "The response explains that dynamic_object_field stores objects (key + store), and the child retains its own ID and is visible to explorers and wallets",
+        "The response provides guidance: use dynamic_object_field when the child should be independently queryable by ID"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/dynamic-fields",
+        "https://move-book.com/programmability/dynamic-fields.html",
+        "https://move-book.com/programmability/dynamic-object-fields.html"
+      ]
+    },
+    {
+      "id": "object-model-heterogeneous-inventory",
+      "prompt": "My player NFT needs an inventory that can hold any arbitrary Sui object — Swords, Shields, Potions, anything. How should I model this?",
+      "expected_output": "A recommendation to use ObjectBag for heterogeneous object storage, with a code pattern for add/remove operations.",
+      "expectations": [
+        "The response recommends a heterogeneous store for objects: ObjectBag (or Bag), or dynamic object fields on the NFT's UID",
+        "The response explains that the stored items must be objects with key + store",
+        "The response shows or describes how items are added to and removed from the inventory, for example keyed by each item's object ID",
+        "The response explains that with ObjectBag or dynamic object fields, stored items stay accessible at their own IDs to explorers and wallets"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/dynamic-fields",
+        "https://move-book.com/programmability/collections.html"
+      ]
+    },
+    {
+      "id": "object-model-table-vs-vecmap-vs-bag",
+      "prompt": "When should I use Table vs VecMap vs Bag in Sui Move? What are the performance tradeoffs?",
+      "expected_output": "A comparison of collection types with clear guidance on size limits, lookup cost, and type constraints.",
+      "expectations": [
+        "The response explains that Table has O(1) lookup via dynamic fields and is the default for large or unbounded collections",
+        "The response explains that VecMap lookups are O(n) and that VecMap suits only small, bounded collections",
+        "The response explains that Bag allows heterogeneous key-value types while Table requires homogeneous types",
+        "The response explains that Table/Bag entries each cost a separate storage operation while VecMap/VecSet are stored inline"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/dynamic-fields",
+        "https://move-book.com/programmability/collections.html"
+      ]
+    },
+    {
+      "id": "object-model-destroy-object",
+      "prompt": "How do I destroy an object in Sui Move? What if it doesn't have the drop ability?",
+      "expected_output": "An explanation of the unpacking pattern for destroying objects without drop, including UID deletion.",
+      "expectations": [
+        "The response explains that objects without drop must be explicitly unpacked (destructured)",
+        "The response states that the UID must be deleted using object::delete(id) or id.delete()",
+        "The response explains that every other field must also be disposed of: dropped if it has drop, otherwise unpacked, destroyed (for example with destroy_empty), transferred, or stored",
+        "The response includes a code example that unpacks the object and deletes its UID (id.delete() or object::delete(id))",
+        "The response warns about dynamic fields: deleting an object with dynamic fields still defined renders them inaccessible"
+      ],
+      "sources": [
+        "https://move-book.com/storage/uid-and-id.html",
+        "https://move-book.com/move-basics/struct.html"
+      ]
+    },
+    {
+      "id": "object-model-hot-potato",
+      "prompt": "Explain the hot potato pattern in Sui Move. Why would I use it?",
+      "expected_output": "An explanation of the hot potato pattern as a struct with no abilities that enforces multi-step transaction workflows.",
+      "expectations": [
+        "The response defines a hot potato as a struct with no abilities (no key, store, copy, or drop)",
+        "The response explains that the hot potato must be consumed by a later call in the same transaction (PTB), or the transaction fails",
+        "The response provides a use case: enforcing borrow-and-return workflows, multi-step processes, or forced callbacks"
+      ],
+      "sources": [
+        "https://move-book.com/programmability/hot-potato-pattern.html",
+        "https://docs.sui.io/develop/objects/transfers/"
+      ]
+    },
+    {
+      "id": "object-model-transfer-vs-public-transfer",
+      "prompt": "How does transfer work on Sui? What is the difference between transfer::transfer and transfer::public_transfer?",
+      "expected_output": "An explanation of the two transfer tiers: module-restricted (no store required) and public (store required).",
+      "expectations": [
+        "The response explains that transfer::transfer can only be called from the module that defines the object's type",
+        "The response explains that transfer::public_transfer can be called from any module but requires the object to have the store ability",
+        "The response explains that the same public_ vs module-only distinction applies to share and freeze functions",
+        "The response mentions that this design enables custom transfer rules for objects without store"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/transfers/custom-rules",
+        "https://move-book.com/storage/storage-functions"
+      ]
+    },
+    {
+      "id": "object-model-transfer-to-object",
+      "prompt": "How do I transfer an object to another object on Sui? What is Receiving<T>?",
+      "expected_output": "An explanation of transfer-to-object mechanics including the Receiving type and receive/public_receive functions.",
+      "expectations": [
+        "The response explains that objects can be transferred to other object IDs just like they are transferred to addresses",
+        "The response describes Receiving<T> as a handle (ticket) for a specific object sent to the parent, which is passed to transfer::receive or transfer::public_receive to get the object",
+        "The response explains that transfer::receive requires being in the child's defining module, while transfer::public_receive works for any object with key + store",
+        "The response states that receiving requires mutable access to the parent's UID",
+        "The response mentions that Receiving<T> has only the drop ability, so receiving is optional — you can ignore sent objects"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/transfers/transfer-to-object"
+      ]
+    },
+    {
+      "id": "object-model-soulbound",
+      "prompt": "I want to make an NFT that cannot be transferred by the holder. How do I make a soulbound object on Sui?",
+      "expected_output": "An explanation of how to create non-transferable objects by omitting store and not exposing transfer functions.",
+      "expectations": [
+        "The response explains that an object with key but without store can only be transferred by its defining module",
+        "The response states that to make it fully non-transferable, simply do not expose any transfer function in the module",
+        "Its soulbound design does NOT add store to the object"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/transfers/custom-rules",
+        "https://docs.sui.io/develop/objects/transfers/transfer-to-object"
+      ]
+    },
+    {
+      "id": "object-model-capability-pattern",
+      "prompt": "What is the capability pattern in Sui Move? How do AdminCap and TreasuryCap work?",
+      "expected_output": "An explanation of capability objects as permission tokens, typically created in init and guarding privileged functions.",
+      "expectations": [
+        "The response explains that a capability (cap) is an object that grants permission to perform an action",
+        "The response states that caps are typically created in the module's init function and transferred to the publisher",
+        "The response shows or describes the pattern: the cap is passed as a reference parameter to gated functions",
+        "The response explains that TreasuryCap<T> lets its holder mint and burn coins of type T"
+      ],
+      "sources": [
+        "https://move-book.com/programmability/capability.html",
+        "https://docs.sui.io/develop/objects/transfers/custom-rules"
+      ]
+    },
+    {
+      "id": "object-model-lend-cap-temporarily",
+      "prompt": "I have a cap stored inside an object. How can I temporarily give it to a caller to use in a PTB and make sure they return it?",
+      "expected_output": "An explanation of the borrow pattern using sui::borrow module or a hot potato receipt to enforce return.",
+      "expectations": [
+        "The response describes lending the cap together with a hot potato receipt that a return call must consume in the same PTB (for example sui::borrow: Referent, borrow and put_back)",
+        "The response explains that the hot potato receipt cannot be stored or dropped, forcing the caller to return the cap in the same PTB",
+        "Its lending pattern does NOT simply transfer the cap (which would give permanent access)"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/transfers/simulating-refs",
+        "https://move-book.com/programmability/hot-potato-pattern.html"
+      ]
+    },
+    {
+      "id": "object-model-versioning",
+      "prompt": "How does object versioning work on Sui? What happens to the version when I modify a shared object?",
+      "expected_output": "An explanation of Lamport timestamp versioning and how version numbers are computed across transaction inputs.",
+      "expectations": [
+        "The response explains that versions use Lamport timestamps: new version = 1 + max(version of all input objects)",
+        "The response explains that only the most recent version is accessible to active transactions",
+        "The response distinguishes owned-object versioning (fixed versions supplied by the transaction) from consensus-assigned versioning (shared and party objects)"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/versioning"
+      ]
+    },
+    {
+      "id": "object-model-wrapped-objects",
+      "prompt": "What are wrapped objects on Sui? If I wrap an object that has a UID, can I still access it directly by its ID?",
+      "expected_output": "An explanation of wrapping behavior and the accessibility constraints while an object is wrapped.",
+      "expectations": [
+        "The response explains that a wrapped object is stored as a field inside another object",
+        "The response clearly states that while wrapped, the object is NOT directly accessible by its ID, even if it has a UID",
+        "The response states that when unwrapped, the object regains direct access and retains its original ID",
+        "The response mentions that wrapping requires the child to have the store ability"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/object-ownership/",
+        "https://docs.sui.io/develop/objects/versioning"
+      ]
+    },
+    {
+      "id": "object-model-parallel-execution",
+      "prompt": "How does parallel execution work on Sui? Why do owned objects skip consensus but shared objects don't?",
+      "expected_output": "An explanation that every transaction is sequenced by consensus, with owned objects referenced at fixed versions and shared objects given consensus-assigned versions.",
+      "expectations": [
+        "The response explains that transactions on owned objects still go through consensus, and that conflicting uses of the same owned version are resolved by consensus order",
+        "The response explains that consensus assigns shared objects' versions and orders conflicting transactions from different senders",
+        "The response explains that transactions whose input objects do not overlap can execute in parallel",
+        "The response mentions the shared object access mode optimization: read-only access (immutable reference) allows parallel scheduling"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/sui-architecture/consensus",
+        "https://docs.sui.io/develop/objects/versioning"
+      ]
+    },
+    {
+      "id": "object-model-derived-objects",
+      "prompt": "What are derived objects in Sui? How are they different from dynamic fields?",
+      "expected_output": "An explanation of derived objects with deterministic IDs, and a comparison to dynamic fields covering parallelism and ownership.",
+      "expectations": [
+        "The response explains that derived objects have deterministic IDs computed from a parent ID and a key",
+        "The response explains that the ID can be predicted before the object is created using derived_object::derive_address",
+        "The response states that derived objects are independently owned, unlike dynamic fields which are always owned by the parent",
+        "The response explains that derived objects enable parallel access because they are not sequenced through the parent",
+        "The response notes that assets can be sent to a derived address before the object exists"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/derived-objects"
+      ]
+    },
+    {
+      "id": "object-model-display",
+      "prompt": "What is Object Display in Sui? How do I set up display templates so wallets and explorers show my NFT correctly?",
+      "expected_output": "An explanation of the Display standard with template syntax, creation through sui::display_registry (with the Publisher or an internal::Permit<T>), and common properties.",
+      "expectations": [
+        "The response explains that Object Display defines how objects render in wallets, explorers, and apps",
+        "The response describes the {field_name} template syntax for interpolating struct fields into display values",
+        "The response creates the Display with sui::display_registry, using new_with_publisher (with the Publisher) or new (with internal::Permit<T>)",
+        "The response lists common display properties: name, description, image_url",
+        "Its Display creation code does NOT use the legacy V1 sui::display module (display::new and new_with_fields now abort with ENoLongerSupported)"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/display/",
+        "https://move-book.com/programmability/display.html"
+      ]
+    },
+    {
+      "id": "object-model-vote-registry-collection",
+      "prompt": "I'm building a governance system where users can vote. The registry of votes needs to support up to 100,000 voters. Should I use Table, VecMap, or something else? What are the scalability limits?",
+      "expected_output": "A recommendation to use Table for large-scale storage with guidance on scalability and why VecMap would fail at this scale.",
+      "expectations": [
+        "The response recommends Table (not VecMap) for 100,000 entries",
+        "The response explains that VecMap has O(n) lookup and would be extremely slow at 100,000 entries",
+        "The response explains that Table uses dynamic fields with O(1) lookup and scales to large collections",
+        "The response mentions that each Table entry is a separate storage operation, so gas cost scales linearly with entries accessed per transaction",
+        "The response mentions the maximum Move object size (250 × 1024 = 256,000 bytes, quoted as 250 KB or 256 KB) as a hard limit on inline storage such as VecMap"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/objects/dynamic-fields",
+        "https://move-book.com/programmability/collections.html"
+      ]
+    }
+  ]
+}

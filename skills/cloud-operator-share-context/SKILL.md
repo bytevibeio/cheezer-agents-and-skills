@@ -16,12 +16,6 @@ that fails, never guess; stop if the project has no organization). Use that
 skill's `agentId` and secrets rules, including asking before using their
 default gcloud project. Save the project and its organization once a call works.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## One fact
 
 If the user runs this skill with a fact, asks to save one GCP fact, or picks

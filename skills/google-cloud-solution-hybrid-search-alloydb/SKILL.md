@@ -11,12 +11,6 @@ vector search indexing, faceted metadata filtering, semantic reranking, recall
 evaluation, in-database AI validation, database abstraction layers, and
 serverless application hosting.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview of the workflow
 
 The workflow consists of the following phases:

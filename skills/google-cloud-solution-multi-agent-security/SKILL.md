@@ -5,12 +5,6 @@ description: "Designs, deploys, and secures Google Cloud Agent Gateway solutions
 
 # Agent Gateway multi-agent security
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Critical Enforcement Rules & Rationale
 
 *   **Gcloud Release Tracks**: Always use the exact release tracks specified in

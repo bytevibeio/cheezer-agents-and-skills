@@ -9,12 +9,6 @@ This skill guides agents through the workflow to design and implement a
 tailored multi-product solution in the cloud for a given workload, use case, or
 requirement.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Workflow
 
 The solution design and implementation workflow consists of the following

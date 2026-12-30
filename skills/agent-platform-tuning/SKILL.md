@@ -5,19 +5,6 @@ description: "Agent Platform Model Tuning. Use when you need to fine-tune open m
 
 # Agent Platform Model Tuning
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you MUST
-read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with `CLOUDSDK_METRICS_REQUEST_ATTRIBUTION` and append the
-attribution suffix to `User-Agent` headers:
-
-```text
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:agent-platform-tuning)"
-User-Agent: <existing_user_agent> agent-skills/1.0 (skill:agent-platform-tuning)
-```
-
 ## Overview
 
 This skill provides procedural knowledge for fine-tuning Large Language Models
@@ -429,13 +416,15 @@ environment: they would downgrade packages other tools may share.
 ```bash
 python3 scripts/prepare_dataset.py \
     --input my_data.jsonl \
-    --format <messages|messages_gemini> \
+    --format <messages|prompt> \
     --validate_only
 ```
 
-*(Use `--format messages` for open models and `--format messages_gemini` for
-Gemini models.)* - Refer to [Data Preparation Guide](references/data_prep.md)
-for required schemas.
+*(The script checks and converts data for open models only.)* - Refer to
+[Data Preparation Guide](references/data_prep.md) for required schemas. Gemini
+models need a different schema with `contents` and an optional
+`systemInstruction`: see
+[Prepare supervised fine-tuning data for Gemini models](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/supervised-tuning/prepare-data).
 
 ### 1.2 Upload
 
@@ -644,7 +633,7 @@ python3 scripts/tune_open_model.py \
 ```
 
 *(Run `scripts/tune_open_model.py`, which maps `--tuning_mode` (`FULL` /
-`PEFT_ADAPTER`) to `types.TuningMode`, sets adapter sizes and labels, and passes
+`PEFT_ADAPTER`) to `types.TuningMode`, sets adapter sizes, and passes
 `output_uri` into `CreateTuningJobConfig(output_uri=...)`.)*
 
 This script is open model only, and `--location` falls back to `global` if

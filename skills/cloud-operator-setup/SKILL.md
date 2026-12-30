@@ -13,12 +13,6 @@ tell the user it isn't connected, help them sign in with Application Default
 Credentials (`gcloud auth application-default login`), and stop until they
 reconnect.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Steps
 
 Each user has one personal operator agent in each Google Cloud organization

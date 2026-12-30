@@ -8,12 +8,6 @@ description: "Integrates Gemini models on Gemini platform (formerly Gemini Enter
 > [!IMPORTANT]
 > **Gemini platform** was formerly named **Gemini Enterprise Agent Platform** and **Vertex AI**.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Core Directives & Prerequisites
 
 - **Unified Gen AI SDK ONLY**: Python `google-genai` (`pip install "google-genai>=2.33.0,<3"`), TS/JS `@google/genai` (`npm install @google/genai`), Go `google.golang.org/genai` (`go get google.golang.org/genai`), Java `com.google.genai:google-genai:2.6.0`, C# `Google.GenAI` (`dotnet add package Google.GenAI`).

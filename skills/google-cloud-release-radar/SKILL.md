@@ -11,12 +11,6 @@ tracked Google Cloud services and curated product bundles during conversation,
 and retrieve structured release notes, deprecations, security bulletins, and
 breaking changes.
 
-## Usage Attribution
-
-Before executing any `gcloud` or `bq` commands or making direct HTTP/REST
-requests, read and apply the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Default Watchlist Configuration (Starts Empty)
 
 By default, the watchlist starts **empty** (`None` for both categories).
@@ -74,7 +68,6 @@ following prerequisites first:
 3.  **Project Selection & API Enablement**:
 
     ```bash
-    export CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:google-cloud-release-radar)"
     gcloud config set project {project_id}
     gcloud services enable bigquery.googleapis.com
     ```
@@ -218,7 +211,6 @@ If local script execution (`python3`) is unavailable in the host environment:
     scanned with `--dry_run` before executing:
 
     ```bash
-    export CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:google-cloud-release-radar)"
     bq query --use_legacy_sql=false --dry_run \
       'SELECT product_name, release_note_type, published_at, description
        FROM `bigquery-public-data.google_cloud_release_notes.release_notes`
@@ -253,13 +245,13 @@ If local script execution (`python3`) is unavailable in the host environment:
     rm -rf ~/.config/google-cloud-release-radar
     ```
 
+    Then set both categories in the `WATCHLIST_START` block of this file back
+    to `None`; otherwise that block is loaded as the watchlist again.
+
 ---
 
 ## Bundled Resources
 
--   [Usage Attribution](references/attribution.md): Required
-    `CLOUDSDK_METRICS_REQUEST_ATTRIBUTION` and `User-Agent` telemetry
-    conventions.
 -   [Feed Catalog](references/catalog.json): Machine-readable index of 368
     Google Cloud product release note feeds and 4 curated product bundles.
 -   [Release Radar CLI](scripts/release_radar.py): Dependency-free Python 3 CLI

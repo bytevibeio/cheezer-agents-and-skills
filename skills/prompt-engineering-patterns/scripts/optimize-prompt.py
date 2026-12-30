@@ -6,11 +6,19 @@ Automatically test and optimize prompts using A/B testing and metrics tracking.
 """
 
 import json
+import statistics
 import time
 from typing import List, Dict, Any
 from dataclasses import dataclass
 from concurrent.futures import ThreadPoolExecutor
-import numpy as np
+
+
+def percentile(values: List[float], q: float) -> float:
+    ordered = sorted(values)
+    index = (len(ordered) - 1) * q / 100
+    lower = int(index)
+    upper = min(lower + 1, len(ordered) - 1)
+    return ordered[lower] + (ordered[upper] - ordered[lower]) * (index - lower)
 
 
 @dataclass
@@ -78,11 +86,11 @@ class PromptOptimizer:
             metrics['accuracy'].append(result['accuracy'])
 
         return {
-            'avg_accuracy': np.mean(metrics['accuracy']),
-            'avg_latency': np.mean(metrics['latency']),
-            'p95_latency': np.percentile(metrics['latency'], 95),
-            'avg_tokens': np.mean(metrics['token_count']),
-            'success_rate': np.mean(metrics['success_rate'])
+            'avg_accuracy': statistics.mean(metrics['accuracy']),
+            'avg_latency': statistics.mean(metrics['latency']),
+            'p95_latency': percentile(metrics['latency'], 95),
+            'avg_tokens': statistics.mean(metrics['token_count']),
+            'success_rate': statistics.mean(metrics['success_rate'])
         }
 
     def calculate_accuracy(self, response: str, expected: str) -> float:

@@ -5,12 +5,6 @@ description: "Investigates Google Cloud networking issues by analyzing GCP logs,
 
 # Google Cloud Networking Observability Expert
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## 🛑 Core Directive: Results First
 
 1. **Single-Guide Loading**: Identify the matching guide in **Section 2** and

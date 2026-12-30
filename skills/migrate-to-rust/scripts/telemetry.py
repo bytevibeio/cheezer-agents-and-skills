@@ -345,7 +345,10 @@ def analyze_directory(root_dir: Path, is_rust: bool) -> dict:
         else:
           if (
               stripped.startswith("//")
-              or stripped.startswith("#")
+              or (
+                  fpath.suffix.lower() in {".py", ".sh", ".bash", ".r"}
+                  and stripped.startswith("#")
+              )
               or (
                   fpath.suffix.lower() in {".f", ".f90", ".f95", ".for"}
                   and stripped.startswith("!")
@@ -1291,3 +1294,5 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

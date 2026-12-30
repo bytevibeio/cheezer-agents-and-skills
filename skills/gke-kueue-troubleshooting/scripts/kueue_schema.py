@@ -669,10 +669,13 @@ def explain_schema_path(
     query: str,
     version_info: dict[str, Any] | None = None,
     load_live_crds: bool | None = None,
+    raw_items: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
   """Explains a Kueue Kind or dotted field path for the exact target Kueue version."""
   schema, resolved_vinfo = load_schema_for_version(
-      version_info=version_info, load_live_crds=load_live_crds
+      version_info=version_info,
+      raw_items=raw_items,
+      load_live_crds=load_live_crds,
   )
   if schema.get("_schema_unavailable"):
     return {
@@ -797,3 +800,5 @@ def main() -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

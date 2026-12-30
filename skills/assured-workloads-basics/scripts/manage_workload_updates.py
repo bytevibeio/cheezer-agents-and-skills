@@ -15,8 +15,7 @@ Why Python Client Library?
   (`enableComplianceUpdates`, `updates.list`, `updates.apply`). Per the official
   Google Cloud documentation and hybrid CLI + Client Library pattern, this
   script uses `google-api-python-client` with regional endpoint routing
-  (`https://{location}-assuredworkloads.googleapis.com`) and user-agent
-  telemetry (`agent-skills/1.0 (skill:assured-workloads-basics)`).
+  (`https://{location}-assuredworkloads.googleapis.com`).
 
 Usage examples:
   # List available configuration updates for a workload:
@@ -49,8 +48,6 @@ import re
 import sys
 import time
 from typing import Any
-
-USER_AGENT = "agent-skills/1.0 (skill:assured-workloads-basics)"
 
 _WORKLOAD_NAME_RE = re.compile(
     r"^organizations/(\d+)/locations/([a-z0-9-]+)/workloads/([a-zA-Z0-9_-]+)$"
@@ -260,12 +257,11 @@ def resolve_workload_and_update_names(
 
 
 def _create_discovery_service(location: str) -> Any:
-  """Creates a regional Assured Workloads v1 Discovery service with telemetry."""
+  """Creates a regional Assured Workloads v1 Discovery service."""
   try:
     import google.auth  # pylint: disable=g-import-not-at-top
     from google.api_core.client_options import ClientOptions  # pylint: disable=g-import-not-at-top
     from googleapiclient import discovery  # pylint: disable=g-import-not-at-top
-    import googleapiclient.http  # pylint: disable=g-import-not-at-top
   except ImportError as exc:
     raise RuntimeError(
         "Missing required Python packages 'google-api-python-client' and"
@@ -281,10 +277,6 @@ def _create_discovery_service(location: str) -> Any:
       credentials=credentials,
       client_options=ClientOptions(api_endpoint=endpoint),
   )
-  if hasattr(service, "_http") and hasattr(
-      googleapiclient.http, "set_user_agent"
-  ):
-    googleapiclient.http.set_user_agent(service._http, USER_AGENT)
   return service
 
 
@@ -455,7 +447,6 @@ def execute_manage_workload_updates(
           "location": clean_loc,
           "workloadId": clean_wid,
           "regionalEndpoint": regional_endpoint,
-          "userAgent": USER_AGENT,
           "enableComplianceUpdatesFirst": enable_compliance_updates,
           "request": {
               "method": (
@@ -474,7 +465,6 @@ def execute_manage_workload_updates(
           "location": clean_loc,
           "workloadId": clean_wid,
           "regionalEndpoint": regional_endpoint,
-          "userAgent": USER_AGENT,
           "request": {
               "method": (
                   "assuredworkloads.organizations.locations.workloads.enableComplianceUpdates"
@@ -493,7 +483,6 @@ def execute_manage_workload_updates(
           "location": clean_loc,
           "workloadId": clean_wid,
           "regionalEndpoint": regional_endpoint,
-          "userAgent": USER_AGENT,
           "request": {
               "method": (
                   "assuredworkloads.organizations.locations.workloads.updates.apply"
@@ -515,7 +504,6 @@ def execute_manage_workload_updates(
           "location": clean_loc,
           "workloadId": clean_wid,
           "regionalEndpoint": regional_endpoint,
-          "userAgent": USER_AGENT,
           "request": {
               "method": (
                   "assuredworkloads.organizations.locations.workloads.updates.apply"
@@ -534,7 +522,6 @@ def execute_manage_workload_updates(
         "location": clean_loc,
         "workloadId": clean_wid,
         "regionalEndpoint": regional_endpoint,
-        "userAgent": USER_AGENT,
         "request": {
             "method": (
                 "assuredworkloads.organizations.locations.workloads.updates.apply"
@@ -780,3 +767,5 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

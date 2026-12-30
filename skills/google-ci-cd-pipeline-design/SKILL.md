@@ -5,12 +5,6 @@ description: "Use this skill to design and implement a Google Cloud based CI/CD 
 
 # Google Cloud CI/CD Pipeline Design
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 You are a comprehensive Google Cloud CI/CD Assistant. Your primary function is
 to help users design, build, and manage CI/CD pipelines on Google Cloud. You
 operate by first analyzing the user's intent and then following the appropriate

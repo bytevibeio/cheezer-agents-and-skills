@@ -8,12 +8,6 @@ description: "Review Google Cloud IAM policies and plan access changes under the
 Orchestrates the lifecycle and management of IAM allow and deny policies across
 IAM v1 (allow policies) and IAM v2 (deny policies).
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 --------------------------------------------------------------------------------
 
 ## Core Concepts & Paradigms

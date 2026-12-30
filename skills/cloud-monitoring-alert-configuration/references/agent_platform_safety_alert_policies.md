@@ -9,10 +9,10 @@ positives, or hallucinations.
 -   [Verify Prerequisites](#verify-prerequisites): Lines 17-71
     -   [Retrieve the Trace Scope Observability Analytics Table](#retrieve-the-trace-scope-observability-analytics-table): Lines 19-25
     -   [Link the BigQuery Dataset](#link-the-bigquery-dataset): Lines 26-71
--   [Follow Critical Rules](#follow-critical-rules): Lines 72-194
-    -   [Configure High Model Armor Safety Policy Trigger Rate](#configure-high-model-armor-safety-policy-trigger-rate): Lines 81-194
--   [Run Tooling Scripts](#run-tooling-scripts): Lines 195-202
--   [Validate and Finalize](#validate-and-finalize): Lines 203-209
+-   [Follow Critical Rules](#follow-critical-rules): Lines 72-190
+    -   [Configure High Model Armor Safety Policy Trigger Rate](#configure-high-model-armor-safety-policy-trigger-rate): Lines 81-190
+-   [Run Tooling Scripts](#run-tooling-scripts): Lines 191-198
+-   [Validate and Finalize](#validate-and-finalize): Lines 199-205
 
 ## Verify Prerequisites
 
@@ -179,10 +179,6 @@ resource "google_monitoring_alert_policy" "high_model_armor_safety_policy_trigge
       }
     }
   }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
-  }
 }
 ```
 
@@ -207,3 +203,5 @@ Where:
     trace scopes and linked datasets. If no table is found, verify whether a
     linked BigQuery dataset exists as described in
     [Verify Prerequisites](#verify-prerequisites).
+
+<!-- Changed by Cheezer AI. -->

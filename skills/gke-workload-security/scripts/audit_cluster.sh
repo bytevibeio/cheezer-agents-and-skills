@@ -18,19 +18,19 @@ echo "---------------------------------------------------"
 CLUSTER_JSON=$(gcloud container clusters describe "${CLUSTER_NAME}" --region "${REGION}" --project "${PROJECT_ID}" --format=json)
 
 # Extract all configurations in one pass for performance
-# Output format: TSV (Tab Separated Values)
+# Output format: pipe-separated values
 VALUES=$(echo "${CLUSTER_JSON}" | jq -r '
   [
-    (.workloadIdentityConfig.workloadPool // "DISABLED"),
+    ((.workloadIdentityConfig.workloadPool // "") | if . == "" then "DISABLED" else . end),
     (.networkPolicy.enabled // "FALSE" | tostring),
     (.networkConfig.datapathProvider // "LEGACY"),
     (.shieldedNodes.enabled // "FALSE" | tostring),
-    (.binaryAuthorization.evaluationMode // "DISABLED"),
+    ((.binaryAuthorization.evaluationMode // "") | if . == "" then "DISABLED" else . end),
     (.privateClusterConfig.enablePrivateNodes // "FALSE" | tostring)
-  ] | @tsv
+  ] | join("|")
 ')
 
-read -r WI_CONFIG NETPOL_ENABLED DATAPATH_PROVIDER SHIELDED_NODES BINAUTH_CONFIG PRIVATE_NODES <<< "${VALUES}"
+IFS='|' read -r WI_CONFIG NETPOL_ENABLED DATAPATH_PROVIDER SHIELDED_NODES BINAUTH_CONFIG PRIVATE_NODES <<< "${VALUES}"
 
 # Check Workload Identity
 if [[ "${WI_CONFIG}" != "DISABLED" ]]; then
@@ -69,3 +69,5 @@ fi
 
 echo "---------------------------------------------------"
 echo "Audit Complete."
+
+# Changed by Cheezer AI.

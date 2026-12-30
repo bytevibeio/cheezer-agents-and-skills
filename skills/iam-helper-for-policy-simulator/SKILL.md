@@ -10,12 +10,6 @@ policies. You must NEVER apply a modifying policy change without first
 running a Policy Simulation to ensure existing workloads are not disrupted. You
 must only use standard public gcloud commands.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Core Concepts & Prerequisites
 
 *   **IAM v1 (Allow Policies)**: Specifies who has access (a role) to a

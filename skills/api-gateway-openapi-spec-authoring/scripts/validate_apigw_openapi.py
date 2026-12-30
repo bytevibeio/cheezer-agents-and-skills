@@ -380,6 +380,13 @@ def _field(config: dict[str, Any], name: str, snake_name: str) -> Any:
   return config[name] if name in config else config.get(snake_name)
 
 
+def _safe_urlparse(url: str) -> parse.ParseResult | None:
+  try:
+    return parse.urlparse(url)
+  except ValueError:
+    return None
+
+
 def _check_url(
     check: _Validation, url: str, label: str, scheme_source: str
 ) -> bool:
@@ -403,8 +410,12 @@ def _check_url(
         _CONTROL_PLANE,
     )
     return False
-  parsed = parse.urlparse(url)
-  if parsed.scheme.lower() not in _URL_SCHEMES or not parsed.hostname:
+  parsed = _safe_urlparse(url)
+  if (
+      parsed is None
+      or parsed.scheme.lower() not in _URL_SCHEMES
+      or not parsed.hostname
+  ):
     check.error(
         f'{label} must be an HTTP or HTTPS URL with a hostname, got "{url}".',
         scheme_source,
@@ -634,8 +645,8 @@ def _check_ref(check: _Validation, location: str, reference: str) -> None:
     return
   if reference.startswith('#'):
     return
-  parsed = parse.urlparse(reference)
-  if parsed.scheme or parsed.netloc:
+  parsed = _safe_urlparse(reference)
+  if parsed is None or parsed.scheme or parsed.netloc:
     check.error(
         f'The $ref "{reference}" at {location} points to a URL. API Gateway'
         ' accepts only local references. Copy the schema into'
@@ -728,8 +739,12 @@ def _server_base_path(check: _Validation, url: Any) -> str:
     return ''
   if not url or url.startswith('/'):
     return url.rstrip('/')
-  parsed = parse.urlparse(url)
-  if parsed.scheme.lower() not in _URL_SCHEMES or not parsed.hostname:
+  parsed = _safe_urlparse(url)
+  if (
+      parsed is None
+      or parsed.scheme.lower() not in _URL_SCHEMES
+      or not parsed.hostname
+  ):
     check.error(
         f'The server url "{url}" must be an HTTPS URL or a relative path'
         ' that starts with "/", such as /v1.'
@@ -874,9 +889,9 @@ def _check_backend_address(
         f'Backend "{name}" is missing a required "address".', _CONTROL_PLANE
     )
     return
-  parsed = parse.urlparse(address)
+  parsed = _safe_urlparse(address)
   protocol = str(config.get('protocol', '')).lower()
-  if protocol == 'h2' and parsed.scheme.lower() == 'http':
+  if protocol == 'h2' and parsed is not None and parsed.scheme.lower() == 'http':
     check.error(
         f'Backend "{name}" sets protocol "h2" with an http:// address. API'
         ' Gateway allows "h2" only for https:// backends.'
@@ -905,9 +920,9 @@ def _check_backend_settings(
 ) -> None:
   """Checks the pathTranslation, protocol, and deadline of one backend."""
   path_translation = _field(config, 'pathTranslation', 'path_translation')
-  if (
-      path_translation is not None
-      and path_translation not in _PATH_TRANSLATIONS
+  if path_translation is not None and (
+      not isinstance(path_translation, str)
+      or path_translation not in _PATH_TRANSLATIONS
   ):
     check.error(
         f'Backend "{name}" has pathTranslation "{path_translation}". Use'
@@ -1655,3 +1670,5 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == '__main__':
   sys.exit(main())
+
+# Changed by Cheezer AI.

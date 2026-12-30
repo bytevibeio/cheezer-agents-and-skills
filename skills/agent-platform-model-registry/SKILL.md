@@ -5,19 +5,6 @@ description: "Agent Platform Model Registry Management. Use when you need to upl
 
 # Agent Platform Model Registry Management
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you MUST
-read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with `CLOUDSDK_METRICS_REQUEST_ATTRIBUTION` and append the
-attribution suffix to `User-Agent` headers:
-
-```text
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:agent-platform-model-registry)"
-User-Agent: <existing_user_agent> agent-skills/1.0 (skill:agent-platform-model-registry)
-```
-
 ## Overview
 
 This skill provides instructions for managing machine learning models in the

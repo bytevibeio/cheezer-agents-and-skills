@@ -66,10 +66,6 @@ def api_get(url: str, token: str) -> Dict[str, Any]:
   """Performs a GET request against the Cloud Monitoring v3 API."""
   headers = {
       "Authorization": f"Bearer {token}",
-      "User-Agent": (
-          "agent-skills/1.0 (skill:cloud-monitoring-alert-configuration;"
-          " script:discover_metric_schema)"
-      ),
   }
   req = urllib.request.Request(url, headers=headers)
   try:
@@ -408,3 +404,5 @@ def main() -> None:
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

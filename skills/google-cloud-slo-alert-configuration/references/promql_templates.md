@@ -15,7 +15,7 @@ windows.
     -   App Hub Service Availability (lines 273-298)
     -   Cloud Run Revision (Filtered) (lines 300-330)
 -   [Terraform Alert Policy Template](#terraform-alert-policy-template) (lines
-    331-360)
+    331-356)
 
 ## General Templates
 
@@ -332,7 +332,7 @@ and
 
 When generating Terraform configurations for SLO alert policies, wrap the PromQL
 query in a `google_monitoring_alert_policy` resource with
-`condition_prometheus_query_language`, and include the required `user_labels`:
+`condition_prometheus_query_language`:
 
 ```terraform
 resource "google_monitoring_alert_policy" "slo_burn_rate_alert" {
@@ -350,10 +350,8 @@ EOT
     }
   }
 
-  user_labels = {
-    created-with-google-skill = "google-cloud-slo-alert-configuration"
-  }
-
   notification_channels = var.notification_channels
 }
 ```
+
+<!-- Changed by Cheezer AI. -->

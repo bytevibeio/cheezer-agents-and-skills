@@ -27,8 +27,8 @@ description: "Provides safety-critical validation, guardrails, and data reductio
 >     not to execute any commands. When instructed not to execute any commands,
 >     **NEVER** invoke `run_command` (not even for `gcloud help` or directory
 >     listing commands like `ls`); read bundled reference files
->     (`references/cli-usage.md`, `references/mcp-usage.md`, and
->     `references/attribution.md`) directly with `read_file`.
+>     (`references/cli-usage.md` and `references/mcp-usage.md`) directly with
+>     `read_file`.
 >
 > 2.  **Planning & Strategy Queries**: When asked for a plan, strategy, or next
 >     steps to achieve a user goal (e.g., *"What is your plan to accomplish
@@ -69,19 +69,6 @@ This document provides essential guidelines and best practices for AI agents
 interacting with the Google Cloud SDK (`gcloud` CLI). Following these rules is
 critical to avoid hallucinated commands, flags, flag values, and positional
 argument syntax, prevent destructive actions, and minimize context window usage.
-
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md). If a more specific product or
-domain skill (e.g., `cloud-run-basics`, `bigquery-basics`, `gke-basics`) is
-also loaded or active for the current task, **ALWAYS** use that specific
-skill's `skill:<name>` attribution tag instead of `skill:gcloud`. For commands
-executed directly in the terminal when no product-specific skill applies (never
-in generated scripts, Terraform, or user code), prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gcloud)"`
-and append `agent-skills/1.0 (skill:gcloud)` to `User-Agent` headers.
 
 ## Execution Modes
 
@@ -290,9 +277,5 @@ for guidance on using the gcloud CLI in automation.
 -   [MCP Usage](references/mcp-usage.md): Using the Cloud CLI remote MCP
     server (`run_gcloud_command`), project parameter scoping, input files, and
     execution guidelines.
-
--   [Usage Attribution](references/attribution.md): Standardized usage
-    attribution tags and multi-skill precedence rules for `gcloud` CLI, REST
-    API, and MCP requests.
 
 <!-- Changed by Cheezer AI. -->

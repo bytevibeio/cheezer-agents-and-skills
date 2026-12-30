@@ -5,12 +5,6 @@ description: "Interactively discovers requirements and designs holistic, multi-p
 
 # Google Cloud solution-architecture workflow
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview of the workflow
 
 The workflow consists of the following phases:

@@ -237,6 +237,7 @@ class LedgerData:
   tool_outputs: list[str] = dataclasses.field(default_factory=list)
   facts: list[dict[str, Any]] = dataclasses.field(default_factory=list)
   detected_kueue_version: dict[str, Any] | None = None
+  bundled_crds: list[dict[str, Any]] = dataclasses.field(default_factory=list)
 
   @classmethod
   def load(cls, ledger_path: str | None) -> "LedgerData":
@@ -251,6 +252,9 @@ class LedgerData:
         tool_outputs=data.get("tool_outputs", []),
         facts=[x for x in data.get("facts", []) if isinstance(x, dict)],
         detected_kueue_version=vinfo if isinstance(vinfo, dict) else None,
+        bundled_crds=[
+            x for x in data.get("bundled_crds", []) if isinstance(x, dict)
+        ],
     )
 
 
@@ -783,3 +787,5 @@ def run_report_gates(ctx: DraftContext) -> dict[str, list[Any]]:
   for gate in REPORT_GATES:
     merged.update(gate(ctx))
   return merged
+
+# Changed by Cheezer AI.

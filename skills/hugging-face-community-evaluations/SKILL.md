@@ -160,7 +160,7 @@ then switch to the **`hugging-face-jobs`** skill and pass it one of these script
 `lighteval` task strings use `suite|task|num_fewshot`:
 - `leaderboard|mmlu|5`
 - `leaderboard|gsm8k|5`
-- `leaderboard|arc_challenge|25`
+- `leaderboard|arc:challenge|25`
 - `lighteval|hellaswag|0`
 
 Multiple `lighteval` tasks can be comma-separated in `--tasks`.

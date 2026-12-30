@@ -9,12 +9,6 @@ The BigQuery Migration Service (BQMS) translates legacy database SQL scripts,
 queries, and schemas into GoogleSQL. This skill coordinates translation
 workflows, Cloud Storage staging, compiler error triage, and YAML configuration.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Before you begin
 
 Before translating queries or schemas, verify the following prerequisites:

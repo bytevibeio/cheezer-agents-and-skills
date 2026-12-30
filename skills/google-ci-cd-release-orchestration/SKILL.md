@@ -5,12 +5,6 @@ description: "Design Cloud Deploy delivery pipelines or manage releases for appl
 
 # Cloud Deploy Pipelines
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview
 
 This skill encompasses the entire lifecycle of Cloud Deploy for a user, from

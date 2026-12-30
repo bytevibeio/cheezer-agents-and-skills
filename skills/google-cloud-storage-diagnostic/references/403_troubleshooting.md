@@ -13,14 +13,14 @@ Cloud Storage on Google Cloud bucket or object. Follow the steps sequentially.
 
 Section                                                                                                                            | Line Range
 :--------------------------------------------------------------------------------------------------------------------------------- | :---------
-[Step 1: Check for Common Edge Cases First](#step-1-check-for-common-edge-cases-first)                                             | Lines 27-99
-[Step 2: Check IAM Bindings (Bucket and Project Level)](#step-2-check-iam-bindings-bucket-and-project-level)                       | Lines 101-169
-[Step 3: Check Legacy ACLs and Uniform Bucket-Level Access (UBLA)](#step-3-check-legacy-acls-and-uniform-bucket-level-access-ubla) | Lines 171-215
-[Step 4: Validate Service Agents](#step-4-validate-service-agents)                                                                 | Lines 217-224
-[Step 5: Check VPC Service Controls (VPC-SC)](#step-5-check-vpc-service-controls-vpc-sc)                                           | Lines 226-243
-[Step 6: Propose Remediation and Re-Verify](#step-6-propose-remediation-and-re-verify)                                             | Lines 245-286
-[Step 7: Check Audit Logs](#step-7-check-audit-logs)                                                                               | Lines 288-329
-[Step 8: Check Advanced Non-IAM Storage Denials](#step-8-check-advanced-non-iam-storage-denials)                                   | Lines 331-475
+[Step 1: Check for Common Edge Cases First](#step-1-check-for-common-edge-cases-first)                                             | Lines 27-96
+[Step 2: Check IAM Bindings (Bucket and Project Level)](#step-2-check-iam-bindings-bucket-and-project-level)                       | Lines 98-163
+[Step 3: Check Legacy ACLs and Uniform Bucket-Level Access (UBLA)](#step-3-check-legacy-acls-and-uniform-bucket-level-access-ubla) | Lines 165-204
+[Step 4: Validate Service Agents](#step-4-validate-service-agents)                                                                 | Lines 206-213
+[Step 5: Check VPC Service Controls (VPC-SC)](#step-5-check-vpc-service-controls-vpc-sc)                                           | Lines 215-231
+[Step 6: Propose Remediation and Re-Verify](#step-6-propose-remediation-and-re-verify)                                             | Lines 233-272
+[Step 7: Check Audit Logs](#step-7-check-audit-logs)                                                                               | Lines 274-314
+[Step 8: Check Advanced Non-IAM Storage Denials](#step-8-check-advanced-non-iam-storage-denials)                                   | Lines 316-452
 
 --------------------------------------------------------------------------------
 
@@ -48,8 +48,7 @@ cases:
     the project's audit log configuration using:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud projects get-iam-policy {project_id} --format="json(auditConfigs)"
+    gcloud projects get-iam-policy {project_id} --format="json(auditConfigs)"
     ```
 
     Advise accessing objects via `gcloud`, API endpoints
@@ -65,8 +64,7 @@ cases:
     and cause 403s on write/delete operations. Check with the following command:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud compute instances describe {instance_name} --zone={zone} --format="json(serviceAccounts)"
+    gcloud compute instances describe {instance_name} --zone={zone} --format="json(serviceAccounts)"
     ```
 
     And if restricted, note that the target VM must be stopped before modifying
@@ -74,8 +72,7 @@ cases:
     explicitly advise updating via:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud compute instances set-service-account INSTANCE --scopes=cloud-platform
+    gcloud compute instances set-service-account INSTANCE --scopes=cloud-platform
     ```
 
     Do not recommend console workarounds.
@@ -104,8 +101,7 @@ Check the IAM policy on the bucket to see if the principal has the required role
 for the operation:
 
 ```bash
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-    gcloud storage buckets get-iam-policy gs://{bucket_name}
+gcloud storage buckets get-iam-policy gs://{bucket_name}
 ```
 
 ### Required Permissions by Operation
@@ -125,8 +121,7 @@ If running `gcloud storage buckets get-iam-policy` returns `403 Permission
 Denied`:
 
 ```bash
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-    gcloud storage buckets get-iam-policy gs://{bucket_name}
+gcloud storage buckets get-iam-policy gs://{bucket_name}
 ```
 
 > [!WARNING]
@@ -160,10 +155,9 @@ CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_
 > view access:
 
 ```bash
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-    gcloud projects get-iam-policy {project_id} \
-        --flatten="bindings[].members" \
-        --filter="bindings.members:{principal_email}"
+gcloud projects get-iam-policy {project_id} \
+    --flatten="bindings[].members" \
+    --filter="bindings.members:{principal_email}"
 ```
 
 --------------------------------------------------------------------------------
@@ -173,18 +167,16 @@ CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_
 Check if Uniform Bucket-Level Access (UBLA) is enabled:
 
 ```bash
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-    gcloud storage buckets describe gs://{bucket_name} --format="value(uniform_bucket_level_access)"
+gcloud storage buckets describe gs://{bucket_name} --format="value(uniform_bucket_level_access)"
 ```
 
 -   **If UBLA is `Enabled=True`:** Object ACLs are completely ignored. All
     access must be evaluated and granted exclusively via IAM. You MUST
-    explicitly recommend running the tagged command to verify if they lack the
+    explicitly recommend running this command to verify if they lack the
     required IAM roles that would substitute for their old ACLs:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud storage buckets get-iam-policy gs://{bucket_name}
+    gcloud storage buckets get-iam-policy gs://{bucket_name}
     ```
 
     Do not suggest modifying object ACLs.
@@ -195,19 +187,16 @@ CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_
     because the default output truncates long ACL lists.
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud storage buckets get-iam-policy gs://{bucket_name}
+    gcloud storage buckets get-iam-policy gs://{bucket_name}
 
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud storage buckets describe gs://{bucket_name} --format="json(acl)"
+    gcloud storage buckets describe gs://{bucket_name} --format="json(acl)"
     ```
 
     (You can also check the specific object if the bucket ACL doesn't explain
-    the denial, using the tagged command:
+    the denial, using this command:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud storage objects describe gs://{bucket_name}/{object_name} --format="json(acl)"
+    gcloud storage objects describe gs://{bucket_name}/{object_name} --format="json(acl)"
     ```
 
     )
@@ -234,10 +223,9 @@ Look for rejections in the VPC-SC audit logs by querying the unique ID provided
 in the error message:
 
 ```bash
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-    gcloud logging read \
-        'protoPayload.metadata."@type"="type.googleapis.com/google.cloud.audit.VpcServiceControlAuditMetadata" AND protoPayload.metadata.vpcServiceControlsUniqueId="UNIQUE_ID_HERE"' \
-        --limit=1 --format=json --project=PROJECT_ID
+gcloud logging read \
+    'protoPayload.metadata."@type"="type.googleapis.com/google.cloud.audit.VpcServiceControlAuditMetadata" AND protoPayload.metadata.vpcServiceControlsUniqueId="UNIQUE_ID_HERE"' \
+    --limit=1 --format=json --project=PROJECT_ID
 ```
 
 --------------------------------------------------------------------------------
@@ -254,16 +242,14 @@ Once the gap is identified, synthesize a response similar to this format:
 
 ```bash
 # Example for a User:
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-    gcloud storage buckets add-iam-policy-binding gs://{bucket_name} \
-        --member="user:alice@example.com" \
-        --role="roles/storage.objectViewer"
+gcloud storage buckets add-iam-policy-binding gs://{bucket_name} \
+    --member="user:alice@example.com" \
+    --role="roles/storage.objectViewer"
 
 # Example for a Service Account:
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-    gcloud storage buckets add-iam-policy-binding gs://{bucket_name} \
-        --member="serviceAccount:service-<project-number>@gcp-sa-storageinsights.iam.gserviceaccount.com" \
-        --role="roles/storage.objectViewer"
+gcloud storage buckets add-iam-policy-binding gs://{bucket_name} \
+    --member="serviceAccount:service-<project-number>@gcp-sa-storageinsights.iam.gserviceaccount.com" \
+    --role="roles/storage.objectViewer"
 ```
 
 > "Do you approve executing this command? [Y/N]"
@@ -293,9 +279,8 @@ or use `gcloud` to review the Cloud Audit Logs for the specific bucket and
 principal.
 
 ```bash
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-    gcloud logging read "resource.type=gcs_bucket AND resource.labels.bucket_name=\"{bucket_name}\" AND protoPayload.authenticationInfo.principalEmail=\"{principal_email}\"" \
-        --project="{project_id}" --limit=10
+gcloud logging read "resource.type=gcs_bucket AND resource.labels.bucket_name=\"{bucket_name}\" AND protoPayload.authenticationInfo.principalEmail=\"{principal_email}\"" \
+    --project="{project_id}" --limit=10
 ```
 
 ### What to do if Audit Logs are Inaccessible, Excluded, or Empty
@@ -342,8 +327,7 @@ parameter will fail with `403 Permission Denied`.
 -   **Diagnostic Command:** Check bucket billing metadata:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud storage buckets describe gs://{bucket_name} --format="default(requester_pays)"
+    gcloud storage buckets describe gs://{bucket_name} --format="default(requester_pays)"
     ```
 
 -   **Remediation:** Explain that the user must pass their billing project
@@ -358,8 +342,7 @@ check if the bucket or object is protected by a Retention Policy or Legal Hold.
 -   **Diagnostic Command:** Check object and bucket retention metadata:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud storage buckets describe gs://{bucket_name} --format="default(retention_policy)"
+    gcloud storage buckets describe gs://{bucket_name} --format="default(retention_policy)"
     ```
 
 -   **Remediation:** Do not run or suggest any remediation commands for
@@ -376,10 +359,8 @@ check active authentication identities:
 -   **Diagnostic Command:** Check active authentication identities:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud auth list
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud config get-value account
+    gcloud auth list
+    gcloud config get-value account
     ```
 
 -   **Remediation:** Instruct the user to re-authenticate via `gcloud auth
@@ -405,10 +386,9 @@ explicit Deny policy exists at the project layer (or higher).
     empty but the 403 error persists):
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud iam policies list \
-            --attachment-point=cloudresourcemanager.googleapis.com/projects/{project_id} \
-            --kind=denypolicies
+    gcloud iam policies list \
+        --attachment-point=cloudresourcemanager.googleapis.com/projects/{project_id} \
+        --kind=denypolicies
     ```
 
 -   **Remediation:** Check the policy returned. Explicitly inform the user that
@@ -428,9 +408,8 @@ bucket's local network filter.
     reason (you will need the target project ID):
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud logging read "resource.type=gcs_bucket AND resource.labels.bucket_name=\"{bucket_name}\" AND protoPayload.authenticationInfo.principalEmail=\"{principal_email}\"" \
-            --project="{project_id}" --limit=5 --format=json
+    gcloud logging read "resource.type=gcs_bucket AND resource.labels.bucket_name=\"{bucket_name}\" AND protoPayload.authenticationInfo.principalEmail=\"{principal_email}\"" \
+        --project="{project_id}" --limit=5 --format=json
     ```
 
     Look for an explicit violation reason in the log payload to confirm the
@@ -465,11 +444,11 @@ bucket's local network filter.
 
     ```bash
     # 1. Fetch the current configuration:
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud storage buckets describe gs://{bucket_name} --format="json(ip_filter_config)" > current_filter.json
+    gcloud storage buckets describe gs://{bucket_name} --format="json(ip_filter_config)" > current_filter.json
 
     # 2. Append TARGET_IP_HERE/32 to the existing allowedIpCidrRanges list in the JSON
     # above (without clearing existing ranges), save it to ALLOWED_IPS.json, and apply:
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud storage buckets update gs://{bucket_name} --ip-filter-file=ALLOWED_IPS.json
+    gcloud storage buckets update gs://{bucket_name} --ip-filter-file=ALLOWED_IPS.json
     ```
+
+<!-- Changed by Cheezer AI. -->

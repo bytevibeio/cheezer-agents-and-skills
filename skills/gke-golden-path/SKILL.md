@@ -13,15 +13,6 @@ specifically, use `gke-cluster-autoscaler` for node autoscaling or
 
 > **MCP Tools:** `get_cluster`, `create_cluster`, `update_cluster`
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-golden-path)"`
-and append `agent-skills/1.0 (skill:gke-golden-path)` to `User-Agent` headers.
-
 ## Rules
 
 1.  **Default to the golden path.** Use golden path values unless the user

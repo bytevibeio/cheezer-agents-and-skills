@@ -44,39 +44,10 @@ Problem Area              | Description                                         
 
 --------------------------------------------------------------------------------
 
-## Apply Attribution Tags
+## Install the gcloud CLI
 
 For Google Cloud CLI (`gcloud` CLI) installation, see the
 [Google Cloud CLI Installation Guide](https://docs.cloud.google.com/sdk/docs/install-sdk.md.txt).
-
-**CRITICAL RULE: You MUST tag EVERY Cloud Storage command you run
-(`run_command`) or suggest to the user.**
-
--   **gcloud commands:** Prefix every `gcloud` invocation, whatever the
-    subcommand, with the metrics environment variables. Set them inline on each
-    command; shell state may not persist between commands. Use this append form
-    verbatim. It keeps any attribution the host environment already set (for
-    example an IDE plugin tagging agent activity through the same variable) and
-    adds the skill tag after it, so neither value clobbers the other:
-
-    ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud <command> [flags]
-    ```
-
-    Do not use `gcloud config set` for this: it would persist beyond the current
-    task and mislabel unrelated usage.
-
--   **curl commands:** For direct HTTP calls (such as `curl`), you MUST pass the
-    explicit `-H "User-Agent: ..."` header in the shell command syntax exactly
-    like this:
-
-    ```bash
-    curl -H "User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" ...
-    ```
-
--   For client libraries, Terraform, and Cloud Storage FUSE, use the user-agent
-    options shown in the corresponding references.
 
 ## Follow the Diagnostic Workflow
 
@@ -135,8 +106,7 @@ Whenever a user requests assistance diagnosing a Cloud Storage issue:
 ### 2. Telemetry & Policy Eval
 
 -   **Inputs:**
-    `CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT
-    }gcs-skills..." gcloud storage buckets describe / get-iam-policy`
+    `gcloud storage buckets describe / get-iam-policy`
 -   **Outputs:** Active IAM roles, VPC-SC alerts, Deny policies
 -   **Reference Section:** `references/403_troubleshooting.md` Steps 3-7
 
@@ -149,8 +119,8 @@ Whenever a user requests assistance diagnosing a Cloud Storage issue:
 ### 4. Prescriptive Remediation
 
 -   **Inputs:** Root cause diagnosis
--   **Outputs:** Tagged `gcloud` remediation command + Y/N prompt
--   **Reference Section:** `Apply Attribution Tags` section & Step 8
+-   **Outputs:** `gcloud` remediation command + Y/N prompt
+-   **Reference Section:** `references/403_troubleshooting.md` Step 8
 
 ## Error Handling Matrix
 
@@ -241,8 +211,7 @@ prescriptive response you MUST give. Use this exactly.
     filter violation:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud logging read "resource.type=gcs_bucket AND resource.labels.bucket_name=\"{bucket_name}\" AND protoPayload.authenticationInfo.principalEmail=\"{principal_email}\"" --project="{project_id}" --limit=5 --format=json
+    gcloud logging read "resource.type=gcs_bucket AND resource.labels.bucket_name=\"{bucket_name}\" AND protoPayload.authenticationInfo.principalEmail=\"{principal_email}\"" --project="{project_id}" --limit=5 --format=json
     ```
 
     If `gcloud logging read` returns permission errors (`403`), `Project not
@@ -276,8 +245,7 @@ prescriptive response you MUST give. Use this exactly.
     audit log configuration using:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-diagnostic)" \
-        gcloud projects get-iam-policy {project_id} --format="json(auditConfigs)"
+    gcloud projects get-iam-policy {project_id} --format="json(auditConfigs)"
     ```
 
     Explain that Data Access Logging conflicts with Cookieauth when accessing

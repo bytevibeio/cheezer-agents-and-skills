@@ -52,7 +52,9 @@ remote_app = client.agent_engines.create(
         "staging_bucket": "gs://{staging_bucket}",
         "requirements": [
             "google-cloud-aiplatform[adk,agent_engines]",
-            "google-adk[mcp]==2.4.0",
+            "google-adk[mcp,a2a,agent-identity]==2.4.0",
         ],
     },
 )
+
+# Changed by Cheezer AI.

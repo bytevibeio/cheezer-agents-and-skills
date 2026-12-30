@@ -48,7 +48,7 @@ automated evaluation suites, AutoCloud, or read-only customer environments).
     `2049` or `111` from `10.128.0.0/20`
 *   **Diagnostic Verdict**: `ETIMEDOUT` due to missing VPC ingress firewall rule
     on TCP port 2049.
-*   **Remediation Command** (must be prefixed with the attribution variable from [Usage Attribution](attribution.md)):
+*   **Remediation Command**:
 
     ```bash
     gcloud compute firewall-rules create allow-prod-vpc-filestore-nfs \
@@ -130,7 +130,7 @@ automated evaluation suites, AutoCloud, or read-only customer environments).
 *   **VPC Firewall Status**: Port 2049 is blocked by missing ingress firewall
     rule on `prod-vpc`.
 *   **Diagnostic Verdict**: `ETIMEDOUT` on TCP port 2049.
-*   **Remediation Command** (must be prefixed with the attribution variable from [Usage Attribution](attribution.md)):
+*   **Remediation Command**:
 
     ```bash
     gcloud compute firewall-rules create allow-data-hub-nfs \
@@ -158,3 +158,5 @@ automated evaluation suites, AutoCloud, or read-only customer environments).
 *   **VPC Firewall Status**: Allowed on TCP port 2049 via `allow-internal-nfs`
 *   **Diagnostic Verdict**: Healthy and reachable; manual diagnostic
     verification commands provided without executing any shell tools.
+
+<!-- Changed by Cheezer AI. -->

@@ -15,15 +15,6 @@ description: "Plan common GKE cluster and workload tasks using Google Cloud conv
 
 Managed Kubernetes platform on Google Cloud. Defaults to Autopilot mode unless Standard is explicitly required.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-basics)"`
-and append `agent-skills/1.0 (skill:gke-basics)` to `User-Agent` headers.
-
 ## Key Selection Rules: Autopilot vs. Standard
 
 * **Default to Autopilot** for almost all workloads.

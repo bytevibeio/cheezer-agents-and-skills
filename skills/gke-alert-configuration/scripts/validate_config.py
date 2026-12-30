@@ -69,8 +69,12 @@ class PromQLLinter:
     if brace_err:
       errors.append(f"Curly braces error: {brace_err}")
 
+    masked_query = re.sub(
+        r'"(?:[^"\\]|\\.)*"', lambda m: " " * len(m.group(0)), query
+    )
+
     # 3. Time window validations (such as [5m], [1w:5m], [3d], [1h])
-    window_matches = re.finditer(r"\[([^\]]+)\]", query)
+    window_matches = re.finditer(r"\[([^\]]+)\]", masked_query)
     for match in window_matches:
       window_str = match.group(1)
       if not re.fullmatch(r"\d+[smhdw](:(\d+[smhdw])?)?", window_str):
@@ -80,7 +84,7 @@ class PromQLLinter:
         )
 
     # 4. Lookback offset range validation (such as offset 1w, offset 1d)
-    offset_matches = re.finditer(r"\boffset\s+(\S+)", query)
+    offset_matches = re.finditer(r"\boffset\s+(\S+)", masked_query)
     for match in offset_matches:
       offset_str = match.group(1)
       if not re.fullmatch(r"\d+[smhdw]", offset_str):
@@ -290,11 +294,12 @@ def validate_plan_file(plan_path):
 
     # Check duplicates
     if signal_type != "unknown":
-      if signal_type not in target_map:
-        target_map[signal_type] = []
-      target_map[signal_type].append(res_name)
+      key = (signal_type, re.sub(r"\s+", "", query))
+      if key not in target_map:
+        target_map[key] = []
+      target_map[key].append(res_name)
 
-  for signal_type, matched_names in target_map.items():
+  for (signal_type, _), matched_names in target_map.items():
     if len(matched_names) > 1:
       duplicates.append({
           "signal_type": signal_type,
@@ -342,13 +347,22 @@ def validate_directory_tf_files(directory, expected_cluster_var=None):
               f"Lint error in '{filename}' -> resource"
               f" '{policy['resource_name']}': {err}"
           )
+        if expected_cluster_var and expected_cluster_var not in query:
+          all_errors.append(
+              f"Cluster variable error in '{filename}' -> resource"
+              f" '{policy['resource_name']}': query must use"
+              f" '{expected_cluster_var}' instead of a hardcoded cluster name."
+          )
 
-      key = policy["signal_type"]
+      key = (
+          policy["signal_type"],
+          tuple(re.sub(r"\s+", "", q) for q in policy["queries"]),
+      )
       if key not in target_map:
         target_map[key] = []
       target_map[key].append(policy)
 
-  for signal_type, matches in target_map.items():
+  for (signal_type, _), matches in target_map.items():
     if len(matches) > 1 and signal_type != "unknown":
       duplicates.append({
           "signal_type": signal_type,
@@ -447,3 +461,5 @@ def main():
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

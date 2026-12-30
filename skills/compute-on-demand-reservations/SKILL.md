@@ -7,10 +7,6 @@ description: "Inspects, verifies, and manages Google Compute Engine (GCE) On-Dem
 
 The `compute-on-demand-reservations` skill inspects and manages active Google Compute Engine (GCE) On-Demand reservations. It determines whether guaranteed capacity is available, calculates consumption, verifies instance targeting policies, and audits cross-project sharing.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you MUST read and follow the instructions in [Usage Attribution](references/attribution.md).
-
 ---
 
 ## Prerequisites, IAM & Billing

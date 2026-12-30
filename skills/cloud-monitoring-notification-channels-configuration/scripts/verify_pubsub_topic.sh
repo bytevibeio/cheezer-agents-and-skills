@@ -7,8 +7,6 @@ set -euo pipefail
 # Allow overriding gcloud for testing
 : "${GCLOUD:=gcloud}"
 
-export CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-monitoring-notification-channels-configuration; script:verify_pubsub_topic)"
-
 # Function to show help
 show_help() {
     echo "Usage: $0 <monitoring_project_id> <topic_name_or_path>"
@@ -71,7 +69,6 @@ check_topic_storage_policy() {
     fi
     if echo "$describe_output" | grep -qE 'enforceInTransit:[[:space:]]*true'; then
         enforce_in_transit="true"
-        has_storage_policy="true"
     fi
 
     echo "${has_storage_policy}:${enforce_in_transit}"
@@ -233,3 +230,5 @@ main() {
 if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
     main "$@"
 fi
+
+# Changed by Cheezer AI.

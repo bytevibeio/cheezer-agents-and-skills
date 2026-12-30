@@ -190,10 +190,9 @@ resource "google_monitoring_alert_policy" "queue_backlog_etd" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    worker                      = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "warning"
+    worker   = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -261,3 +260,5 @@ and
 | **Queue Backlog ETD** | `pubsub.googleapis.com/subscription/num_undelivered_messages` & `pubsub.googleapis.com/subscription/ack_message_count` | **Estimated Time to Drain (ETD)**: Drain time > SLA threshold with `duration = "300s"` retest buffer |
 | **Message Age** | `pubsub.googleapis.com/subscription/oldest_unacked_message_age` | **Threshold Alert**: Message age > SLA limit (e.g., 30m) |
 <!-- mdformat on -->
+
+<!-- Changed by Cheezer AI. -->

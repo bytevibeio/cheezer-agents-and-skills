@@ -1,0 +1,109 @@
+{
+  "skill_name": "sui-publish",
+  "source_constraint": "All expected outputs and expectations are grounded exclusively in docs.sui.io and MystenLabs/sui-stack-hello-world.",
+  "evals": [
+    {
+      "id": "sui-publish-first-publish",
+      "prompt": "How do I publish a Move package for the first time? What do I get back?",
+      "expected_output": "The publish command, prerequisites, and what the transaction returns.",
+      "expectations": [
+        "The response includes the command: sui client publish",
+        "The response mentions confirming the active environment (network) before publishing",
+        "The response mentions that the address needs SUI to pay gas for the publish",
+        "The response explains that publishing returns a unique package ID",
+        "The response explains that an UpgradeCap object is sent to the publisher's address",
+        "The response mentions that object IDs created during init functions appear in the transaction effects",
+        "The response mentions that Published.toml is created or updated automatically"
+      ],
+      "sources": [
+        "https://docs.sui.io/getting-started/onboarding/hello-world"
+      ]
+    },
+    {
+      "id": "sui-publish-fresh-copy-to-devnet",
+      "prompt": "I published to Testnet but now I want to publish a fresh copy to Devnet for development. How do I publish it again to another package ID?",
+      "expected_output": "Instructions for publishing a separate copy on Devnet: switch to the devnet environment and, because Devnet is not a default package environment, publish with `sui client test-publish --build-env testnet`, explaining that each network gives a separate package ID. Adding a devnet entry to `[environments]` in Move.toml is an equally valid alternative; an answer needs only one of the two.",
+      "expectations": [
+        "The response explains that each network gives the package a separate, independent package ID",
+        "The response instructs the user to switch environments: sui client switch --env devnet",
+        "The response explains that Devnet is not a default package environment and gives one working way to publish there: either `sui client test-publish --build-env testnet` or a `devnet` entry under `[environments]` in Move.toml (one is enough)",
+        "Its Devnet publishing steps do NOT include deleting Published.toml or its Testnet entry"
+      ],
+      "sources": [
+        "https://docs.sui.io/getting-started/onboarding/hello-world",
+        "https://docs.sui.io/develop/publish-upgrade-packages/"
+      ]
+    },
+    {
+      "id": "sui-publish-upgrade-contract",
+      "prompt": "How do I upgrade a published Move contract on Sui? What's the process?",
+      "expected_output": "The full upgrade workflow including UpgradeCap, policies, and the CLI command.",
+      "expectations": [
+        "The response explains that published packages are immutable but can be upgraded by publishing a new version",
+        "The response mentions the UpgradeCap as the object that controls upgrade authority",
+        "The response includes the `sui client upgrade` command",
+        "The response describes the upgrade policies: compatible (may also change existing function implementations), additive (may add new functions, types or modules and change dependencies, but existing functions cannot change) and dependency-only (only dependencies can change)"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/publish-upgrade-packages/upgrade"
+      ]
+    },
+    {
+      "id": "sui-publish-debug-failing-dry-run",
+      "prompt": "My dry run is failing on a transaction. What should I check to debug it?",
+      "expected_output": "A checklist of common dry run failure causes and debugging steps.",
+      "expectations": [
+        "The response mentions checking that all object IDs are correct and exist on the target network",
+        "The response mentions checking that the sender has sufficient gas",
+        "The response mentions checking that function arguments match the expected types",
+        "The response mentions checking that the active environment matches the network where the package is published",
+        "Gives debugging steps, and they do NOT recommend `devInspectTransactionBlock` or `dryRunTransactionBlock` (JSON-RPC methods; current SDKs use `simulateTransaction`)"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/publish-upgrade-packages/deploy",
+        "https://docs.sui.io/develop/accessing-data/grpc/grpc-migration-cookbook#simulate-a-transaction-dry-run"
+      ]
+    },
+    {
+      "id": "sui-publish-local-network",
+      "prompt": "How do I start and use a local Sui network for development?",
+      "expected_output": "The localnet start command, faucet access, and how to switch to it.",
+      "expectations": [
+        "The response includes the command: sui start --with-faucet --force-regenesis (or similar)",
+        "The response shows how to get local SUI: `sui client faucet` or a request to the local faucet on port 9123 (`/gas` or `/v2/gas`)",
+        "The response shows how to switch to localnet: sui client switch --env localnet",
+        "The response explains that localnet resets on restart with --force-regenesis"
+      ],
+      "sources": [
+        "https://docs.sui.io/getting-started/onboarding/"
+      ]
+    },
+    {
+      "id": "sui-publish-find-package-and-created-objects",
+      "prompt": "I published my package and got objects back. How do I find the package ID and the objects created by init functions?",
+      "expected_output": "Instructions for finding the package ID and init-created object IDs from the publish transaction output.",
+      "expectations": [
+        "The response explains that the package ID appears in the publish output under Published Objects (PackageID), not under Created Objects",
+        "The response mentions that objects created by init functions also appear in the transaction effects",
+        "The response suggests using sui client object <OBJECT_ID> to inspect any created object",
+        "The response mentions that Published.toml records the package address for future reference"
+      ],
+      "sources": [
+        "https://docs.sui.io/getting-started/onboarding/hello-world"
+      ]
+    },
+    {
+      "id": "sui-publish-serialize-for-multisig",
+      "prompt": "How do I serialize a transaction to send to another party for signing, like for a multisig upgrade?",
+      "expected_output": "Instructions for using --serialize-unsigned-transaction to generate base64 transaction bytes for offline signing.",
+      "expectations": [
+        "The response mentions the `--serialize-unsigned-transaction` flag on `sui client` transaction commands",
+        "The response explains that this outputs base64 transaction bytes instead of executing",
+        "The response mentions that these bytes can be sent to other signers for offline signing"
+      ],
+      "sources": [
+        "https://docs.sui.io/getting-started/dev-cheat-sheet"
+      ]
+    }
+  ]
+}

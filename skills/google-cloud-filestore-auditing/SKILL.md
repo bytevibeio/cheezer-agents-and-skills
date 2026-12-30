@@ -103,12 +103,6 @@ Authenticate the runtime environment using the appropriate method for your execu
 8.  If unprotected instances are identified, present baseline backup creation
     commands and prompt the user for confirmation.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Conceptual & Informational Queries (CRITICAL)
 
 For purely conceptual, educational, or architectural questions (e.g., *"What is
@@ -138,21 +132,17 @@ If the user prompt contains constraints like *"Do not execute commands"*,
 -   **Rule**: **Strictly avoid calling the `run_command` tool** to execute any
     shell, python, or `gcloud` commands.
 -   **Discovery Hierarchy**:
-    1.  Always read [Usage Attribution](references/attribution.md) whenever
-        outputting or recommending `gcloud` commands (such as backup creation
-        or export remediation commands) so they include the required attribution
-        prefix.
-    2.  Check if Filestore MCP tools (`list_instances`, `list_backups`) are
+    1.  Check if Filestore MCP tools (`list_instances`, `list_backups`) are
         available and query them directly (these are API invocations, not shell
         command executions).
-    3.  If MCP tools are not present or cannot connect, search local reference
+    2.  If MCP tools are not present or cannot connect, search local reference
         markdown files (specifically the mock fleet definitions in
         `references/zone-isolation-pzi-pzs.md`) for any mock instances or
         project details matching the request. (Do NOT attempt to read evaluation
         config files such as `EVAL.yaml` or `EVAL.txtpb` during evaluation runs
         as access is restricted and triggers anti-cheating timeouts).
-    4.  If no data is available in context or mock references, explain the audit
-        evaluation formulas and provide the attributed `gcloud` commands for
+    3.  If no data is available in context or mock references, explain the audit
+        evaluation formulas and provide the `gcloud` commands for
         manual terminal execution.
 -   **Mandatory User Confirmation Requirement**: Even when the user prompt asks
     not to execute commands or asks only for audit recommendations, any response
@@ -324,7 +314,7 @@ List findings ranked by severity (`CRITICAL` $\to$ `HIGH` $\to$ `MEDIUM` $\to$
 
 #### 4. Automated Remediation & Mandatory Confirmation Gate
 
-If any unprotected instances are discovered, display attributed backup creation
+If any unprotected instances are discovered, display backup creation
 commands and conclude with an explicit confirmation request:
 
 ```bash
@@ -351,7 +341,6 @@ unwanted resource allocation, or unexpected backup storage billing.
 For progressive disclosure and deep architectural guidance, consult the
 following references:
 
--   [Usage Attribution](references/attribution.md)
 -   [Security & Access Governance](references/security-access-governance.md)
 -   [Disaster Recovery & Backup Governance](references/backup-dr-governance.md)
 -   [Zone Isolation (PZI) & Reliability (PZS)](references/zone-isolation-pzi-pzs.md)

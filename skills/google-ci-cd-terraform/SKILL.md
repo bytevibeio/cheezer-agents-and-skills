@@ -5,12 +5,6 @@ description: "Architect, provision, and troubleshoot infrastructure on Google Cl
 
 # Terraform GCP Skill
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 This skill provides expert-level guidance for architecting, deploying, and
 managing GCP infrastructure using Terraform.
 

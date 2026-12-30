@@ -55,6 +55,7 @@ PDBS_JSON=$(kubectl get pdb  "${NS_FLAG[@]}" -o json)
 NODES_JSON=$(kubectl get nodes -o json)
 
 section() { printf '\n=== %s ===\n' "$1"; }
+table() { if command -v column >/dev/null; then column -t -s $'\t'; else cat; fi; }
 
 # 1. safe-to-evict: "false" annotations
 section 'safe-to-evict: "false" (explicit scale-down pin)'
@@ -62,7 +63,7 @@ echo "$PODS_JSON" | jq -r '
   .items[]
   | select(.metadata.annotations["cluster-autoscaler.kubernetes.io/safe-to-evict"] == "false")
   | "\(.metadata.namespace)/\(.metadata.name)\ton node: \(.spec.nodeName // "<unscheduled>")"
-' | column -t -s $'\t' || echo '(none)'
+' | table || echo '(none)'
 
 # 2. Bare pods — no controller ownerReference
 section 'Bare pods (no controller — autoscaler will not evict)'
@@ -70,7 +71,7 @@ echo "$PODS_JSON" | jq -r '
   .items[]
   | select((.metadata.ownerReferences // []) | length == 0)
   | "\(.metadata.namespace)/\(.metadata.name)\ton node: \(.spec.nodeName // "<unscheduled>")"
-' | column -t -s $'\t' || echo '(none)'
+' | table || echo '(none)'
 
 # 3. Pods with local storage that would lose data on eviction.
 #    emptyDir volumes (any medium) and hostPath PVCs both block consolidation.
@@ -85,7 +86,7 @@ echo "$PODS_JSON" | jq -r '
       )
     )
   | "\(.metadata.namespace)/\(.metadata.name)\ton node: \(.spec.nodeName // "<unscheduled>")"
-' | column -t -s $'\t' || echo '(none)'
+' | table || echo '(none)'
 
 # 4. PDBs currently allowing zero disruptions — block voluntary eviction.
 section 'PodDisruptionBudgets currently blocking eviction (disruptionsAllowed = 0)'
@@ -93,7 +94,7 @@ echo "$PDBS_JSON" | jq -r '
   .items[]
   | select((.status.disruptionsAllowed // 0) == 0)
   | "\(.metadata.namespace)/\(.metadata.name)\tcurrentHealthy=\(.status.currentHealthy // 0)\tdesiredHealthy=\(.status.desiredHealthy // 0)\texpectedPods=\(.status.expectedPods // 0)"
-' | column -t -s $'\t' || echo '(none)'
+' | table || echo '(none)'
 
 # 5. Node-level blocks (Annotations)
 section 'Nodes with scale-down disabled via annotation'
@@ -101,7 +102,7 @@ echo "$NODES_JSON" | jq -r '
   .items[]
   | select(.metadata.annotations["cluster-autoscaler.kubernetes.io/scale-down-disabled"] == "true")
   | "\(.metadata.name)\t(annotation: scale-down-disabled=true)"
-' | column -t -s $'\t' || echo '(none)'
+' | table || echo '(none)'
 
 # 6. Scheduling constraints (Hostname affinity)
 section 'Pods pinned to specific nodes (hostname nodeSelector/affinity)'
@@ -114,7 +115,7 @@ echo "$PODS_JSON" | jq -r '
       ))
     )
   | "\(.metadata.namespace)/\(.metadata.name)\ton node: \(.spec.nodeName // "<unscheduled>")"
-' | column -t -s $'\t' || echo '(none)'
+' | table || echo '(none)'
 
 # 7. kube-system pods (non-DaemonSet)
 section 'Kube-system pods (non-DaemonSet — block scale-down unless annotated)'
@@ -124,7 +125,7 @@ echo "$PODS_JSON" | jq -r '
   | select(.metadata.annotations["cluster-autoscaler.kubernetes.io/safe-to-evict"] != "true")
   | select((.metadata.ownerReferences // []) | any(.kind == "DaemonSet") | not)
   | "\(.metadata.namespace)/\(.metadata.name)\ton node: \(.spec.nodeName // "<unscheduled>")"
-' | column -t -s $'\t' || echo '(none)'
+' | table || echo '(none)'
 
 # 8. Node pool min size
 section 'Node pool at minimum size floor'
@@ -146,7 +147,7 @@ if [[ "$CONTEXT" =~ ^gke_([^_]+)_([^_]+)_(.+)$ ]]; then
           echo -e "$POOL\t(blocked: current nodes ($CURRENT) is at or below min-nodes ($MIN_NODES))"
         fi
       fi
-    done | column -t -s $'\t' || echo '(none)'
+    done | table || echo '(none)'
     rm -f .tmp_pool_counts.$$
   else
     echo "(Could not fetch node pool details via gcloud)"
@@ -173,7 +174,7 @@ else
            print pool "\t(blocked: current nodes (" target ") is at or below min-nodes (" min "))"
         }
       }
-    ' | column -t -s $'\t' || echo '(none)'
+    ' | table || echo '(none)'
   else
     echo "(Skipping node pool limits check: kube context is not in gke_PROJECT_LOCATION_CLUSTER format for gcloud, and no self-managed cluster-autoscaler-status ConfigMap found)"
   fi
@@ -203,3 +204,5 @@ For per-node scale-down reasons from the autoscaler itself, run:
   ./assets/log-autoscaler-events.sh <cluster-name>
 and look for NOSCALEDOWN lines in the visibility logs.
 EOF
+
+# Changed by Cheezer AI.

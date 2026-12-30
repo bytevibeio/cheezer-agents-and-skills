@@ -44,11 +44,10 @@ into a single `gcloud storage buckets update` command.
 
 Draft Plan Field / Setting         | gcloud CLI Flag / Subcommand           | Notes / Full Command Syntax
 :--------------------------------- | :------------------------------------- | :--------------------------
-**Attribution**                    | `CLOUDSDK_METRICS_ENVIRONMENT`         | **Required inline on EVERY `gcloud` command** (including auxiliary `gcloud` commands). ⚠️ **CRITICAL: See Note 1 below.**
 **Bucket Name**                    | `gs://[bucket-name]`                   | Positional argument on `create` / `update`. Must be globally unique.
 **Project**                        | `--project=[project-id]`               | Global flag specifying target project ID.
-**Location**                       | `--location=[location]`                | Region (`us-central1`), multi-region/custom dual-region geo (`US`), or predefined dual-region (`nam4`). ⚠️ **See Note 2 below.**
-**Placement**                      | `--placement=[placement]`              | ONLY for custom dual-region (`us-east1,us-west1` with `--location=US`) or zonal (`us-east1-b` with `--location=us-east1`). **NEVER** use with `nam4`/`eur4`/`asia1`. ⚠️ **See Note 2.**
+**Location**                       | `--location=[location]`                | Region (`us-central1`), multi-region/custom dual-region geo (`US`), or predefined dual-region (`nam4`). ⚠️ **See Note 1 below.**
+**Placement**                      | `--placement=[placement]`              | ONLY for custom dual-region (`us-east1,us-west1` with `--location=US`) or zonal (`us-east1-b` with `--location=us-east1`). **NEVER** use with `nam4`/`eur4`/`asia1`. ⚠️ **See Note 1.**
 **Replication Speed (RPO)**        | `--rpo=ASYNC_TURBO`                    | Optional. Enables 15-minute Turbo Replication on dual-region buckets.
 **Storage Class**                  | `--default-storage-class=[class]`      | `STANDARD` (default; must not be set to another class with Autoclass), `NEARLINE`, `COLDLINE`, `ARCHIVE`, `RAPID` (required for zonal buckets).
 **UBLA**                           | `--uniform-bucket-level-access`        | Always enable (`--uniform-bucket-level-access`).
@@ -59,7 +58,7 @@ Draft Plan Field / Setting         | gcloud CLI Flag / Subcommand           | No
 **Restrict Encryption (CSEK)**     | `--encryption-enforcement-file=[file]` | JSON file restricting CSEK on `create` or `update`. See **Helper Configuration Templates** below.
 **Autoclass**                      | `--enable-autoclass`                   | Requires `STANDARD` storage class; incompatible with zonal buckets and OLM `SetStorageClass` rules (optional: `--autoclass-terminal-storage-class=ARCHIVE`).
 **Hierarchical Namespace**         | `--enable-hierarchical-namespace`      | Boolean flag on `create`. Requires UBLA. Required for zonal `RAPID` buckets.
-**Labels**                         | `update ... --update-labels=[k=v,...]` | **Cannot be set on `create`.** Apply via `gcloud storage buckets update gs://[b] --update-labels=k1=v1,k2=v2`. ⚠️ **See Note 3.**
+**Labels**                         | `update ... --update-labels=[k=v,...]` | **Cannot be set on `create`.** Apply via `gcloud storage buckets update gs://[b] --update-labels=k1=v1,k2=v2`. ⚠️ **See Note 2.**
 **IP Filtering**                   | `--ip-filter-file=[file]`              | JSON file defining IP/VPC rules. See **Helper Configuration Templates** below.
 **Cloud Logging (Usage Logs)**     | `update ... --log-bucket=gs://[b]`     | **Cannot be set on `create`.** Apply via `gcloud storage buckets update gs://[b] --log-bucket=gs://[log-bucket] [--log-object-prefix=[prefix]]` (grant `roles/storage.objectCreator` to `cloud-storage-analytics@google.com` on log bucket).
 **Lifecycle Policies (OLM)**       | `--lifecycle-file=[file]`              | JSON file defining OLM rules (prefer on `create`; also supported on `update`). See template below.
@@ -76,15 +75,7 @@ Draft Plan Field / Setting         | gcloud CLI Flag / Subcommand           | No
 
 > [!IMPORTANT]
 >
-> *   **Note 1 (Mandatory Inline Attribution Prefix)**: Prefix EVERY `gcloud`
->     command (including auxiliary `gcloud` commands in recommendations, except
->     `gcloud auth print-access-token` inside REST `curl` headers) inline with:
->
->     ```bash
->     CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)"
->     ```
->
-> *   **Note 2 (Predefined Dual-Regions vs. Custom Dual-Regions & Zonal)**:
+> *   **Note 1 (Predefined Dual-Regions vs. Custom Dual-Regions & Zonal)**:
 >
 >     *   When `nam4` (`us-east1` + `us-central1`), `eur4` (`europe-north1` +
 >         `europe-west4`), or `asia1` (`asia-northeast1` + `asia-northeast2`) is
@@ -96,7 +87,7 @@ Draft Plan Field / Setting         | gcloud CLI Flag / Subcommand           | No
 >     *   For **zonal (`RAPID`) buckets**, set `--location=<region>` (e.g.,
 >         `us-east1`) and `--placement=<zone>` (e.g., `us-east1-b`).
 >
-> *   **Note 3 (Explain `create` vs. `update` for Labels)**: Whenever labels are
+> *   **Note 2 (Explain `create` vs. `update` for Labels)**: Whenever labels are
 >     requested with `gcloud`, explicitly state in prose that labels cannot be
 >     set during bucket creation via `gcloud` and must be applied using
 >     `gcloud storage buckets update --update-labels=...`.
@@ -184,7 +175,6 @@ to the user's request.)*
 
 ```bash
 # 1. Create the bucket (omit optional flags like CMEK/retention/IP filter if not needed)
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage buckets create gs://my-compliance-pii-bucket \
     --project=my-compliance-project --location=us-central1 \
     --uniform-bucket-level-access --public-access-prevention \
@@ -194,12 +184,10 @@ gcloud storage buckets create gs://my-compliance-pii-bucket \
     --lifecycle-file=lifecycle_abort.json --ip-filter-file=ip_filter.json
 
 # 2. Add labels (labels cannot be set during bucket creation via gcloud; must use update)
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage buckets update gs://my-compliance-pii-bucket \
     --project=my-compliance-project --update-labels=data-class=pii,owner=security-team
 
 # 3. Optional: Lock retention policy (WARNING: irreversible; neither admins nor Cloud Support can shorten/remove it)
-# CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 # gcloud storage buckets update gs://my-compliance-pii-bucket --lock-retention-period
 ```
 
@@ -207,18 +195,15 @@ gcloud storage buckets update gs://my-compliance-pii-bucket \
 
 ```bash
 # 1. Create the bucket with PAP disabled (--no-public-access-prevention)
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage buckets create gs://www.my-company-site.com \
     --project=my-frontend-project --location=US --default-storage-class=STANDARD \
     --uniform-bucket-level-access --no-public-access-prevention --soft-delete-duration=7d
 
 # 2. Configure Website settings, CORS, and Versioning in a single update (cannot be set on create)
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage buckets update gs://www.my-company-site.com \
     --web-main-page-suffix=index.html --web-error-page=404.html --cors-file=cors_web.json --versioning
 
 # 3. Grant public read access to website files
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage buckets add-iam-policy-binding gs://www.my-company-site.com \
     --member=allUsers --role=roles/storage.objectViewer
 ```
@@ -226,7 +211,6 @@ gcloud storage buckets add-iam-policy-binding gs://www.my-company-site.com \
 ### Example 3: AI/ML Checkpointing (Zonal `RAPID` Bucket in `us-east1-b`, HNS, Soft Delete Disabled)
 
 ```bash
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage buckets create gs://my-training-checkpoints-us-east1-b \
     --project=my-ai-project --location=us-east1 --placement=us-east1-b \
     --default-storage-class=RAPID --uniform-bucket-level-access \
@@ -238,7 +222,6 @@ gcloud storage buckets create gs://my-training-checkpoints-us-east1-b \
 
 ```bash
 # 1. Create the bucket with per-object retention enabled (can only be set at creation time)
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage buckets create gs://my-legal-archive-bucket \
     --project=my-legal-project --location=us-east1 --default-storage-class=ARCHIVE \
     --uniform-bucket-level-access --public-access-prevention --soft-delete-duration=7d \
@@ -246,17 +229,16 @@ gcloud storage buckets create gs://my-legal-archive-bucket \
     --default-encryption-key=projects/my-kms-project/locations/us-east1/keyRings/my-keyring/cryptoKeys/my-key
 
 # 2. Apply labels via update (cannot be set during create)
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage buckets update gs://my-legal-archive-bucket \
     --project=my-legal-project --update-labels=compliance-type=regulatory,retention-period=7y
 
 # 3. Upload an object with per-object retention (WARNING: Locked mode is permanent and irreversible; no one can delete/shorten until expiry)
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage cp case_file_abc.pdf gs://my-legal-archive-bucket/case_file_abc.pdf \
     --retain-until=2030-12-31T23:59:59Z --retention-mode=Locked
 
 # 4. Or update retention on an existing object (--override-unlocked-retention required to lock, shorten --retain-until, or --clear-retention on Unlocked):
-CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
 gcloud storage objects update gs://my-legal-archive-bucket/case_file_abc.pdf \
     --retain-until=2030-12-31T23:59:59Z --retention-mode=Locked --override-unlocked-retention
 ```
+
+<!-- Changed by Cheezer AI. -->

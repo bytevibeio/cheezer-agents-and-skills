@@ -16,10 +16,10 @@ environment, aligned with the Administrator Runtime Configuration schema.
 -   [2. Pulling `deployment-config.json` Across Source Control Providers](#2-pulling-deployment-configjson-across-source-control-providers)
     (Lines 63-169)
 -   [3. Generating `deployment-config.json` from Enabled GCP Services or User-Specified Services](#3-generating-deployment-configjson-from-enabled-gcp-services-or-user-specified-services)
-    (Lines 173-235)
+    (Lines 173-234)
 -   [4. `deployment-config.json` Schema (Aligned with Local Skill Config Prototype)](#4-deployment-configjson-schema-aligned-with-local-skill-config-prototype)
-    (Lines 239-319)
--   [5. Agent Execution Rules](#5-agent-execution-rules) (Lines 323-470)
+    (Lines 238-318)
+-   [5. Agent Execution Rules](#5-agent-execution-rules) (Lines 322-469)
 
 ## 1. Onboarding & Persistence Lifecycle
 
@@ -188,7 +188,6 @@ Artifact Registry repositories, Developer Connect connections, Cloud Run
 services, and GKE clusters:
 
 ```bash
-export CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:google-cicd-release-orchestration)"
 PROJECT_ID="${PROJECT_ID:-$(gcloud config get-value project 2>/dev/null)}"
 REGION="${REGION:-us-central1}"
 
@@ -468,3 +467,5 @@ execution rules:
             --artifact-url="https://<IMAGE_URI>@<DIGEST>"`; if
             `verdict: NON_CONFORMANT`, do NOT sign and explain the failing SLSA
             provenance or vulnerability check.
+
+<!-- Changed by Cheezer AI. -->

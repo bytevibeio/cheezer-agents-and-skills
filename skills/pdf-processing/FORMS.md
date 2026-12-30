@@ -130,6 +130,7 @@ For each field, calculate entry coordinates from the extracted structure:
 **Checkboxes:**
 - Use the checkbox rectangle coordinates directly from form_structure.json
 - entry_bounding_box = [checkbox.x0, checkbox.top, checkbox.x1, checkbox.bottom]
+- Set `font_size` in `entry_text` to no larger than the checkbox height (e.g. `8` for an 8pt-tall checkbox), since the default is 14pt
 
 Create fields.json using `pdf_width` and `pdf_height` (signals PDF coordinates):
 ```json
@@ -152,7 +153,7 @@ Create fields.json using `pdf_width` and `pdf_height` (signals PDF coordinates):
       "field_label": "Yes",
       "label_bounding_box": [260, 200, 280, 210],
       "entry_bounding_box": [285, 197, 292, 205],
-      "entry_text": {"text": "X"}
+      "entry_text": {"text": "X", "font_size": 8}
     }
   ]
 }
@@ -292,3 +293,5 @@ If text is mispositioned:
 - **Approach A**: Check that you're using PDF coordinates from form_structure.json with `pdf_width`/`pdf_height`
 - **Approach B**: Check that image dimensions match and coordinates are accurate pixels
 - **Hybrid**: Ensure coordinate conversions are correct for visually-estimated fields
+
+<!-- Changed by Cheezer AI. -->

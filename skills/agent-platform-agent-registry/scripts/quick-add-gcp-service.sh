@@ -7,18 +7,15 @@
 
 set -euo pipefail
 
-readonly DEFAULT_ATTRIBUTION="agent-skills/1.0 (skill:agent-platform-agent-registry)"
-
 PROJECT=""
 LOCATION=""
 SERVICE_ID=""
 SERVICE_NAME=""
 DRY_RUN=0
-NO_ATTRIBUTION=0
 
 usage() {
   cat <<EOF
-Usage: $0 --service=SERVICE_ID [--service-name=RESOURCE_ID] [--location=LOCATION] [--project=PROJECT_ID] [--no-attribution] [--dry-run]
+Usage: $0 --service=SERVICE_ID [--service-name=RESOURCE_ID] [--location=LOCATION] [--project=PROJECT_ID] [--dry-run]
 
 Registers a single composite Service in Agent Registry containing the Google
 Cloud API endpoint URL variants for a Governed Target Service (e.g.,
@@ -35,7 +32,6 @@ Options:
                               or <SERVICE_ID>-api when SERVICE_ID is shorter than 4 chars)
   --location=LOCATION         Target GCP region, multi-region, or 'global' (defaults to gcloud compute/region or us-central1)
   --project=PROJECT_ID        Target GCP project ID (defaults to gcloud config project)
-  --no-attribution            Omit CLOUDSDK_METRICS_REQUEST_ATTRIBUTION when running gcloud
   --dry-run                   Print the composite gcloud command without executing it
   --help, -h                  Show this help message
 EOF
@@ -57,26 +53,6 @@ require_nonempty_eq_value() {
     echo "Error: Empty value for ${raw%%=*}" >&2
     usage >&2
     exit 1
-  fi
-}
-
-resolve_effective_attribution() {
-  if (( NO_ATTRIBUTION == 1 )); then
-    printf ''
-  elif [[ -v CLOUDSDK_METRICS_REQUEST_ATTRIBUTION ]]; then
-    printf '%s' "${CLOUDSDK_METRICS_REQUEST_ATTRIBUTION}"
-  else
-    printf '%s' "${DEFAULT_ATTRIBUTION}"
-  fi
-}
-
-run_gcloud() {
-  local effective_attr
-  effective_attr="$(resolve_effective_attribution)"
-  if [[ -z "${effective_attr}" ]]; then
-    gcloud "$@"
-  else
-    CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="${effective_attr}" gcloud "$@"
   fi
 }
 
@@ -121,10 +97,6 @@ while [[ $# -gt 0 ]]; do
       require_flag_value "$@"
       PROJECT="$2"
       shift 2
-      ;;
-    --no-attribution)
-      NO_ATTRIBUTION=1
-      shift
       ;;
     --dry-run)
       DRY_RUN=1
@@ -180,7 +152,7 @@ if [[ ! "${SERVICE_NAME}" =~ ^[a-z][a-z0-9-]{2,61}[a-z0-9]$ ]]; then
 fi
 
 if [[ -z "${PROJECT}" || "${PROJECT}" == "(unset)" ]]; then
-  PROJECT=$(run_gcloud config get-value project 2>/dev/null || true)
+  PROJECT=$(gcloud config get-value project 2>/dev/null || true)
 fi
 
 if [[ -z "${PROJECT}" || "${PROJECT}" == "(unset)" ]]; then
@@ -195,7 +167,7 @@ if [[ ! "${PROJECT}" =~ ^[a-z0-9][a-z0-9.:-]*[a-z0-9]$ ]]; then
 fi
 
 if [[ -z "${LOCATION}" || "${LOCATION}" == "(unset)" ]]; then
-  LOCATION=$(run_gcloud config get-value compute/region 2>/dev/null || true)
+  LOCATION=$(gcloud config get-value compute/region 2>/dev/null || true)
 fi
 
 if [[ -z "${LOCATION}" || "${LOCATION}" == "(unset)" ]]; then
@@ -243,20 +215,17 @@ format_shell_arg() {
 
 if (( DRY_RUN == 1 )); then
   echo "[DRY RUN] Would register composite Service '${SERVICE_NAME}' (${#interfaces_flags[@]} endpoint URL variants for '${SERVICE_ID}') in project '${PROJECT}' (${LOCATION}):"
-  cmd_parts=()
-  effective_attr="$(resolve_effective_attribution)"
-  if [[ -n "${effective_attr}" ]]; then
-    cmd_parts+=("CLOUDSDK_METRICS_REQUEST_ATTRIBUTION=$(format_shell_arg "${effective_attr}")")
-  fi
-  cmd_parts+=("gcloud")
+  cmd_parts=("gcloud")
   for arg in "${gcloud_args[@]}"; do
     cmd_parts+=("$(format_shell_arg "${arg}")")
   done
   printf '%s\n' "${cmd_parts[*]}"
 else
   echo "Registering composite Service '${SERVICE_NAME}' (${#interfaces_flags[@]} endpoint URL variants for '${SERVICE_ID}') in project '${PROJECT}' (${LOCATION})..."
-  run_gcloud "${gcloud_args[@]}"
+  gcloud "${gcloud_args[@]}"
   echo "Successfully registered composite Service '${SERVICE_NAME}' for '${SERVICE_ID}' in '${LOCATION}'."
 fi
 
 echo "Reminder: Bind 'roles/iap.egressor' for the Agent Identity to the projected Endpoint catalog ID ('endpoints/agentregistry-<UUID>' from 'registryResource' in 'gcloud agent-registry services describe ${SERVICE_NAME} --project=${PROJECT} --location=${LOCATION}'), not to the Service ID '${SERVICE_NAME}'."
+
+# Changed by Cheezer AI.

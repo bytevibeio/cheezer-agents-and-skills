@@ -19,11 +19,6 @@ and "Dealing with disruptions" and "Pod disruption budgets" in
 > change insight or recommendation state, or run any other command that changes
 > the cluster or project. Give the user any fix to apply themselves.
 
-## Usage attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, read and
-follow [Usage Attribution](references/attribution.md).
-
 ## Prerequisites
 
 1.  **Google Cloud CLI, APIs, and billing**: If `gcloud` is missing or

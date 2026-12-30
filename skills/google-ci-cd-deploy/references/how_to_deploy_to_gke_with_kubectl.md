@@ -11,14 +11,14 @@ cluster using standard CLI tools (`gcloud`, `kubectl`).
 -   [Step 1: Gather Deployment Parameters](#step-1-gather-deployment-parameters)
     (Lines 23-40)
 -   [Step 2: Authenticate with the GKE Cluster & Ensure Namespace Exists](#step-2-authenticate-with-the-gke-cluster-ensure-namespace-exists)
-    (Lines 44-59)
+    (Lines 44-58)
 -   [Step 3: Prepare Kubernetes Manifests](#step-3-prepare-kubernetes-manifests)
-    (Lines 63-167)
+    (Lines 62-166)
 -   [Step 4: Deploy Build Artifacts](#step-4-deploy-build-artifacts) (Lines
-    171-177)
--   [Step 5: Verification](#step-5-verification) (Lines 181-198)
+    170-176)
+-   [Step 5: Verification](#step-5-verification) (Lines 180-197)
 -   [Step 6: Troubleshooting GKE Authentication & Permission Errors](#step-6-troubleshooting-gke-authentication-permission-errors)
-    (Lines 202-241)
+    (Lines 201-240)
 
 ## Step 1: Gather Deployment Parameters
 
@@ -50,7 +50,6 @@ before applying manifests:
 ```bash
 export USE_GKE_GCLOUD_AUTH_PLUGIN=True
 
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:google-cicd-deploy)" \
 gcloud container clusters get-credentials "<CLUSTER_NAME>" \
     --location="<LOCATION>" \
     --project="<PROJECT_ID>"
@@ -239,3 +238,5 @@ cluster endpoints:
     *   Install `google-cloud-cli-gke-gcloud-auth-plugin` (or
         `gcloud components install gke-gcloud-auth-plugin`) and ensure
         `USE_GKE_GCLOUD_AUTH_PLUGIN=True` is exported.
+
+<!-- Changed by Cheezer AI. -->

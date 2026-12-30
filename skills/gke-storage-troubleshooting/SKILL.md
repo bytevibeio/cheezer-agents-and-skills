@@ -15,15 +15,6 @@ before proposing manifest or configuration corrections.
 > For routine storage **provisioning** and StorageClass/PVC authoring, use the
 > `gke-storage` skill instead. This skill focuses on **failure diagnosis**.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-storage-troubleshooting)"`
-and append `agent-skills/1.0 (skill:gke-storage-troubleshooting)` to `User-Agent` headers.
-
 ## 🔍 Diagnosis & Resolution Workflow
 
 ### Step 0: Non-Interactive Context Discovery & Dry-Run Fallback

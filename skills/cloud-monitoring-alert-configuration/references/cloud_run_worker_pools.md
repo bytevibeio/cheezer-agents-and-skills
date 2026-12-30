@@ -9,12 +9,12 @@ Best-practice observability for Cloud Run Worker Pools.
 * [Delegate SLOs and Apply Fallback Templates](#delegate-slos-and-apply-fallback-templates): Lines 48-85
 * [Discover Workload Targets](#discover-workload-targets): Lines 86-98
   * [Discover Parameters Autonomously](#discover-parameters-autonomously): Lines 88-98
-* [Apply PromQL and Terraform Query Templates](#apply-promql-and-terraform-query-templates): Lines 99-280
+* [Apply PromQL and Terraform Query Templates](#apply-promql-and-terraform-query-templates): Lines 99-279
   * [Configure Task Success Rate SLO Burn Rate Queries](#configure-task-success-rate-slo-burn-rate-queries): Lines 101-160
-  * [Monitor Queue Backlog Drain Time (ETD)](#monitor-queue-backlog-drain-time-etd): Lines 161-230
-  * [Monitor Oldest Unacked Message Age](#monitor-oldest-unacked-message-age): Lines 231-238
-  * [Configure Health Probe Success Rate SLO Burn Rate Queries](#configure-health-probe-success-rate-slo-burn-rate-queries): Lines 239-280
-* [Map Telemetry Data Sources](#map-telemetry-data-sources): Lines 281-288
+  * [Monitor Queue Backlog Drain Time (ETD)](#monitor-queue-backlog-drain-time-etd): Lines 161-229
+  * [Monitor Oldest Unacked Message Age](#monitor-oldest-unacked-message-age): Lines 230-237
+  * [Configure Health Probe Success Rate SLO Burn Rate Queries](#configure-health-probe-success-rate-slo-burn-rate-queries): Lines 238-279
+* [Map Telemetry Data Sources](#map-telemetry-data-sources): Lines 280-287
 
 ---
 
@@ -217,10 +217,9 @@ resource "google_monitoring_alert_policy" "queue_backlog_etd" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    worker                      = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    worker   = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -286,3 +285,5 @@ and
 | **Process Health SLO** | `run.googleapis.com/container/completed_probe_attempt_count` | **SLO Skill (`google-cloud-slo-alert-configuration`)**: Probe Failure Ratio (`is_healthy="false"`) Fast & Slow Burn |
 | **Queue Backlog ETD** | `pubsub.googleapis.com/subscription/num_undelivered_messages` & `pubsub.googleapis.com/subscription/ack_message_count` | **Estimated Time to Drain (ETD)**: Drain time > SLA threshold with `duration = "300s"` retest buffer |
 | **Message Age** | `pubsub.googleapis.com/subscription/oldest_unacked_message_age` | **Threshold Alert**: Message age > SLA limit (for example, 30m) |
+
+<!-- Changed by Cheezer AI. -->

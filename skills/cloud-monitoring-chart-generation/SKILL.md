@@ -19,7 +19,8 @@ dashboard provisioning pipelines.
 > [!CAUTION] **CRITICAL EXECUTION & WORKING DIRECTORY RULES**:
 >
 > -   **DO NOT CHANGE WORKING DIRECTORY**: Keep your working directory at your
->     workspace root. Do NOT `cd` into skill subdirectories.
+>     workspace root. Do NOT `cd` into skill subdirectories. In the commands
+>     below, replace `SKILL_DIR` with the path of this skill's folder.
 > -   **NO DISCOVERY OR SEARCH RULE**: The metric descriptor, PromQL query,
 >     ListTimeSeries JSON payload, unit, and resource type are ALWAYS present in
 >     the conversation context. **NEVER** run file or codebase search tools,
@@ -34,21 +35,12 @@ dashboard provisioning pipelines.
 >     exact prefix from the logs to extract the generated path and use it for
 >     validation in Stage 4.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-monitoring-chart-generation)"`
-and append `agent-skills/1.0 (skill:cloud-monitoring-chart-generation)` to `User-Agent` headers.
-
 ## Prerequisites: Environment Setup
 
 Install the required dependencies in your environment or sandbox:
 
 ```bash
-pip install -r scripts/requirements.txt
+pip install -r SKILL_DIR/scripts/requirements.txt
 ```
 
 ## Follow the workflow pipeline
@@ -64,14 +56,14 @@ Run Stage 1 using python3:
 
 ```bash
 # For PromQL:
-python3 scripts/compute_labels.py \
+python3 SKILL_DIR/scripts/compute_labels.py \
   --metric_display_name "METRIC_DISPLAY_NAME" \
   --resource_type "RESOURCE_TYPE" \
   --metric_unit "UNIT" \
   --promql_query 'PROMQL_QUERY'
 
 # For ListTimeSeries:
-python3 scripts/compute_labels.py \
+python3 SKILL_DIR/scripts/compute_labels.py \
   --metric_display_name "METRIC_DISPLAY_NAME" \
   --resource_type "RESOURCE_TYPE" \
   --metric_unit "UNIT" \
@@ -145,12 +137,12 @@ Run Stage 3 using python3 to generate and save the widget textproto. Use
 
 ```bash
 # For PromQL:
-python3 scripts/assemble_widget_proto.py \
+python3 SKILL_DIR/scripts/assemble_widget_proto.py \
   --promql_query 'PROMQL_QUERY' \
   --spec_json 'SEMANTIC_PLOT_SPEC_JSON'
 
 # For ListTimeSeries:
-python3 scripts/assemble_widget_proto.py \
+python3 SKILL_DIR/scripts/assemble_widget_proto.py \
   --lts_request_json '{"filter": "...", "aggregation": {...}}' \
   --spec_json 'SEMANTIC_PLOT_SPEC_JSON'
 ```
@@ -182,16 +174,16 @@ xy_chart {
 >
 > ```bash
 >    # For PromQL charts:
->    python3 scripts/validate_chart.py --input_file "GENERATED_FILE.textproto" \
+>    python3 SKILL_DIR/scripts/validate_chart.py --input_file "GENERATED_FILE.textproto" \
 >       --expected_promql_substring "SOME_IDENTIFYING_SUBSTRING_FROM_QUERY" \
->       --expected_unit_override "UNIT_OVERRIDE_CANDIDATE"
+>       --expected_unit_override "FINAL_UNIT_OVERRIDE"
 >
 >    # For ListTimeSeries (LTS) charts:
->    python3 scripts/validate_chart.py --input_file "GENERATED_FILE.textproto" \
+>    python3 SKILL_DIR/scripts/validate_chart.py --input_file "GENERATED_FILE.textproto" \
 >       --expected_lts_filter_substring "SOME_IDENTIFYING_SUBSTRING_FROM_FILTER" \
->       --expected_unit_override "UNIT_OVERRIDE_CANDIDATE"
+>       --expected_unit_override "FINAL_UNIT_OVERRIDE"
 >
->    # ALWAYS provide an identifying substring and the Stage 1 unit override candidate to verify you didn't mutate the data.
+>    # ALWAYS provide an identifying substring and the unitOverride used in your SemanticPlotSpec to verify you didn't mutate the data.
     
 >    # CRITICAL: If you generated multiple charts for multiple metrics, you MUST run this validation script independently for EACH file generated to ensure every chart is correct!
 > ```
@@ -201,7 +193,7 @@ xy_chart {
 >     re-run Stage 3:
 >
 >     ```bash
->     python3 scripts/assemble_widget_proto.py \
+>     python3 SKILL_DIR/scripts/assemble_widget_proto.py \
 >       --promql_query 'PROMQL_QUERY' \
 >       --spec_json 'SEMANTIC_PLOT_SPEC_JSON'
 >     # Or use --lts_request_json if applicable

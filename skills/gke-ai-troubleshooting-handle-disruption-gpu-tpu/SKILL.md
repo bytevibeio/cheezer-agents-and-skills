@@ -5,15 +5,6 @@ description: "Diagnoses, predicts, and mitigates node disruptions during Compute
 
 # Handle Disruption on GPUs and TPUs Troubleshooting
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-ai-troubleshooting-handle-disruption-gpu-tpu)"`
-and append `agent-skills/1.0 (skill:gke-ai-troubleshooting-handle-disruption-gpu-tpu)` to `User-Agent` headers.
-
 ## 🔍 Diagnostic Workflow
 
 ### Step 0: Context Acquisition

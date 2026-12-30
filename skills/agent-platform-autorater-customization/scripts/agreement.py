@@ -163,7 +163,7 @@ def main():
           )
       }
       if (
-          got and min(got) == 1 and max(got) == len(ys)
+          got and min(got) == 1 and max(got) <= len(ys)
       ):  # judge numbered turns from 1
         got = {k - 1: v for k, v in got.items()}
         shifted += 1
@@ -208,3 +208,5 @@ def main():
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

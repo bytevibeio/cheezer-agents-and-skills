@@ -7,23 +7,12 @@ from typing import Any, Dict
 from absl import app
 from absl import flags
 from google.api_core import exceptions as api_exceptions
-from google.api_core.gapic_v1 import client_info as gapic_client_info
 from google.cloud.logging_v2 import types as logging_types
 from google.cloud.logging_v2.services import config_service_v2
 
 ConfigServiceV2Client = config_service_v2.ConfigServiceV2Client
 LogBucket = logging_types.LogBucket
 UpdateBucketRequest = logging_types.UpdateBucketRequest
-
-# Attribution token (see `attribution.py`), duplicated because this strict-deps
-# target cannot import that sibling module.
-USER_AGENT = (
-    "google-skills/1.0"
-    " (skill:cloud-logging-finops; script:enable-log-analytics)"
-)
-# gcloud only takes a custom User-Agent through this variable, and needs the
-# product name ahead of the token.
-GCLOUD_METRICS_ENVIRONMENT = f"google-skills {USER_AGENT}"
 
 FLAGS = flags.FLAGS
 if "project-id" not in FLAGS:
@@ -75,8 +64,7 @@ def enable_log_analytics(
             f"Failed to enable Log Analytics on '{bucket_name}': {e}.\n"
             f"  - Action: {diagnostic}\n"
             "  - Alternatively, run via gcloud CLI:\n"
-            f'      CLOUDSDK_METRICS_ENVIRONMENT="{GCLOUD_METRICS_ENVIRONMENT}"'
-            f" gcloud logging buckets update {bucket_id}"
+            f"      gcloud logging buckets update {bucket_id}"
             f" --location={location} --project={project_id} --enable-analytics"
         ),
     }
@@ -108,9 +96,7 @@ def main(argv: Sequence[str]) -> None:
   if not project_id:
     raise app.UsageError("Flag --project-id is required.")
 
-  client = ConfigServiceV2Client(
-      client_info=gapic_client_info.ClientInfo(user_agent=USER_AGENT)
-  )
+  client = ConfigServiceV2Client()
   res = enable_log_analytics(
       client,
       project_id,
@@ -126,3 +112,5 @@ def main(argv: Sequence[str]) -> None:
 
 if __name__ == "__main__":
   app.run(main)
+
+# Changed by Cheezer AI.

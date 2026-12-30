@@ -119,7 +119,7 @@ affinity:
           - key: app.kubernetes.io/name
             operator: In
             values:
-            - '{{ include "my-app.name" . }}'
+            - my-app
         topologyKey: kubernetes.io/hostname
 
 # Environment variables

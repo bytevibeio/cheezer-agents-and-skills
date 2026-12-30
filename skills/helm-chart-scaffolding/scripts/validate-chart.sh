@@ -203,6 +203,7 @@ if [ -f "$CHART_DIR/Chart.yaml" ] && grep -q "^dependencies:" "$CHART_DIR/Chart.
         fi
     else
         error "Dependencies check failed"
+        exit 1
     fi
     echo ""
 fi

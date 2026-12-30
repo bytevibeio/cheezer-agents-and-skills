@@ -170,7 +170,9 @@ def audit_draft(
       explicit_release_version,
       explicit_api_version,
   )
-  schema, _ = kueue_schema.load_schema_for_version(version_info=vinfo)
+  schema, _ = kueue_schema.load_schema_for_version(
+      version_info=vinfo, raw_items=ledger.bundled_crds
+  )
   ctx = report_checks.DraftContext(
       draft_text=draft_text, ledger=ledger, version_info=vinfo, schema=schema
   )
@@ -212,3 +214,5 @@ def main() -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

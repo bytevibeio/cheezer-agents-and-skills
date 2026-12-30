@@ -1,0 +1,13 @@
+{
+  "id": "alphagbm-stock-research",
+  "name": {
+    "zh": "单只股票分析",
+    "en": "Stock research"
+  },
+  "description": "Analyze one stock using the existing AlphaGBM stock workflow; distinguish raw data requests from research.",
+  "purpose": "Analyze one stock using the existing AlphaGBM stock workflow; distinguish raw data requests from research.",
+  "mode": "stock",
+  "status": "account_workflow",
+  "boundary": "Uses the website stock analysis with approved account allowance. Preserve executionPlan and dated sentimentContext, including saved homepage selection evidence. Older results may omit these fields. Native AI host paid end-to-end verification remains pending.",
+  "instructions": "Confirm ticker and market. Show valuation, risk, executionPlan and the saved sentimentContext together. Preserve missing/stale indicators and the date of saved homepage selection; never claim a cached result uses current sentiment. A separate updated sentiment query requires separate allowance approval. Do not invent missing selection evidence or profit probability."
+}

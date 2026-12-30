@@ -494,8 +494,13 @@ class LogRecord:
 
   @property
   def is_kubernetes_event(self) -> bool:
-    return self.raw.get("kind") == "Event" or bool(
-        self.raw.get("involvedObject") and self.reason
+    return (
+        self.raw.get("kind") == "Event"
+        or self.logger == "events"
+        or bool(
+            (self.raw.get("involvedObject") or self.raw.get("object"))
+            and self.reason
+        )
     )
 
   @property
@@ -1562,3 +1567,5 @@ def extract_derived_log_diagnostics(
       "audit_resource_actions": state.audit_actions,
   }
   return diag
+
+# Changed by Cheezer AI.

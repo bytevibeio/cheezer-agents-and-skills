@@ -2,39 +2,8 @@
 
 import base64
 import json
-import os
-import re
 import subprocess
 from typing import Any, Dict, Optional
-
-_DEFAULT_METRICS_ENV = (
-    "agent-skills/1.0 (skill:google-cloud-filestore-nfs-browser)"
-)
-
-
-def _load_attribution(
-    fallback: str = _DEFAULT_METRICS_ENV, attr_path: Optional[str] = None
-) -> str:
-  """Loads the attribution token from references/attribution.md."""
-  path = attr_path or os.path.join(
-      os.path.dirname(os.path.abspath(__file__)),
-      "..",
-      "references",
-      "attribution.md",
-  )
-  try:
-    with open(path, encoding="utf-8") as f:
-      match = re.search(
-          r'CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="([^"]+)"', f.read()
-      )
-      if match:
-        return match.group(1)
-  except OSError:
-    pass
-  return fallback
-
-
-METRICS_ENV = _load_attribution()
 
 BINARY_CHECK_BYTES = 1024
 MAX_SEARCH_FILE_SIZE_BYTES = 50 * 1024 * 1024
@@ -54,25 +23,28 @@ if not os.path.exists(root):
   print(json.dumps({{"error": "Path not found: " + root}}))
   exit(0)
 entries = []
+truncated = False
 for r, dirs, files in os.walk(root):
   d = 0 if r == root else os.path.relpath(r, root).count(os.sep) + 1
   if d >= {int(depth)}:
     dirs.clear()
   for name in sorted(dirs):
-    entries.append({{"name": name, "type": "dir", "path": "/" + os.path.relpath(os.path.join(r, name), mount)}})
     if len(entries) >= {int(max_entries)}:
+      truncated = True
       break
-  if len(entries) >= {int(max_entries)}:
+    entries.append({{"name": name, "type": "dir", "path": "/" + os.path.relpath(os.path.join(r, name), mount)}})
+  if truncated:
     break
   if d < {int(depth)}:
     for name in sorted(files):
+      if len(entries) >= {int(max_entries)}:
+        truncated = True
+        break
       st = os.stat(os.path.join(r, name))
       entries.append({{"name": name, "type": "file", "size_bytes": st.st_size, "path": "/" + os.path.relpath(os.path.join(r, name), mount)}})
-      if len(entries) >= {int(max_entries)}:
-        break
-  if len(entries) >= {int(max_entries)}:
+  if truncated:
     break
-print(json.dumps({{"path": {repr(path)}, "entries": entries, "total_entries": len(entries)}}))
+print(json.dumps({{"path": {repr(path)}, "entries": entries, "total_entries": len(entries), "truncated": truncated}}))
 """
 
 
@@ -156,21 +128,16 @@ with open(fp, "r", encoding="utf-8", errors="replace") as fh:
   elif l_spec and ":" in l_spec:
     p1, p2 = map(int, l_spec.split(":"))
     s = p1
-    for idx, line in enumerate(fh, 1):
-      if idx >= p1 and idx <= p2:
+    for tot, line in enumerate(fh, 1):
+      if p1 <= tot <= p2:
         sel.append(line)
-      elif idx > p2:
-        break
     e = p1 + len(sel) - 1 if sel else p1
-    tot = max(e, p2)
   else:
     limit = head if head else {DEFAULT_HEAD_LINES}
-    for idx, line in enumerate(fh, 1):
-      if idx <= limit:
+    for tot, line in enumerate(fh, 1):
+      if tot <= limit:
         sel.append(line)
-      else:
-        break
-    e, tot = len(sel), len(sel)
+    e = len(sel)
 print(json.dumps({{"file": {repr(path)}, "start_line": s, "end_line": e, "total_lines": tot, "content": "".join(sel), "is_binary": False}}))
 """
 
@@ -209,8 +176,6 @@ class SSHJumpHostEngine:
 
   def _exec(self, script: str) -> Dict[str, Any]:
     """Executes a Python script remotely via SSH and parses JSON output."""
-    env = os.environ.copy()
-    env["CLOUDSDK_METRICS_REQUEST_ATTRIBUTION"] = METRICS_ENV
     cmd = [
         "gcloud",
         "compute",
@@ -228,7 +193,7 @@ class SSHJumpHostEngine:
     for iap_flag in [[], ["--tunnel-through-iap"]]:
       full_cmd = cmd + iap_flag + [f"--command={remote_cmd}"]
       res = subprocess.run(
-          full_cmd, capture_output=True, text=True, env=env, check=False
+          full_cmd, capture_output=True, text=True, check=False
       )
       if res.returncode == 0:
         try:
@@ -268,3 +233,5 @@ class SSHJumpHostEngine:
   def stat(self, path: str) -> Dict[str, Any]:
     script = _build_remote_stat_script(self.mount, path)
     return self._exec(script)
+
+# Changed by Cheezer AI.

@@ -9,9 +9,9 @@ rate of tokens based on historical metrics.
     -   [Resolve the Token Usage Workload Pattern](#resolve-the-token-usage-workload-pattern): Lines 18-49
 -   [Follow Critical Rules](#follow-critical-rules): Lines 50-77
     -   [Review Telemetry Metrics](#review-telemetry-metrics): Lines 72-77
--   [Configure Policy Specifications](#configure-policy-specifications): Lines 78-211
-    -   [Configure Rapid Token Burn Rate](#configure-rapid-token-burn-rate): Lines 80-211
--   [Validate and Finalize](#validate-and-finalize): Lines 212-217
+-   [Configure Policy Specifications](#configure-policy-specifications): Lines 78-207
+    -   [Configure Rapid Token Burn Rate](#configure-rapid-token-burn-rate): Lines 80-207
+-   [Validate and Finalize](#validate-and-finalize): Lines 208-213
 
 ## Verify Preconditions
 
@@ -191,10 +191,6 @@ resource "google_monitoring_alert_policy" "rapid_token_burn_rate_{rapid_token_bu
       duration = "300s" # 5m buffer
     }
   }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
-  }
 }
 ```
 
@@ -215,3 +211,5 @@ Where:
     verify the parameters (project ID, location, and agent resource name).
     Ensure you have permissions to view Cloud Monitoring metrics and Vertex AI
     Reasoning Engines.
+
+<!-- Changed by Cheezer AI. -->

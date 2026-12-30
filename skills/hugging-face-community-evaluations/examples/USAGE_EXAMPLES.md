@@ -22,7 +22,7 @@ If you want to run these same scripts remotely, use the `hugging-face-jobs` skil
 ## Setup
 
 ```bash
-cd skills/hugging-face-evaluation
+cd skills/hugging-face-community-evaluations
 export HF_TOKEN=hf_xxx
 uv --version
 ```
@@ -99,3 +99,5 @@ uv run scripts/lighteval_vllm_uv.py \
 ## Hand-off to Hugging Face Jobs
 
 When local hardware is not enough, switch to the `hugging-face-jobs` skill and run one of these scripts remotely. Keep the script path and args; move the orchestration there.
+
+<!-- Changed by Cheezer AI. -->

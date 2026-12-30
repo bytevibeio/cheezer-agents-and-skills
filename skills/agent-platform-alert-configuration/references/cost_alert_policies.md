@@ -24,7 +24,7 @@ the token usage metric and match the closest one to the target agent:
 
 ```bash
 python3 scripts/check_telemetry.py \
-  --project_id={gcp_project} \
+  --project-id={gcp_project} \
   --location={location} \
   --agent-resource-name "projects/{project_id}/locations/{location}/reasoningEngines/{agent_id}" \
   --query-monitoring-metadata \
@@ -182,12 +182,8 @@ resource "google_monitoring_alert_policy" "rapid_token_burn_rate_{rapid_token_bu
     condition_prometheus_query_language {
       # Using __name__ for metric with special characters.
       query    = {rapid_token_burn_rate_telemetry_query}
-      duration = "300s" # 5m buffer
+      {rapid_token_burn_rate_duration}
     }
-  }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
   }
 }
 ```
@@ -202,9 +198,15 @@ Where:
     the alert condition chosen in the `Telemetry query` section above.
 *   `{rapid_token_burn_rate_telemetry_query}`: The PromQL alert query chosen and
     configured in the previous `Telemetry query` section above.
+*   `{rapid_token_burn_rate_duration}`: `duration = "300s" # 5m buffer` for
+    short-lookback algorithms (`short_window_zscore`, `moving_average`); omit
+    this line entirely for long-lookback algorithms (`long_window_zscore`,
+    `seasonal_decomposition`).
 
 ## Gotchas
 
 *   **Script Failures**: If `check_telemetry.py` fails unexpectedly, verify
     parameters (project ID, location, agent resource name). Ensure you have
     permissions to view metrics and reasoning engines.
+
+<!-- Changed by Cheezer AI. -->

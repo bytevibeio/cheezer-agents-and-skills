@@ -18,12 +18,6 @@ maintenance window checks, and host scheduling remediations.
 > `list_instance_attached_disks`, `start_instance`, `stop_instance`,
 > `reset_instance`, `delete_instance`, `get_zone_operation`
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ---
 
 ## Prerequisites & Environment Setup

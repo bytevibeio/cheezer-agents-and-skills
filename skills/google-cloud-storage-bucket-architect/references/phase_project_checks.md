@@ -18,8 +18,7 @@
 *   **Parallel Execution**: Run the 4 read-only project checks exactly as
     written in `SKILL.md` Step 2, in the same single shell command as the Phase
     2 `gcloud storage buckets describe` check and in the same parallel batch as
-    your reference file reads. Every `gcloud` command MUST keep the inline
-    `CLOUDSDK_METRICS_ENVIRONMENT` append prefix.
+    your reference file reads.
 
 ## Step 2: Interpret and Present Results
 
@@ -53,3 +52,5 @@ Check             | Target / Constraint                       | ✅ Secure Condi
 *   **TLS 1.2 / HTTPS / HMAC**: Enforce `constraints/gcp.restrictTLSVersion`, `constraints/storage.secureHttpTransport`, and `constraints/storage.restrictAuthTypes`.
 *   **Project Liens**: Create a project lien via `gcloud alpha resource-manager liens create` to prevent accidental project deletion.
 ```
+
+<!-- Changed by Cheezer AI. -->

@@ -29,6 +29,12 @@ Defaults and reasoning in `references/deployment-template.md`.
 
 ## Running the deployment
 
+Install the Python dependencies once before running any script:
+
+```bash
+pip install "boto3>=1.34"
+```
+
 For a text-generation LLM (vLLM), first package the pinned model snapshot as a SageMaker `model.tar.gz` artifact and upload it to an account-controlled S3 bucket. SageMaker extracts it under `/opt/ml/model`, so the deployment does not fetch or execute repository code at runtime:
 
 ```bash

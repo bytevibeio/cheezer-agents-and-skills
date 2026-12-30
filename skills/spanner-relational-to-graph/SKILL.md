@@ -9,12 +9,6 @@ Convert an existing Spanner relational schema into a valid, production-ready
 `CREATE OR REPLACE PROPERTY GRAPH` DDL definition while keeping existing
 relational tables intact.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you MUST
-read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites & Cloud Environment Setup
 
 When inspecting a live Spanner instance or verifying DDL (see `spanner-basics`

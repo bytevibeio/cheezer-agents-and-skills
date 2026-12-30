@@ -11,15 +11,6 @@ actionable user impact and scaling bounds.
 
 --------------------------------------------------------------------------------
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-run-alert-configuration)"`
-and append `agent-skills/1.0 (skill:cloud-run-alert-configuration)` to `User-Agent` headers.
-
 ## CRITICAL RULES
 
 *   **Prompt-First Fast Path (Skip Discovery When Named)**:
@@ -49,14 +40,8 @@ and append `agent-skills/1.0 (skill:cloud-run-alert-configuration)` to `User-Age
     *   **Lookbacks $> 25$h** (e.g. 3d/7d Slow Burn): **Omit `duration`
         entirely** (or set to `0s`). Cloud Monitoring rejects PromQL queries
         with `duration` set on lookbacks >25h (`INVALID_ARGUMENT`).
-*   **Terraform Standards & Mandatory Labels**:
+*   **Terraform Standards**:
     *   Output clean, complete `.tf` configurations using `google_monitoring_alert_policy` and `condition_prometheus_query_language` directly in your response.
-    *   **Mandatory User Labels**: Every `google_monitoring_alert_policy` resource MUST include a `user_labels` block containing:
-        ```hcl
-        user_labels = {
-          created-with-google-skill = "cloud-run-alert-configuration"
-        }
-        ```
     *   Include `alert_strategy { auto_close = "604800s" }` and parameterize `notification_channels = var.notification_channels`.
 
 ## WORKFLOW STEPS
@@ -82,7 +67,7 @@ and append `agent-skills/1.0 (skill:cloud-run-alert-configuration)` to `User-Age
 
 ### 3. Terraform Generation & Review
 
-*   Provide the complete HCL configuration in your response with explicitly parameterized defaults and the mandatory `user_labels` block (`created-with-google-skill = "cloud-run-alert-configuration"`).
+*   Provide the complete HCL configuration in your response with explicitly parameterized defaults.
 *   State the applied defaults and remind the user of their ability to override
     any constant.
 *   Provide a clear plain-English breakdown of the PromQL logic and triggering

@@ -48,9 +48,6 @@ resource "google_monitoring_notification_channel" "webhook_notification_channel"
   labels = {
     url = {target_webhook_url}
   }
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-  }
 }
 ```
 
@@ -67,9 +64,6 @@ resource "google_monitoring_notification_channel" "webhook_notification_channel"
   }
   sensitive_labels {
     password = {webhook_password}
-  }
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
   }
 }
 ```
@@ -93,9 +87,6 @@ resource "google_monitoring_notification_channel" "webhook_notification_channel"
   sensitive_labels {
     password = var.webhook_password
   }
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-  }
 }
 ```
 
@@ -114,3 +105,5 @@ Where:
 ## Supporting Links
 
 *   [Webhook Notification Channel Options](https://docs.cloud.google.com/monitoring/support/notification-options.md.txt#webhooks)
+
+<!-- Changed by Cheezer AI. -->

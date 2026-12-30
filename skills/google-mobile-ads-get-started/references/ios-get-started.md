@@ -274,4 +274,6 @@
 
 Additional documentation:
 
--   https://developers.google.com/admob/ios/quick-start.md.txt?utm_source=agent-skills&utm_medium=content&utm_campaign=adr-ss-ai&utm_content=google-mobile-ads-get-started
+-   https://developers.google.com/admob/ios/quick-start.md.txt
+
+<!-- Changed by Cheezer AI. -->

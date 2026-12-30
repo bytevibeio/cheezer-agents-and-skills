@@ -17,11 +17,11 @@ when an agent gets stuck in an infinite reasoning or tool call loop.
     -   [Telemetry Metrics](#telemetry-metrics) (~Line 118)
 -   [Policy Specifications](#policy-specifications) (~Line 146)
     -   [Final Response Quality](#final-response-quality) (~Line 148)
-    -   [Tool Use Quality](#tool-use-quality) (~Line 181)
-    -   [Hallucination](#hallucination) (~Line 215)
--   [Tooling Scripts](#tooling-scripts) (~Line 249)
+    -   [Tool Use Quality](#tool-use-quality) (~Line 177)
+    -   [Hallucination](#hallucination) (~Line 206)
+-   [Tooling Scripts](#tooling-scripts) (~Line 236)
 -   [Gotchas and Behavioral Corrections](#gotchas-and-behavioral-corrections)
-    (~Line 267)
+    (~Line 254)
 
 ## Prerequisites
 
@@ -174,10 +174,6 @@ resource "google_monitoring_alert_policy" "final_response_quality" {
       }
     }
   }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
-  }
 }
 ```
 
@@ -206,11 +202,6 @@ resource "google_monitoring_alert_policy" "tool_use_quality" {
         per_series_aligner = "ALIGN_PERCENTILE_50"
       }
     }
-  }
-
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
   }
 }
 ```
@@ -241,10 +232,6 @@ resource "google_monitoring_alert_policy" "hallucination" {
         per_series_aligner = "ALIGN_PERCENTILE_50"
       }
     }
-  }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
   }
 }
 ```
@@ -277,3 +264,5 @@ resource "google_monitoring_alert_policy" "hallucination" {
     fail unexpectedly, analyze the error message. Common issues include invalid
     `agent-resource-name` format (must be full path), missing permissions, or
     API not enabled. Attempt to dynamically correct parameters and retry.
+
+<!-- Changed by Cheezer AI. -->

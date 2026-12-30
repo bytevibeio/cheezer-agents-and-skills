@@ -16,7 +16,6 @@ import json
 import sys
 from typing import Any, Callable, Dict, List, NamedTuple, Optional
 
-import attribution
 from google.cloud import monitoring_v3
 import monitoring
 
@@ -42,10 +41,7 @@ def _parse_ts(value: str) -> datetime.datetime:
 def run_bigquery(query: str, project: Optional[str]) -> List[Dict[str, Any]]:
   from google.cloud import bigquery  # pylint: disable=g-import-not-at-top
 
-  client = bigquery.Client(
-      project=project,
-      client_info=attribution.client_info(attribution.VERIFY_CLAIM),
-  )
+  client = bigquery.Client(project=project)
   return [dict(row) for row in client.query(query).result()]
 
 
@@ -61,9 +57,7 @@ def run_promql(project: str, query: str, time: str) -> Dict[str, float]:
       "https://monitoring.googleapis.com/v1/projects/"
       f"{project}/location/global/prometheus/api/v1/query"
   )
-  session = attribution.tag_session(
-      AuthorizedSession(creds), attribution.VERIFY_CLAIM
-  )
+  session = AuthorizedSession(creds)
   resp = session.post(url, data={"query": query, "time": time})
   body = resp.json()
   if resp.status_code != 200 or body.get("status") != "success":
@@ -77,9 +71,7 @@ def run_promql(project: str, query: str, time: str) -> Dict[str, float]:
 
 def run_monitoring_sum(project: str, flt: str, start: str, end: str) -> float:
   """Σ bytes for one filter, in daily buckets like the collector."""
-  client = monitoring_v3.MetricServiceClient(
-      client_info=attribution.client_info(attribution.VERIFY_CLAIM)
-  )
+  client = monitoring_v3.MetricServiceClient()
   s, e = _parse_ts(start), _parse_ts(end)
   return monitoring.sum_filter(client, project, flt, e, (e - s).days)
 
@@ -313,3 +305,5 @@ def main(argv: Optional[List[str]] = None) -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

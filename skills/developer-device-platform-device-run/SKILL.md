@@ -54,12 +54,6 @@ https://docs.cloud.google.com/developer-device-platform/device-run.md.txt and
 https://docs.cloud.google.com/sdk/gcloud/reference/beta/device-run. For dry
 runs, show the commands instead of running them.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Setup
 
 Run these checks once per environment. Do not assume tools are installed, and

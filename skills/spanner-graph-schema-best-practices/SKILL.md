@@ -9,12 +9,6 @@ Design and optimize physical table layouts, primary keys, secondary indexes, and
 graph topologies for **Spanner Graph** (`CREATE PROPERTY GRAPH`) to maximize
 performance.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Safety & Verification Rules
 
 - **Obtain Confirmation Before Mutating Remote Databases**: Do not execute

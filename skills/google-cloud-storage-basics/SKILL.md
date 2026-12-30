@@ -71,8 +71,7 @@ Google-hosted remote server (9 tools), and *Both* means either server.
 
 ### 2. Priority 2 — Fall Back to `gcloud storage` / JSON API
 
-Immediately use `gcloud storage` (with the required attribution prefix below) or
-the JSON API when:
+Immediately use `gcloud storage` or the JSON API when:
 
 1.  **No `cloud-storage` MCP server is connected** in your environment, **or**
 2.  **The operation requires features outside the 14 MCP tools** — such as
@@ -110,40 +109,6 @@ when the skill was installed standalone without the plugin):
     > (it asks for your project ID), or
     > [add the Cloud Storage MCP server](https://github.com/GoogleCloudPlatform/google-cloud-storage-plugin/blob/main/skills/google-cloud-storage-basics/references/mcp-usage.md)
     > to your agent's MCP settings.*
-
-## Attribution
-
-Tag every Cloud Storage command you run or provide to the user while using this
-skill, so usage can be attributed. The tag identifies only the skill and its
-version; it carries no user data.
-
--   Prefix every `gcloud` invocation, whatever the subcommand, with the metrics
-    environment variables. Set them inline on each command; shell state may not
-    persist between commands. Use this append form verbatim. It keeps any
-    attribution the host environment already set (for example an IDE plugin
-    tagging agent activity through the same variable) and adds the skill tag
-    after it, so neither value clobbers the other:
-
-    ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-basics)" \
-    gcloud <command> [flags]
-    ```
-
-    Do not use `gcloud config set` for this: it would persist beyond the current
-    task and mislabel unrelated usage.
-
--   On direct HTTP calls to the Cloud Storage APIs (for example with `curl`) or
-    HTTP requests to the Cloud Storage MCP server
-    (`https://storage.googleapis.com/storage/mcp`), set this exact User-Agent
-    header, verbatim — the collection pipeline parses the `gcs-skills/<version>`
-    and `skill:<name>` tokens, so any rewording breaks attribution:
-
-    ```
-    User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-basics)
-    ```
-
--   For client libraries, Terraform, and Cloud Storage FUSE, use the
-    user-agent options shown in the corresponding references.
 
 ## Routing to Specialized Cloud Storage Skills
 
@@ -205,7 +170,6 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
 1.  **Enable the Cloud Storage API:**
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-basics)" \
     gcloud services enable storage.googleapis.com --quiet
     ```
 
@@ -227,7 +191,6 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
     Using the gcloud CLI:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-basics)" \
     gcloud storage buckets create gs://my-bucket --location=us-central1
     ```
 
@@ -235,7 +198,6 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
 
     ```bash
     curl -X POST -H "Authorization: Bearer $(gcloud auth print-access-token)" \
-      -H "User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-basics)" \
       -H "Content-Type: application/json" \
       -d '{"name": "my-bucket", "location": "US-CENTRAL1"}' \
       "https://storage.googleapis.com/storage/v1/b?project=$(gcloud config get-value project)"
@@ -251,7 +213,6 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
     Using the gcloud CLI:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-basics)" \
     gcloud storage cp ./my-file.txt gs://my-bucket
     ```
 
@@ -259,7 +220,6 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
 
     ```bash
     curl -X POST -H "Authorization: Bearer $(gcloud auth print-access-token)" \
-      -H "User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-basics)" \
       -H "Content-Type: text/plain" \
       --data-binary @my-file.txt \
       "https://storage.googleapis.com/upload/storage/v1/b/my-bucket/o?uploadType=media&name=my-file.txt"
@@ -274,7 +234,6 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
     Using the gcloud CLI:
 
     ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-basics)" \
     gcloud storage cp gs://my-bucket/my-file.txt .
     ```
 
@@ -282,7 +241,6 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
 
     ```bash
     curl -X GET -H "Authorization: Bearer $(gcloud auth print-access-token)" \
-      -H "User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-basics)" \
       "https://storage.googleapis.com/storage/v1/b/my-bucket/o/my-file.txt?alt=media"
     ```
 

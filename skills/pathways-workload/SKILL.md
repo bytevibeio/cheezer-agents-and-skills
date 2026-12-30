@@ -8,12 +8,6 @@ description: "Debugs failed, crashing or hung Pathways on Cloud workloads (JAX t
 This skill provides comprehensive instructions, debugging playbooks, and helper
 utilities to troubleshoot Pathways on Cloud GKE workloads.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 --------------------------------------------------------------------------------
 
 ## Overview
@@ -164,6 +158,9 @@ component exist in its image.
 --------------------------------------------------------------------------------
 
 ## Step 1.5: Quick Triage - Preflight, Then Crash Sweep
+
+Prerequisite: `scripts/debug_workload.py` requires the `absl-py` package.
+Install it once before running the commands below with `pip install absl-py`.
 
 First run the preflight check. It verifies that you can read the project's logs
 and that the workload logged in the time window. An empty result from any

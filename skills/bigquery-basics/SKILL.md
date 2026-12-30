@@ -11,21 +11,11 @@ separates compute and storage, allowing them to scale independently while
 providing built-in machine learning, geospatial analysis, and business
 intelligence capabilities.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:bigquery-basics)"`
-and append `agent-skills/1.0 (skill:bigquery-basics)` to `User-Agent` headers.
-
 ## Setup and Basic Usage
 
 1.  **Enable the BigQuery API:**
 
     ```bash
-    CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:bigquery-basics)" \
     gcloud services enable bigquery.googleapis.com --quiet
     ```
 
@@ -93,9 +83,6 @@ and append `agent-skills/1.0 (skill:bigquery-basics)` to `User-Agent` headers.
 
 - [IAM & Security](references/iam-security.md): Roles, permissions, and data
   governance best practices.
-
-- [Usage Attribution](references/attribution.md): Standardized usage attribution
-  tags for `gcloud` CLI, REST API, and MCP requests.
 
 *If you need product information not found in these references, use the
 Developer Knowledge MCP server `search_documents` tool.*

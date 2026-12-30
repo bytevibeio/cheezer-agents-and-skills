@@ -1,6 +1,6 @@
 # Tauri Multi-Window & Events Quick Reference
 
-> Quick-lookup tables and decision frameworks. See [SKILL.md](../SKILL.md) for patterns and red flags. See [examples/core.md](examples/core.md) for full code examples.
+> Quick-lookup tables and decision frameworks. See [SKILL.md](SKILL.md) for patterns and red flags. See [examples/core.md](examples/core.md) for full code examples.
 
 ---
 

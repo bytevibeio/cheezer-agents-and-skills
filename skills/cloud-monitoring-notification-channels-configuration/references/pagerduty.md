@@ -46,9 +46,6 @@ resource "google_monitoring_notification_channel" "pagerduty_notification_channe
   sensitive_labels {
     service_key = {target_pagerduty_service_key}
   }
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-  }
 }
 ```
 
@@ -66,9 +63,6 @@ resource "google_monitoring_notification_channel" "pagerduty_notification_channe
   type         = "pagerduty"
   sensitive_labels {
     service_key = var.pagerduty_service_key
-  }
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
   }
 }
 ```
@@ -89,3 +83,5 @@ Where:
 ## Supporting Links
 
 *   [PagerDuty Notification Channel Options](https://docs.cloud.google.com/monitoring/support/notification-options.md.txt#pagerduty)
+
+<!-- Changed by Cheezer AI. -->

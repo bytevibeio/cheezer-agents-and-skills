@@ -1,6 +1,8 @@
 """
 Production-ready REST API template using FastAPI.
 Includes pagination, filtering, error handling, and best practices.
+
+Install first: pip install fastapi uvicorn "pydantic[email]"
 """
 
 from fastapi import FastAPI, HTTPException, Query, Path, Depends, status

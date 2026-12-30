@@ -22,6 +22,14 @@ import sys
 from typing import Any
 
 
+def _pick(d: dict[str, Any], *keys: str) -> Any:
+    """Return the first non-None value among ``keys``."""
+    for k in keys:
+        if d.get(k) is not None:
+            return d.get(k)
+    return None
+
+
 def _summary_by_name(result: dict[str, Any]) -> dict[str, dict[str, Any]]:
     """Index summary metrics by metric_name."""
     out = {}
@@ -29,9 +37,11 @@ def _summary_by_name(result: dict[str, Any]) -> dict[str, dict[str, Any]]:
         name = s.get("metric_name") or s.get("metricName")
         if name:
             out[name] = {
-                "mean_score": s.get("mean_score") or s.get("meanScore"),
-                "pass_rate": s.get("pass_rate") or s.get("passRate"),
-                "num_cases": s.get("num_cases") or s.get("numCases"),
+                "mean_score": _pick(s, "mean_score", "meanScore"),
+                "pass_rate": _pick(s, "pass_rate", "passRate"),
+                "num_cases": _pick(
+                    s, "num_cases_total", "num_cases", "numCasesTotal", "numCases"
+                ),
             }
     return out
 
@@ -203,3 +213,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Changed by Cheezer AI.

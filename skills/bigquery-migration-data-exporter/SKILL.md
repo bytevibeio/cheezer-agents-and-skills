@@ -20,12 +20,6 @@ connector dependencies**.
 > It automatically discovers all physical tables and target BigQuery logical
 > types from `metadata/config/*.yaml`.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Before you begin
 
 1.  **Google Cloud CLI & Project Setup**: When reading translation outputs or

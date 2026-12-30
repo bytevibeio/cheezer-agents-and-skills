@@ -41,17 +41,6 @@ The Interactions API is the modern, recommended way to execute Generative AI age
 > Parameters like `tools`, `system_instruction`, and `generation_config` are
 > turn-scoped. They **MUST** be passed with each interaction request.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gemini-interactions-api)"`
-and append
-`agent-skills/1.0 (skill:gemini-interactions-api)`
-to `User-Agent` headers.
-
 ## 1. Authentication
 
 Before running any code, ensure you are authenticated with Application Default Credentials (ADC) and have the necessary API enabled.

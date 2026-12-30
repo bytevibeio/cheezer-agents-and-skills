@@ -10,24 +10,24 @@ policies using `condition_prometheus_query_language`.
 
 # Table of Contents
 
-- [Enforce Mandatory Kubernetes and GKE Alerting Guardrails](#enforce-mandatory-kubernetes-and-gke-alerting-guardrails): Lines 32-133
-- [Alert on Latency](#alert-on-latency): Lines 134-177
-  - [Query Standard Prometheus HTTP Latency Metrics](#query-standard-prometheus-http-latency-metrics): Lines 139-153
-  - [Query OpenTelemetry HTTP Latency Metrics](#query-opentelemetry-http-latency-metrics): Lines 154-177
-- [Alert on Traffic Rate and Outages](#alert-on-traffic-rate-and-outages): Lines 178-250
-  - [Query Request Rate](#query-request-rate): Lines 183-195
-  - [Detect Traffic Drops and Outages](#detect-traffic-drops-and-outages): Lines 196-250
-  - [Compare Historical Traffic Using Default Zero](#compare-historical-traffic-using-default-zero): Lines 207-235
-  - [Detect Missing Series Using Absent](#detect-missing-series-using-absent): Lines 236-250
-- [Alert on Multi Window Multi Burn Rate SLO Errors](#alert-on-multi-window-multi-burn-rate-slo-errors): Lines 251-481
-  - [Configure a Fast Burn Rate Alert](#configure-a-fast-burn-rate-alert): Lines 315-370
-  - [Configure a Medium Burn Rate Alert](#configure-a-medium-burn-rate-alert): Lines 371-424
-  - [Configure a Slow Burn Rate Alert](#configure-a-slow-burn-rate-alert): Lines 425-481
-- [Alert on Memory Saturation](#alert-on-memory-saturation): Lines 482-522
-  - [Calculate Memory Utilization Against Limits](#calculate-memory-utilization-against-limits): Lines 491-522
-- [Monitor Cluster Health and Infrastructure](#monitor-cluster-health-and-infrastructure): Lines 523-562
-  - [Alert on Pod CrashLooping and Container Restarts](#alert-on-pod-crashlooping-and-container-restarts): Lines 527-547
-  - [Alert on Unready Kubernetes Nodes](#alert-on-unready-kubernetes-nodes): Lines 548-562
+- [Enforce Mandatory Kubernetes and GKE Alerting Guardrails](#enforce-mandatory-kubernetes-and-gke-alerting-guardrails): Lines 32-127
+- [Alert on Latency](#alert-on-latency): Lines 128-171
+  - [Query Standard Prometheus HTTP Latency Metrics](#query-standard-prometheus-http-latency-metrics): Lines 133-147
+  - [Query OpenTelemetry HTTP Latency Metrics](#query-opentelemetry-http-latency-metrics): Lines 148-171
+- [Alert on Traffic Rate and Outages](#alert-on-traffic-rate-and-outages): Lines 172-244
+  - [Query Request Rate](#query-request-rate): Lines 177-189
+  - [Detect Traffic Drops and Outages](#detect-traffic-drops-and-outages): Lines 190-244
+  - [Compare Historical Traffic Using Default Zero](#compare-historical-traffic-using-default-zero): Lines 201-229
+  - [Detect Missing Series Using Absent](#detect-missing-series-using-absent): Lines 230-244
+- [Alert on Multi Window Multi Burn Rate SLO Errors](#alert-on-multi-window-multi-burn-rate-slo-errors): Lines 245-475
+  - [Configure a Fast Burn Rate Alert](#configure-a-fast-burn-rate-alert): Lines 309-364
+  - [Configure a Medium Burn Rate Alert](#configure-a-medium-burn-rate-alert): Lines 365-418
+  - [Configure a Slow Burn Rate Alert](#configure-a-slow-burn-rate-alert): Lines 419-475
+- [Alert on Memory Saturation](#alert-on-memory-saturation): Lines 476-516
+  - [Calculate Memory Utilization Against Limits](#calculate-memory-utilization-against-limits): Lines 485-516
+- [Monitor Cluster Health and Infrastructure](#monitor-cluster-health-and-infrastructure): Lines 517-556
+  - [Alert on Pod CrashLooping and Container Restarts](#alert-on-pod-crashlooping-and-container-restarts): Lines 521-541
+  - [Alert on Unready Kubernetes Nodes](#alert-on-unready-kubernetes-nodes): Lines 542-556
 
 ## Enforce Mandatory Kubernetes and GKE Alerting Guardrails
 
@@ -70,14 +70,12 @@ configuring Kubernetes alerts, you MUST:
     (`resources.limits`) must be defined in pod specs for saturation alerts to
     resolve, and provide a clear plain-English explanation of the alert and
     thresholds.
-3.  **Mandatory Terraform Variables (`project_id`, `cluster_name`, `namespace`)
-    and `user_labels`**: In EVERY Kubernetes Terraform HCL configuration
+3.  **Mandatory Terraform Variables (`project_id`, `cluster_name`,
+    `namespace`)**: In EVERY Kubernetes Terraform HCL configuration
     (including cluster-wide and multi-service latency and SLO alerts), you
     **MUST** define `variable "project_id"`, `variable "cluster_name"`, and
-    `variable "namespace"` blocks, interpolate all three (`var.project_id`,
-    `${var.cluster_name}`, `${var.namespace}`), and include `user_labels = {
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration" }` in
-    every `google_monitoring_alert_policy` resource:
+    `variable "namespace"` blocks, and interpolate all three (`var.project_id`,
+    `${var.cluster_name}`, `${var.namespace}`):
 
 ```hcl
 variable "project_id" {
@@ -114,10 +112,6 @@ resource "google_monitoring_alert_policy" "k8s_alert_example" {
       duration                  = "300s"
       disable_metric_validation = true
     }
-  }
-
-  user_labels = {
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
   }
 }
 ```
@@ -560,3 +554,5 @@ kube_node_status_condition{
 *   **Trigger**: When the value is `0`, the node is NotReady.
 *   **Buffer**: Use `duration = "300s"` to account for transient network blips
     or node drainage during GKE node pool upgrades.
+
+<!-- Changed by Cheezer AI. -->

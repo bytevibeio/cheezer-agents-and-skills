@@ -16,33 +16,6 @@ how to tune the mount to the workload, and how to root-cause a mount that is
 slow or expensive. For installation and first-mount basics, see the
 google-cloud-storage-basics skill.
 
-## Attribution
-
-Tag every Cloud Storage command you run or provide to the user while using this
-skill, so usage can be attributed. The tag identifies only the skill and its
-version; it carries no user data.
-
--   Prefix every `gcloud` invocation, whatever the subcommand, with the metrics
-    environment variables. Set them inline on each command; shell state may not
-    persist between commands:
-
-    ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-fuse)" \
-        gcloud <command> [flags]
-    ```
-
-    Do not use `gcloud config set` for this: it would persist beyond the current
-    task and mislabel unrelated usage.
-
--   On direct HTTP calls to the Cloud Storage APIs (for example with `curl`),
-    set this exact User-Agent header, verbatim — the collection pipeline parses
-    the `gcs-skills/<version>` and `skill:<name>` tokens, so any rewording
-    breaks attribution:
-
-    ```
-    User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-fuse)
-    ```
-
 ## Step 1 — Fit Gate (always run this first)
 
 **Never produce mount guidance before the fit gate.** A mount is the right

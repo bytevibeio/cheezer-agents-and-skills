@@ -13,23 +13,22 @@ agent latency and high error rates with model and tool requests.
 >    * **Duplicate Policy Scanner**: `python3 scripts/agent_platform/scan_duplicates.py monitoring/`
 > 3. If Online Monitor provisioning or Telemetry enablement is not pre-approved in the prompt, you **MUST** warn the user about the potential billing costs of **both** the **Online Monitor** and **Telemetry (Cloud Trace/Logging export)** and include an explicit direct question asking the user for approval before configuring or provisioning them.
 > 4. Always prompt the user to ask whether they would like to configure notification channels if none were provided.
-> 5. Include a `user_labels` block with `created-with-google-skill = "cloud-monitoring-alert-configuration"` on every `google_monitoring_alert_policy` resource.
 
 ## Table of Contents
 
--   [Verify Prerequisites](#verify-prerequisites): Lines 34-110
-    -   [Prepare SQL Metric Prerequisites](#prepare-sql-metric-prerequisites): Lines 36-82
-    -   [Prepare PromQL Metric Prerequisites](#prepare-promql-metric-prerequisites): Lines 83-110
--   [Follow Critical Rules](#follow-critical-rules): Lines 111-149
-    -   [Review Telemetry Metrics](#review-telemetry-metrics): Lines 136-149
--   [Configure Policy Specifications](#configure-policy-specifications): Lines 150-587
-    -   [Configure Latency Alerts](#configure-latency-alerts): Lines 152-286
-    -   [Configure Error Rate Fast Burn SLO (1-Hour and 5-Minute Windows)](#configure-error-rate-fast-burn-slo-1-hour-and-5-minute-windows): Lines 287-382
-    -   [Configure Error Rate Slow Burn SLO (3-Day and 6-Hour Windows)](#configure-error-rate-slow-burn-slo-3-day-and-6-hour-windows): Lines 383-440
-    -   [Configure Model Call Error Rate Alerts](#configure-model-call-error-rate-alerts): Lines 441-514
-    -   [Configure Tool Call Error Rate Alerts](#configure-tool-call-error-rate-alerts): Lines 515-587
--   [Run Tooling Scripts](#run-tooling-scripts): Lines 588-610
--   [Validate and Finalize](#validate-and-finalize): Lines 611-663
+-   [Verify Prerequisites](#verify-prerequisites): Lines 33-109
+    -   [Prepare SQL Metric Prerequisites](#prepare-sql-metric-prerequisites): Lines 35-81
+    -   [Prepare PromQL Metric Prerequisites](#prepare-promql-metric-prerequisites): Lines 82-109
+-   [Follow Critical Rules](#follow-critical-rules): Lines 110-148
+    -   [Review Telemetry Metrics](#review-telemetry-metrics): Lines 135-148
+-   [Configure Policy Specifications](#configure-policy-specifications): Lines 149-566
+    -   [Configure Latency Alerts](#configure-latency-alerts): Lines 151-281
+    -   [Configure Error Rate Fast Burn SLO (1-Hour and 5-Minute Windows)](#configure-error-rate-fast-burn-slo-1-hour-and-5-minute-windows): Lines 282-373
+    -   [Configure Error Rate Slow Burn SLO (3-Day and 6-Hour Windows)](#configure-error-rate-slow-burn-slo-3-day-and-6-hour-windows): Lines 374-427
+    -   [Configure Model Call Error Rate Alerts](#configure-model-call-error-rate-alerts): Lines 428-497
+    -   [Configure Tool Call Error Rate Alerts](#configure-tool-call-error-rate-alerts): Lines 498-566
+-   [Run Tooling Scripts](#run-tooling-scripts): Lines 567-589
+-   [Validate and Finalize](#validate-and-finalize): Lines 590-642
 
 ## Verify Prerequisites
 
@@ -270,10 +269,6 @@ EOT
     mime_type = "text/markdown"
     subject   = "Agent Reliability - Latency {latency_algorithm_name_long} on $${metric.label.gen_ai_agent_name}"
   }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
-  }
 }
 ```
 
@@ -367,10 +362,6 @@ resource "google_monitoring_alert_policy" "error_rate_fast_burn" {
     mime_type = "text/markdown"
     subject   = "Error Rate Fast Burn (1h/5m) on $${metric.label.gen_ai_agent_name}"
   }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
-  }
 }
 ```
 
@@ -424,10 +415,6 @@ EOT
     content   = "Slow Burn error rate SLO violation detected."
     mime_type = "text/markdown"
     subject   = "Error Rate Slow Burn (3d/6h) on $${metric.label.gen_ai_agent_name}"
-  }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
   }
 }
 ```
@@ -498,10 +485,6 @@ EOT
     }
   }
 
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
-  }
-
   notification_channels = [google_monitoring_notification_channel.email.name]
 }
 ```
@@ -569,10 +552,6 @@ EOT
         threshold  = 0
       }
     }
-  }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
   }
 
   notification_channels = [google_monitoring_notification_channel.email.name]
@@ -661,3 +640,5 @@ Where:
 *   **Handle Script Failures**: If `list_trace_scope_table_names.py` fails
     unexpectedly, verify the project ID and ensure you have permissions to view
     trace scopes and linked datasets.
+
+<!-- Changed by Cheezer AI. -->

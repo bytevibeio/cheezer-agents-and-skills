@@ -9,10 +9,10 @@ errors in their deployed agents.
     -   [Enable Cloud Audit Logs and Cloud Logging](#enable-cloud-audit-logs-and-cloud-logging): Lines 19-26
     -   [Retrieve the Log Scope Observability Analytics Table](#retrieve-the-log-scope-observability-analytics-table): Lines 27-33
     -   [Link the BigQuery Dataset](#link-the-bigquery-dataset): Lines 34-76
--   [Follow Critical Rules](#follow-critical-rules): Lines 77-182
-    -   [Configure High IAM Permission Denied Trigger Rate](#configure-high-iam-permission-denied-trigger-rate): Lines 86-182
--   [Run Tooling Scripts](#run-tooling-scripts): Lines 183-190
--   [Validate and Finalize](#validate-and-finalize): Lines 191-197
+-   [Follow Critical Rules](#follow-critical-rules): Lines 77-178
+    -   [Configure High IAM Permission Denied Trigger Rate](#configure-high-iam-permission-denied-trigger-rate): Lines 86-178
+-   [Run Tooling Scripts](#run-tooling-scripts): Lines 179-186
+-   [Validate and Finalize](#validate-and-finalize): Lines 187-193
 
 ## Verify Prerequisites
 
@@ -167,10 +167,6 @@ resource "google_monitoring_alert_policy" "high_iam_permission_denied_trigger_ra
       }
     }
   }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
-  }
 }
 ```
 
@@ -195,3 +191,5 @@ Where:
     Cloud Logging scopes and linked datasets. If no table is found, verify
     whether a linked BigQuery dataset exists as described in
     [Verify Prerequisites](#verify-prerequisites).
+
+<!-- Changed by Cheezer AI. -->

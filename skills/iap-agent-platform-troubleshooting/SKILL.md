@@ -30,16 +30,6 @@ identity and send traffic through Agent Gateway.
 -   **Stop on missing access.** If a read fails with `PERMISSION_DENIED`,
     report the missing role instead of working around it.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:iap-agent-platform-troubleshooting)"`
-and append `agent-skills/1.0 (skill:iap-agent-platform-troubleshooting)` to
-`User-Agent` headers.
-
 ## Tool selection
 
 Prefer the read tools of a connected Google Cloud remote MCP server over the
@@ -262,9 +252,5 @@ and check again.
 -   [ ] No fix turns off IAP or switches enforcement to dry run, because that
     removes egress protection for every agent behind the gateway.
 -   [ ] Every placeholder is filled in from command output.
--   [ ] Commands printed for the user don't include
-    `CLOUDSDK_METRICS_REQUEST_ATTRIBUTION` or the attribution `User-Agent`
-    string, because the tag is only for commands you run yourself (see
-    [attribution.md](references/attribution.md)).
 
 <!-- Changed by Cheezer AI. -->

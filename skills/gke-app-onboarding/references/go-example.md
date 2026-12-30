@@ -75,6 +75,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: my-app
+  namespace: my-app # Replace with your namespace
 spec:
   selector:
     app: my-app
@@ -83,3 +84,5 @@ spec:
     targetPort: 8080
   type: ClusterIP
 ```
+
+<!-- Changed by Cheezer AI. -->

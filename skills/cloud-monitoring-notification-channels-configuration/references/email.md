@@ -20,9 +20,6 @@ resource "google_monitoring_notification_channel" "email_notification_channel" {
   labels = {
     email_address = {target_email_address}
   }
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-  }
 }
 ```
 
@@ -31,3 +28,5 @@ Where:
 *   `{gcp_project}`: The GCP project ID to deploy the notification channel to.
 *   `{target_email_address}`: The target email address to send notifications to
     through the channel.
+
+<!-- Changed by Cheezer AI. -->

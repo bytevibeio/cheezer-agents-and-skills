@@ -12,15 +12,6 @@ This reference covers running batch processing and high-performance computing
 > `describe_k8s_resource`, `get_k8s_logs`, `delete_k8s_resource`,
 > `list_k8s_events`
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-batch-hpc)"`
-and append `agent-skills/1.0 (skill:gke-batch-hpc)` to `User-Agent` headers.
-
 ## When to Use
 
 -   Running batch data processing pipelines

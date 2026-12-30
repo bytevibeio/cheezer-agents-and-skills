@@ -1,0 +1,63 @@
+{
+  "skill_name": "sui-client",
+  "source_constraint": "All expected outputs and expectations are grounded exclusively in docs.sui.io.",
+  "evals": [
+    {
+      "id": "sui-client-faucet",
+      "prompt": "How do I get SUI tokens for testing? Where is the faucet?",
+      "expected_output": "Multiple faucet methods including web, CLI (`sui client faucet`, which uses the active network: Devnet, Testnet or Localnet), Discord, and SDK, with the official URL.",
+      "expectations": [
+        "The response provides the official faucet URL: faucet.sui.io",
+        "The response shows `sui client faucet` as a way to request test SUI from the CLI",
+        "The response mentions that faucet requests are rate limited"
+      ],
+      "sources": [
+        "https://docs.sui.io/getting-started/onboarding/get-coins"
+      ]
+    },
+    {
+      "id": "sui-client-create-and-fund-wallet",
+      "prompt": "How do I create a wallet and fund it with the devnet faucet using only the CLI?",
+      "expected_output": "Step-by-step CLI commands from first-time setup through funded address.",
+      "expectations": [
+        "The response starts with sui client (or sui client -y) to trigger first-time configuration",
+        "The response mentions that this creates a new key pair, address, and recovery phrase",
+        "The response warns to save the recovery phrase immediately as it is only displayed once",
+        "The response shows how to switch to devnet: sui client switch --env devnet",
+        "The response shows how to request Devnet tokens with `sui client faucet`",
+        "The response shows how to verify: sui client balance or sui client gas"
+      ],
+      "sources": [
+        "https://docs.sui.io/getting-started/onboarding/configure-sui-client",
+        "https://docs.sui.io/getting-started/onboarding/get-coins"
+      ]
+    },
+    {
+      "id": "sui-client-no-gas-coin-error",
+      "prompt": "I get 'Cannot find gas coin for signer address' when trying to execute a transaction. What's wrong?",
+      "expected_output": "An explanation of gas coin issues and how to check and fix them.",
+      "expectations": [
+        "The response explains that the error means the address has no SUI coin objects with sufficient balance for gas",
+        "The response suggests checking balance with sui client balance or sui client gas",
+        "The response suggests getting tokens from the faucet if the balance is zero",
+        "The response explains that if no single SUI coin covers the gas budget, merging coins into one larger coin fixes the error"
+      ],
+      "sources": [
+        "https://docs.sui.io/getting-started/onboarding/get-coins"
+      ]
+    },
+    {
+      "id": "sui-client-merge-coins-and-transfer",
+      "prompt": "How do I merge coins and transfer SUI from the CLI?",
+      "expected_output": "Examples using sui client ptb for coin merging and transfers, not legacy helpers.",
+      "expectations": [
+        "The response shows merging coins with `sui client ptb --merge-coins`",
+        "The response shows transferring SUI with `sui client ptb --transfer-objects`",
+        "The response presents `sui client ptb` as the preferred CLI method over single-purpose helper commands such as `sui client merge-coin` (naming a specific helper is not required)"
+      ],
+      "sources": [
+        "https://docs.sui.io/references/cli/client"
+      ]
+    }
+  ]
+}

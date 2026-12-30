@@ -9,12 +9,6 @@ Wires an Apigee proxy in as an **ext-proc callout** on a GCP Agent Gateway. The
 proxy is a **processor, not an API proxy**: it has no backend, inspects the LLM
 request and response the gateway hands it, and returns a verdict.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 You build the proxy; the user does not.
 
 **Two modes, one schema. Decide which before anything else, and say which.**

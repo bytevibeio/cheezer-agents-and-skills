@@ -54,29 +54,11 @@ This skill provides comprehensive guidance for building production ML pipelines 
    - Blue-green deployment strategies
    - Rollback mechanisms
 
-### Reference Documentation
-
-See the `references/` directory for detailed guides:
-
-- **data-preparation.md** - Data cleaning, validation, and feature engineering
-- **model-training.md** - Training workflows and best practices
-- **model-validation.md** - Validation strategies and metrics
-- **model-deployment.md** - Deployment patterns and serving architectures
-
-### Assets and Templates
-
-The `assets/` directory contains:
-
-- **pipeline-dag.yaml.template** - DAG template for workflow orchestration
-- **training-config.yaml** - Training configuration template
-- **validation-checklist.md** - Pre-deployment validation checklist
-
 ## Usage Patterns
 
 ### Basic Pipeline Setup
 
 ```python
-# 1. Define pipeline stages
 stages = [
     "data_ingestion",
     "data_validation",
@@ -85,9 +67,6 @@ stages = [
     "model_validation",
     "model_deployment"
 ]
-
-# 2. Configure dependencies
-# See assets/pipeline-dag.yaml.template for full example
 ```
 
 ### Production Workflow
@@ -187,7 +166,6 @@ Start with the basics and gradually add complexity:
 ### Batch Training Pipeline
 
 ```yaml
-# See assets/pipeline-dag.yaml.template
 stages:
   - name: data_preparation
     dependencies: []
@@ -204,7 +182,6 @@ stages:
 ```python
 # Stream processing for real-time features
 # Combined with batch training
-# See references/data-preparation.md
 ```
 
 ### Continuous Training
@@ -212,7 +189,6 @@ stages:
 ```python
 # Automated retraining on schedule
 # Triggered by data drift detection
-# See references/model-training.md
 ```
 
 ## Troubleshooting

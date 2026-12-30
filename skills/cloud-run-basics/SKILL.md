@@ -19,15 +19,6 @@ types:
     workloads, for example, Kafka consumers, Pub/Sub pull queues, or RabbitMQ
     consumers.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-run-basics)"`
-and append `agent-skills/1.0 (skill:cloud-run-basics)` to `User-Agent` headers.
-
 ## Prerequisites
 
 1.  Enable the Cloud Run Admin API and Cloud Build APIs:

@@ -14,15 +14,11 @@ for Prometheus (GMP).
 > `get_k8s_cluster_info`, `describe_k8s_resource`. **CLI-only:** `gcloud
 > container clusters update --monitoring=...`, `gcloud logging read`
 
-## Usage Attribution
+## Live Commands
 
 Do not run live `kubectl`, `gcloud`, or `curl` commands unless the user names a
 target cluster/project or asks to inspect a live cluster (output commands and
-queries with placeholders, and skip [Usage Attribution](references/attribution.md)).
-Before running any live command, read [Usage Attribution](references/attribution.md),
-prefix `gcloud` with `CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-observability)"`,
-and append `agent-skills/1.0 (skill:gke-observability)` to `User-Agent` headers
-(never in generated scripts, Terraform, or user-facing code).
+queries with placeholders).
 
 ## Sub-Skill Reference Routing (Progressive Disclosure)
 

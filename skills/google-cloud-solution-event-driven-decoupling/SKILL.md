@@ -13,12 +13,6 @@ end-to-end migration sequence for architecture journeys, or load **only** the
 single phase reference needed for a focused design, code, or troubleshooting
 request.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Progressive disclosure: load only the phase you need
 
 | Phase & module | Reference to load | Produces | Load when |

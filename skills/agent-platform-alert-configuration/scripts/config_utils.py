@@ -68,7 +68,7 @@ def get_max_lookback_hours(query: str) -> float:
       max_hours = hours
 
   # Check offsets
-  offset_matches = re.finditer(r"\boffset\s+(\S+)", query)
+  offset_matches = re.finditer(r"\boffset\s+([^\s(),]+)", query)
   for match in offset_matches:
     offset_str = match.group(1)
     hours = parse_promql_duration(offset_str)
@@ -140,7 +140,7 @@ def lint_query(query: str) -> list[str]:
       )
 
   # 4. Lookback offset range validation (e.g. offset 1w, offset 1d)
-  offset_matches = re.finditer(r"\boffset\s+(\S+)", query)
+  offset_matches = re.finditer(r"\boffset\s+([^\s(),]+)", query)
   for match in offset_matches:
     offset_str = match.group(1)
     if not re.match(r"^\d+[smhdw]$", offset_str):
@@ -216,7 +216,7 @@ def extract_alert_policies(hcl_content: str) -> list[dict]:
             break
 
     if end_pos == -1:
-      continue
+      raise ValueError(f"Unclosed resource block '{resource_name}'")
 
     block_content = hcl_content[start_pos:end_pos]
 
@@ -262,6 +262,7 @@ def extract_alert_policies(hcl_content: str) -> list[dict]:
         ("latency", "latency", "latency"),
         ("slo_burn_rate_fast", "fast", "slo_fast"),
         ("slo_burn_rate_slow", "slow", "slo_slow"),
+        ("rapid_token_burn_rate", "token burn rate", "cost_token_burn_rate"),
     ]
     for res_pat, disp_pat, sig in rules:
       if res_pat in res_lower or disp_pat in disp_lower:
@@ -317,3 +318,5 @@ def extract_alert_policies(hcl_content: str) -> list[dict]:
     })
 
   return policies
+
+# Changed by Cheezer AI.

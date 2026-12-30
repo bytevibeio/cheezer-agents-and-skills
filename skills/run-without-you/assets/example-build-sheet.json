@@ -1,0 +1,14 @@
+{
+  "agent_name": "example-agent",
+  "goal": "Run the nightly audit and report the result.",
+  "primitives": {
+    "agent": {"model": "claude-sonnet-4-5"},
+    "environment": {"type": "cloud"},
+    "outcome": {
+      "rubric": ["The audit covers all configured checks.", "The report states a clear pass or fail verdict."]
+    },
+    "deployment": {
+      "schedule": {"expression": "0 9 * * *", "timezone": "UTC"}
+    }
+  }
+}

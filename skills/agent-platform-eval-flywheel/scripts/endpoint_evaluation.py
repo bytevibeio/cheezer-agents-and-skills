@@ -185,5 +185,13 @@ if __name__ == "__main__":
 Evaluation Summary Metrics:
 {result.summary_metrics}
 {"-" * 20}
-Evaluation Details (first 5 rows):
-{result.metrics_table.head(5)}""")
+Evaluation Details (first 5 rows):""")
+  for case in (result.eval_case_results or [])[:5]:
+    for cand in case.response_candidate_results or []:
+      for name, metric in (cand.metric_results or {}).items():
+        print(
+            f"case {case.eval_case_index}  {name}  {metric.score}  "
+            f"{metric.explanation}"
+        )
+
+# Changed by Cheezer AI.

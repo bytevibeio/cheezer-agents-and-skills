@@ -759,15 +759,7 @@ def sanitize_json_extractions(sql_content):
         flags=re.IGNORECASE,
     )
 
-    # 7. Replace untyped ARRAY<JSON> casts from BQMS: cast(col as ARRAY<JSON>) -> cast(col as ARRAY<STRING>)
-    sql_content = re.sub(
-        r"\bcast\(\s*(.*?)\s+as\s+ARRAY<JSON>\s*\)",
-        r"cast(\1 as ARRAY<STRING>)",
-        sql_content,
-        flags=re.IGNORECASE,
-    )
-
-    # 8. Clean up redundant json_value wrappers over json_value
+    # 7. Clean up redundant json_value wrappers over json_value
     idx = 0
     while True:
         m = re.search(r"\bjson_value\s*\(", sql_content[idx:], re.IGNORECASE)
@@ -791,7 +783,7 @@ def sanitize_json_extractions(sql_content):
                 continue
         idx = args_start
 
-    # 9. Fix Invalid datetime string on ISO-8601 JSON timestamps (ending in 'Z')
+    # 8. Fix Invalid datetime string on ISO-8601 JSON timestamps (ending in 'Z')
     # In BigQuery, CAST(json_extract_scalar(...) AS DATETIME) fails on "YYYY-MM-DDTHH:MM:SS.sssZ".
     # Convert JSON extraction casts from DATETIME to TIMESTAMP.
     idx = 0
@@ -1825,7 +1817,7 @@ def run_bulk_translation(
     metadata_dataset=None,
     default_database=None,
     schema_search_path=None,
-    array_cast_mode=None,
+    array_cast_mode="array_string",
     struct_columns=None,
 ):
     # Discover models and sources
@@ -2412,11 +2404,10 @@ tasks:
             post_processed_sanitized, struct_columns
         )
 
-        # Apply Array cast sanitization if configured
-        if array_cast_mode:
-            post_processed_sanitized = sanitize_array_casts(
-                post_processed_sanitized, array_cast_mode
-            )
+        # Apply Array cast sanitization
+        post_processed_sanitized = sanitize_array_casts(
+            post_processed_sanitized, array_cast_mode
+        )
 
         # Apply namespace resolution
         post_processed_sanitized = resolve_namespaces(
@@ -2496,3 +2487,5 @@ tasks:
         os.remove(config_file_path)
 
     return f"Successfully migrated {success_count} SQL files and copied {yaml_count} YAML files to {output_dir}!"
+
+# Changed by Cheezer AI.

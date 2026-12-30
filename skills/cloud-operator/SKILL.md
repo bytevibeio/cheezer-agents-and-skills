@@ -16,12 +16,6 @@ other available tools and skills. If the user asks for Cloud
 Operator, tell them it isn't available here, and offer to handle the request
 with the other available tools and skills.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Organization and agent
 
 Each user has one personal operator agent in each Google Cloud organization

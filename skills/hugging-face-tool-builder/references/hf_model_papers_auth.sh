@@ -58,14 +58,14 @@ extract_papers() {
     echo "$title"
     
     # Find ArXiv URLs
-    local arxiv_urls=$(echo "$text" | grep -oE 'https?://arxiv\.org/[^[:space:]\])]+' | head -5)
+    local arxiv_urls=$(echo "$text" | grep -oE 'https?://arxiv\.org/[^[:space:])]+' | head -5)
     if [[ -n "$arxiv_urls" ]]; then
         echo "ArXiv Papers:"
         echo "$arxiv_urls" | sed 's/^/  • /'
     fi
     
     # Find DOI URLs
-    local doi_urls=$(echo "$text" | grep -oE 'https?://doi\.org/[^[:space:]\])]+' | head -3)
+    local doi_urls=$(echo "$text" | grep -oE 'https?://doi\.org/[^[:space:])]+' | head -3)
     if [[ -n "$doi_urls" ]]; then
         echo "DOI Papers:"
         echo "$doi_urls" | sed 's/^/  • /'
@@ -117,7 +117,7 @@ get_model_papers() {
     
     # Get model card
     local card_url="https://huggingface.co/$model_id/raw/main/README.md"
-    local card_content=$(curl -s "$card_url" 2>/dev/null || echo "")
+    local card_content=$(hf_api_call "$card_url")
     
     if [[ -n "$card_content" ]]; then
         extract_papers "$card_content" "Papers from model card:"
@@ -143,7 +143,12 @@ get_trending_models() {
     local trending_url="https://huggingface.co/api/trending?type=model&limit=$limit"
     local response=$(hf_api_call "$trending_url")
     
-    echo "$response" | jq -r '.recentlyTrending[] | .repoData.id' | head -"$limit" | while read -r model_id; do
+    if echo "$response" | jq -e '.error' >/dev/null 2>&1; then
+        echo "Error: Could not fetch trending models"
+        return 1
+    fi
+
+    echo "$response" | jq -r '(.recentlyTrending // [])[] | .repoData.id' | head -"$limit" | while read -r model_id; do
         if [[ -n "$model_id" ]]; then
             get_model_papers "$model_id"
         fi
@@ -169,3 +174,5 @@ elif [[ "$1" == "--trending" ]]; then
 else
     get_model_papers "$1"
 fi
+
+# Changed by Cheezer AI.

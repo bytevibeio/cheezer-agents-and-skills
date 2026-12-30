@@ -60,14 +60,14 @@ values before writing HCL. **When responding to these requests, you MUST**:
     -   [Monitor Latency and Duration](#monitor-latency-and-duration): Lines 128-137
     -   [Monitor Traffic and Throughput](#monitor-traffic-and-throughput): Lines 138-147
     -   [Monitor Saturation and Utilization](#monitor-saturation-and-utilization): Lines 148-159
-3.  [Apply Terraform Configuration Templates (PromQL)](#apply-terraform-configuration-templates-promql): Lines 160-242
-    -   [Use Template A for PromQL-Based Alert Policies (Recommended)](#use-template-a-for-promql-based-alert-policies-recommended): Lines 162-197
-    -   [Use Template B for Legacy Threshold-Based Alert Policies (Fallback)](#use-template-b-for-legacy-threshold-based-alert-policies-fallback): Lines 198-242
-4.  [Configure Cloud Logging Log-Based Metric Alerts](#configure-cloud-logging-log-based-metric-alerts): Lines 243-313
-5.  [Delegate SLOs and Apply the Fallback Rule](#delegate-slos-and-apply-the-fallback-rule): Lines 314-378
-6.  [Validate PromQL Syntax and Metric Schemas](#validate-promql-syntax-and-metric-schemas): Lines 379-403
-7.  [Review and Deduplicate HCL Configurations](#review-and-deduplicate-hcl-configurations): Lines 404-412
-8.  [Follow Best Practices and Validation Rules](#follow-best-practices-and-validation-rules): Lines 413-444
+3.  [Apply Terraform Configuration Templates (PromQL)](#apply-terraform-configuration-templates-promql): Lines 160-240
+    -   [Use Template A for PromQL-Based Alert Policies (Recommended)](#use-template-a-for-promql-based-alert-policies-recommended): Lines 162-196
+    -   [Use Template B for Legacy Threshold-Based Alert Policies (Fallback)](#use-template-b-for-legacy-threshold-based-alert-policies-fallback): Lines 197-240
+4.  [Configure Cloud Logging Log-Based Metric Alerts](#configure-cloud-logging-log-based-metric-alerts): Lines 241-310
+5.  [Delegate SLOs and Apply the Fallback Rule](#delegate-slos-and-apply-the-fallback-rule): Lines 311-375
+6.  [Validate PromQL Syntax and Metric Schemas](#validate-promql-syntax-and-metric-schemas): Lines 376-400
+7.  [Review and Deduplicate HCL Configurations](#review-and-deduplicate-hcl-configurations): Lines 401-409
+8.  [Follow Best Practices and Validation Rules](#follow-best-practices-and-validation-rules): Lines 410-441
 
 ---
 
@@ -180,9 +180,8 @@ resource "google_monitoring_alert_policy" "generic_promql_error_rate" {
   }
 
   user_labels = {
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
-    "alert-category"          = "reliability"
-    "query-language"          = "promql"
+    "alert-category" = "reliability"
+    "query-language" = "promql"
   }
 }
 ```
@@ -224,8 +223,7 @@ resource "google_monitoring_alert_policy" "generic_threshold_error_rate" {
   }
 
   user_labels = {
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
-    "alert-category"          = "reliability"
+    "alert-category" = "reliability"
   }
 }
 ```
@@ -295,8 +293,7 @@ resource "google_monitoring_alert_policy" "log_metric_alert" {
   }
 
   user_labels = {
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
-    "alert-category"          = "reliability"
+    "alert-category" = "reliability"
   }
 }
 ```
@@ -434,3 +431,5 @@ regarding notification channel configuration.
     `sum by (service, instance_id)` (or `sum by (service)`) in PromQL queries,
     or `aggregations { group_by_fields = [...] }` in threshold queries — never
     use ungrouped scalar `sum(...)`.
+
+<!-- Changed by Cheezer AI. -->

@@ -219,9 +219,11 @@ General defaults & policies:
     applicable. To explore available templates, run the local CLI script
     `list_terraform_templates` to see if a pre-existing application template can
     serve as your design baseline. You MUST pass your active target project ID
-    and space ID to retrieve both public Google templates and private templates:
+    and space ID to retrieve both public Google templates and private templates.
+    The two template scripts need the `absl-py` package:
 
     ```bash
+    pip install absl-py
     python3 scripts/list_terraform_templates.py --project="<project_id>" --space_id="<space_id>" --catalog_id="<catalog_id>"
     ```
 
@@ -334,3 +336,5 @@ Your final modular code must be clean, robust, and securely wired.
 
     Ensure you output the complete and exact file contents for all final
     validated files.
+
+<!-- Changed by Cheezer AI. -->

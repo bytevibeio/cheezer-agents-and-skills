@@ -227,7 +227,7 @@ Provide the following parameters:
 *   **<VIDEO_ID_PLACEHOLDER>**: The video ID in the CMS.
 
 For testing purposes, use values of DAI sample streams from
-https://developers.google.com/ad-manager/dynamic-ad-insertion/streams.md.txt?utm_source=agent-skills&utm_medium=content&utm_campaign=adr-ss-ai&utm_content=ima-dai-sdk
+https://developers.google.com/ad-manager/dynamic-ad-insertion/streams.md.txt
 
 ## Clean up SDK resources
 
@@ -246,3 +246,5 @@ adsLoaderState = adsLoader?.release()
 
 *   [ExoPlayerExample/app/src/main/res/layout/activity_my.xml](https://raw.githubusercontent.com/googleads/googleads-ima-android-dai/refs/heads/main/ExoPlayerExample/app/src/main/res/layout/activity_my.xml)
 *   [ExoPlayerExample/app/src/main/java/com/google/ads/interactivemedia/v3/samples/videoplayerapp/MyActivity.java](https://raw.githubusercontent.com/googleads/googleads-ima-android-dai/refs/heads/main/ExoPlayerExample/app/src/main/java/com/google/ads/interactivemedia/v3/samples/videoplayerapp/MyActivity.java)
+
+<!-- Changed by Cheezer AI. -->

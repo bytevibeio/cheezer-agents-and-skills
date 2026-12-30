@@ -80,10 +80,12 @@ fi
 SEARCH_TERM="$1"
 
 # Set up authentication header if HF_TOKEN is available
-if [[ -n "$HF_TOKEN" ]] && [[ "$USE_TOKEN" == true || -n "$HF_TOKEN" ]]; then
+if [[ -n "$HF_TOKEN" ]] && [[ "$USE_TOKEN" == true ]]; then
+    AUTH_ENABLED=true
     AUTH_HEADER="-H \"Authorization: Bearer $HF_TOKEN\""
     echo -e "${BLUE}Using HF_TOKEN for authentication${NC}"
 else
+    AUTH_ENABLED=false
     AUTH_HEADER=""
     if [[ -n "$HF_TOKEN" ]]; then
         echo -e "${YELLOW}HF_TOKEN found but not using it (add --token flag to use)${NC}"
@@ -124,7 +126,7 @@ CURL_CMD="curl -s $AUTH_HEADER \"$API_URL?search=$SEARCH_QUERY&limit=50\""
 echo -e "${BLUE}API Query: $API_URL?search=$SEARCH_QUERY&limit=50${NC}"
 
 # Execute the API call
-if [[ -n "$HF_TOKEN" ]]; then
+if [[ "$AUTH_ENABLED" == true ]]; then
     RESPONSE=$(curl -s -H "Authorization: Bearer $HF_TOKEN" "$API_URL?search=$SEARCH_QUERY&limit=50" || true)
 else
     RESPONSE=$(curl -s "$API_URL?search=$SEARCH_QUERY&limit=50" || true)
@@ -140,7 +142,7 @@ if [[ -z "$RESPONSE" ]] || [[ "$RESPONSE" == "[]" ]]; then
         SEARCH_QUERY="$SEARCH_TERM"
         IS_ARXIV_SEARCH=false
         
-        if [[ -n "$HF_TOKEN" ]]; then
+        if [[ "$AUTH_ENABLED" == true ]]; then
             RESPONSE=$(curl -s -H "Authorization: Bearer $HF_TOKEN" "$API_URL?search=$SEARCH_QUERY&limit=50" || true)
         else
             RESPONSE=$(curl -s "$API_URL?search=$SEARCH_QUERY&limit=50" || true)
@@ -162,6 +164,7 @@ echo -e "${GREEN}Found models! Processing results...${NC}"
 MODELS_WITH_PAPERS=$(echo "$RESPONSE" | jq -r '
   .[] |
   select(.id != null) |
+  select(any(.tags[]?; startswith("arxiv:"))) |
   {
     id: .id,
     arxiv_tags: [.tags[] | select(. | startswith("arxiv:"))] | join("; "),
@@ -174,7 +177,7 @@ MODELS_WITH_PAPERS=$(echo "$RESPONSE" | jq -r '
 
 # Count total results
 TOTAL_MODELS=$(echo "$RESPONSE" | jq 'length' 2>/dev/null || echo "0")
-MODELS_WITH_PAPERS_COUNT=$(echo "$MODELS_WITH_PAPERS" | wc -l)
+MODELS_WITH_PAPERS_COUNT=$(echo "$MODELS_WITH_PAPERS" | grep -c . || true)
 
 echo -e "${BLUE}Results Summary:${NC}"
 echo -e "  Total models found: $TOTAL_MODELS"
@@ -228,3 +231,5 @@ echo "  $0 1706.03762                    # Attention is All You Need paper"
 echo "  $0 roberta                       # RoBERTa models"
 echo "  $0 transformer                   # Transformer models"
 echo "  HF_TOKEN=your_token $0 1910.01108  # Use authentication"
+
+# Changed by Cheezer AI.

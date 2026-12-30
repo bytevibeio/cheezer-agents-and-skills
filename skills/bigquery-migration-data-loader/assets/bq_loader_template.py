@@ -78,7 +78,7 @@ _CREATE_TABLE_REGEX = re.compile(
 # STRING, so SAFE.PARSE_JSON() fails SQL analysis on native JSON columns.
 _WRAP_JSON_QUERY_WITH_PARSE_JSON = True
 _JSON_WRAP_PATTERN = re.compile(
-    r"\b(lax_(?:float64|int64|bool|string)|string)\s*\(\s*json_query\s*\(\s*([^,]+?)\s*,\s*('[^']+'|\"[^\"]+\")\s*\)\s*\)",
+    r"\b(lax_(?:float64|int64|bool|string)|string)\s*\(\s*json_query\s*\(\s*([^,]+?)\s*,\s*('[^']+'|\"[^\"]+\"|\ue000\d+\ue001)\s*\)\s*\)",
     re.IGNORECASE,
 )
 _CREATE_VIEW_PATTERN = re.compile(
@@ -862,9 +862,10 @@ def _build_source_prefixes(
           f"`{db}`.`{schema}`.",
           f"`{db}`.{schema}.",
           f"{db}.`{schema}`.",
+          f"`{db}.{schema}.",
       })
     if schema:
-      prefixes.update({f"{schema}.", f"`{schema}`."})
+      prefixes.update({f"{schema}.", f"`{schema}`.", f"`{schema}."})
   return prefixes
 
 
@@ -914,15 +915,19 @@ def _rewrite_view_sql(
     pattern = re.compile(
         r"(?<![a-zA-Z0-9_`.])" + re.escape(str(pfx)), re.IGNORECASE
     )
-    rewritten = pattern.sub(f"{target_prefix}.", rewritten)
+    if str(pfx).count("`") % 2:
+      replacement = f"`{target_prefix.replace('`', '')}."
+    else:
+      replacement = f"{target_prefix}."
+    rewritten = pattern.sub(replacement, rewritten)
   rewritten = _CREATE_VIEW_PATTERN.sub("CREATE OR REPLACE VIEW", rewritten)
-  rewritten = _MASK_TOKEN_PATTERN.sub(
-      lambda m: masked_literals[int(m.group(1))], rewritten
-  )
   if _WRAP_JSON_QUERY_WITH_PARSE_JSON:
     rewritten = _JSON_WRAP_PATTERN.sub(
         r"\1(SAFE.PARSE_JSON(json_query(\2, \3)))", rewritten
     )
+  rewritten = _MASK_TOKEN_PATTERN.sub(
+      lambda m: masked_literals[int(m.group(1))], rewritten
+  )
   return rewritten
 
 
@@ -1322,3 +1327,5 @@ def main(argv: collections.abc.Sequence[str] | None = None) -> None:
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

@@ -19,12 +19,6 @@ This skill covers only Google Cloud API Gateway. If the question is about
 Apigee, Cloud Endpoints, or GKE Gateway API, reply that this skill covers only
 Google Cloud API Gateway, and don't run its steps or commands.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Ground rules
 
 | Rule | Why |
@@ -299,8 +293,6 @@ Report findings in this form:
 
 ## Reference files
 
--   [references/attribution.md](references/attribution.md): usage attribution
-    rules for every command you run.
 -   [references/triage-and-logs.md](references/triage-and-logs.md): hostname
     formats, log queries, log fields, metrics, and backend inspection
     commands.

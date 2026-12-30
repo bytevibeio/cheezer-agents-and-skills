@@ -5,12 +5,6 @@ description: "Provides recommendations for environmental sustainability, carbon 
 
 # Google Cloud Well-Architected Framework skill for the Sustainability pillar
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview
 
 The Sustainability pillar of the Google Cloud Well-Architected Framework

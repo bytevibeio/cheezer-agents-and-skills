@@ -5,12 +5,6 @@ description: "Guides and automates setup, onboarding, and synthetic monitoring o
 
 # Cloud Network Insights
 
-## Attribution
-
-For all `gcloud` CLI, REST API, and MCP attribution requirements when executing
-commands with this skill, follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## 🛑 Core Directive: Results First
 
 1.  **Identify the Requested Task**: Determine if the user is attempting service

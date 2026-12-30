@@ -103,6 +103,12 @@ if not frontmatter:
 key = None
 out = {}
 
+def unquote(value):
+    value = value.strip()
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+        return value[1:-1]
+    return value
+
 for line in frontmatter:
     stripped = line.strip()
     if not stripped or line.lstrip().startswith("#"):
@@ -118,14 +124,14 @@ for line in frontmatter:
                 out[key] = None
                 continue
             if value.startswith("[") and value.endswith("]"):
-                items = [v.strip() for v in value.strip("[]").split(",") if v.strip()]
+                items = [unquote(v) for v in value.strip("[]").split(",") if v.strip()]
                 out[key] = items
             else:
-                out[key] = value
+                out[key] = unquote(value)
             continue
 
     if line.lstrip().startswith("- ") and key:
-        item = line.strip()[2:]
+        item = unquote(line.strip()[2:])
         if key not in out or out[key] is None:
             out[key] = []
         if isinstance(out[key], list):
@@ -186,3 +192,5 @@ fi
 while IFS= read -r model_id; do
     process_id "$model_id"
 done
+
+# Changed by Cheezer AI.

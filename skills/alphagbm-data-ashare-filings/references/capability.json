@@ -1,0 +1,15 @@
+{
+  "id": "alphagbm-data-ashare-filings",
+  "name": {
+    "zh": "A股公告与财报",
+    "en": "A-share filings"
+  },
+  "description": "Retrieve A-share announcement metadata and original document links by company.",
+  "purpose": "Retrieve A-share announcement metadata and original document links by company.",
+  "mode": "dataset",
+  "status": "account_dataset",
+  "boundary": "Six-digit code, optional category and page; at most 12 records per query within the past 364 days. Original document links, not a full financial statement extraction service.",
+  "instructions": "Use --ticker 600519, --category all/reports/guidance and --page. Each nonempty approved page is one shared unit; do not auto-page without approval. Use a stable --request-id and --confirm-usage after approval; retries of the same request reuse the receipt.",
+  "dataset": "ashare-filings",
+  "endpoint": "/api/v1/datasets/query"
+}

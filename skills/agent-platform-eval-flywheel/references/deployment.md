@@ -190,7 +190,7 @@ the user.
 
 ## 4. Feed Results Back Into the Flywheel
 
-Both scripts print `summary_metrics` and the first 5 rows of `metrics_table`. To
+Both scripts print `summary_metrics` and the first 5 per-case results (`eval_case_results`). To
 persist the full result for Stage 4/5 analysis, capture the returned
 `eval_result` and serialize it the same way as the main SKILL.md "Always persist
 the result" block. Then:
@@ -203,3 +203,5 @@ The deployment workflow is only Stages 1–3 of the Flywheel. Stages 4 (Analyze
 Failures) and 5 (Optimize & Iterate) work identically whether the result came
 from a deployed endpoint, a MaaS model, or a direct `client.evals.evaluate(...)`
 call.
+
+<!-- Changed by Cheezer AI. -->

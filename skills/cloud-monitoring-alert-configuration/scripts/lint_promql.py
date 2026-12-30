@@ -48,7 +48,7 @@ def lint_query(query):
       )
 
   # 4. Lookback offset range validation (e.g. offset 1w, offset 1d)
-  offset_matches = re.finditer(r"\boffset\s+(\S+)", query)
+  offset_matches = re.finditer(r"\boffset\s+([^\s()\[\],]+)", query)
   for match in offset_matches:
     offset_str = match.group(1)
     if not re.match(r"^\d+[smhdw]$", offset_str):
@@ -88,3 +88,5 @@ def main():
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

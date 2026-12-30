@@ -12,12 +12,6 @@ service, one or more for each criterion the user cares about.
 
 Carry out the steps below in order. Don't summarize them to the user.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Setup
 
 Check each item before the first evaluation call, and ask the user to fix what

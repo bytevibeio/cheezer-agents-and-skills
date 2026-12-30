@@ -19,12 +19,6 @@ runs in two halves:
 Results do not exist when the command exits. Wait for the workflow to finish
 before reading them (Section 4).
 
-## Usage attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Before you begin
 
 1.  **Google Cloud CLI and project**: Ensure the

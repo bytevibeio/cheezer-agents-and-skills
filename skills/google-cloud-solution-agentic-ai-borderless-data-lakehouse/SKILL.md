@@ -8,12 +8,6 @@ description: "Discovers requirements and designs a borderless open data lakehous
 Follow this workflow to help users design and implement a custom multi-product
 solution in the cloud for a given workload, use case, or requirement.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Product Renaming & Terminology
 
 When generating solution designs, architecture diagrams, and documentation, use

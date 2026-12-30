@@ -1,0 +1,15 @@
+{
+  "id": "alphagbm-data-earnings-calendar",
+  "name": {
+    "zh": "美股财报日历",
+    "en": "US earnings calendar"
+  },
+  "description": "Retrieve provider-reported US earnings dates within a bounded date window.",
+  "purpose": "Retrieve provider-reported US earnings dates within a bounded date window.",
+  "mode": "dataset",
+  "status": "account_dataset",
+  "boundary": "One US ticker and a window of at most 31 days. Dates are provider-reported, not issuer-confirmed; missing time/session remains unknown. Source subscription availability is enforced server-side.",
+  "instructions": "Use --ticker and --from-date/--to-date. Distinguish upcoming calendar entries from historical earnings results; never infer confirmed status or session. Use a stable --request-id and --confirm-usage after approval; retries of the same request reuse the receipt.",
+  "dataset": "earnings-calendar",
+  "endpoint": "/api/v1/datasets/query"
+}

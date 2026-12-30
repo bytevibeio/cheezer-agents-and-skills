@@ -5,12 +5,6 @@ description: "Remediates Google Cloud Security Command Center findings, includin
 
 # Google Cloud Security Command Center Remediation
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview
 
 A unified remediation skill for Google Cloud Security Command Center findings.

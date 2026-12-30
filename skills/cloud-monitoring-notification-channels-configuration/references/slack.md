@@ -32,9 +32,6 @@ resource "google_monitoring_notification_channel" "slack_notification_channel" {
   sensitive_labels {
     auth_token = var.slack_token
   }
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-  }
 }
 ```
 
@@ -42,3 +39,5 @@ Where:
 
 *   `{gcp_project}`: The GCP project ID that owns the notification channel.
 *   `{target_slack_channel}`: The provided Slack channel to send notifications.
+
+<!-- Changed by Cheezer AI. -->

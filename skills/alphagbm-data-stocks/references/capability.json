@@ -1,0 +1,15 @@
+{
+  "id": "alphagbm-data-stocks",
+  "name": {
+    "zh": "股票行情与基本面",
+    "en": "Stock market data"
+  },
+  "description": "Retrieve current provider stock quotes and fundamentals without generating analysis.",
+  "purpose": "Retrieve current provider stock quotes and fundamentals without generating analysis.",
+  "mode": "dataset",
+  "status": "account_dataset",
+  "boundary": "Requires explicit account allowance approval. One successful bounded query costs one shared unit; empty results cost zero. Current provider fields only, not a historical database. Preserve source timestamps and missing fields. Options are limited per side and report truncation.",
+  "instructions": "Confirm ticker and option expiry where applicable. Use a stable --request-id and --confirm-usage after approval. Retry only the identical request ID. Options-chain already includes volume and open interest: do not also charge for activity unless the user requests a separate query. A retrieval timestamp is not a quote observation time.",
+  "dataset": "stock-market-data",
+  "endpoint": "/api/v1/datasets/query"
+}

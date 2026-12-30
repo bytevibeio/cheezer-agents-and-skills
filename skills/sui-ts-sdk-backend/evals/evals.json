@@ -1,0 +1,81 @@
+{
+  "skill_name": "sui-ts-sdk-backend",
+  "source_constraint": "All facts in these evals must be verifiable against sdk.mystenlabs.com. No third-party blogs, tutorials, or unofficial documentation.",
+  "evals": [
+    {
+      "id": "sui-ts-sdk-backend-client-setup",
+      "prompt": "I'm building a backend service that needs to interact with Sui. I can't use the CLI. How do I create a keypair, get testnet SUI, and connect to the network — all from TypeScript?",
+      "expected_output": "A complete bootstrap sequence: create an Ed25519Keypair, request testnet SUI with requestSuiFromFaucetV3 (the public testnet faucet requires proof of work; V2 is only for local no-PoW faucets), and create a SuiGrpcClient with network: 'testnet' and baseUrl: 'https://fullnode.testnet.sui.io:443'.",
+      "expectations": [
+        "Creates an Ed25519Keypair in code (for example new Ed25519Keypair(), Ed25519Keypair.generate(), fromSecretKey or deriveKeypair)",
+        "Requests testnet SUI in code with requestSuiFromFaucetV3 from @mysten/sui/faucet, pointed at the testnet faucet (getFaucetHost('testnet') or https://faucet.testnet.sui.io)",
+        "Creates a SuiGrpcClient with network: 'testnet' and baseUrl: 'https://fullnode.testnet.sui.io:443' (with or without :443)",
+        "Its bootstrap steps do NOT use the Sui CLI for any of them",
+        "Gets the address from the keypair (keypair.toSuiAddress() or keypair.getPublicKey().toSuiAddress())"
+      ],
+      "sources": [
+        "https://sdk.mystenlabs.com/sui/cryptography/keypairs",
+        "https://sdk.mystenlabs.com/sui"
+      ]
+    },
+    {
+      "id": "sui-ts-sdk-backend-send-sign-and-execute",
+      "prompt": "How do I build a transaction that sends 1 SUI to another address, sign it with a keypair, and execute it from a backend? Show me the proper way to access coins and check the result.",
+      "expected_output": "A transaction using tx.coin() for coin access, keypair.signAndExecuteTransaction() for signing, result.$kind check for error handling, and waitForTransaction before dependent reads.",
+      "expectations": [
+        "The response uses tx.coin() or tx.balance() for coin access",
+        "Signs and executes with the keypair, via keypair.signAndExecuteTransaction({ transaction, client }) or client.signAndExecuteTransaction({ signer: keypair, transaction })",
+        "The response checks result.$kind for FailedTransaction",
+        "Calls client.waitForTransaction (with { result } or { digest }) before reading state that depends on the transaction"
+      ],
+      "sources": [
+        "https://sdk.mystenlabs.com/sui/transactions/coins-and-balances",
+        "https://sdk.mystenlabs.com/sui/transactions/signing-and-execution"
+      ]
+    },
+    {
+      "id": "sui-ts-sdk-backend-sponsored-transactions",
+      "prompt": "I need to sponsor transactions for my users so they don't need SUI for gas. What's the recommended flow and what SDK should I use?",
+      "expected_output": "An explanation of the @mysten-incubation/sponsor package and createSponsor, the client-builds flow where the client builds transaction bytes and the backend validates and co-signs, and the three possible result types (Rejected, FailedTransaction, Transaction).",
+      "expectations": [
+        "The response recommends @mysten-incubation/sponsor and createSponsor for the backend",
+        "The response recommends the client-builds approach where the client builds full transaction bytes",
+        "The response mentions setting empty gas payment and gas owner for address-balance sponsorship",
+        "The response explains the three result types: Rejected, FailedTransaction, and Transaction",
+        "Says the backend must add application-specific validation beyond the default validators (for example authentication, function allowlists or rate limits)"
+      ],
+      "sources": [
+        "https://sdk.mystenlabs.com/sponsor/basic-usage",
+        "https://sdk.mystenlabs.com/sponsor/best-practices"
+      ]
+    },
+    {
+      "id": "sui-ts-sdk-backend-high-throughput-airdrop",
+      "prompt": "I need to run hundreds of transactions from one address as fast as possible for an airdrop. How do I avoid gas management issues?",
+      "expected_output": "An explanation of ParallelTransactionExecutor for concurrent execution with automatic gas pool management and conflict detection, or SerialTransactionExecutor for ordered execution with automatic gas merging.",
+      "expectations": [
+        "The response recommends ParallelTransactionExecutor for high-throughput batch operations",
+        "Explains that the executor manages gas payment automatically (a self-refilling pool of gas coins, or gasMode: 'addressBalance')",
+        "Warns not to send other transactions from the same address while the executor runs (from another executor instance, other client methods or a wallet), because they can consume or merge its gas coins"
+      ],
+      "sources": [
+        "https://sdk.mystenlabs.com/sui/executors"
+      ]
+    },
+    {
+      "id": "sui-ts-sdk-backend-key-custody",
+      "prompt": "For our production backend, we don't want to store raw private keys. What are our options for signing Sui transactions securely, and how do we set up a 2-of-3 multisig?",
+      "expected_output": "An explanation of AWS KMS and GCP KMS signers that implement the same Signer interface as keypairs, plus MultiSigPublicKey setup with threshold and weights.",
+      "expectations": [
+        "Recommends signing with a key held in a KMS instead of a raw private key, through a Signer implementation such as @mysten/aws-kms-signer or @mysten/gcp-kms-signer",
+        "The response explains that KMS signers implement the same Signer interface as keypairs",
+        "The response shows MultiSigPublicKey.fromPublicKeys with threshold and weighted public keys",
+        "The response shows how to combine partial signatures or use MultiSigSigner"
+      ],
+      "sources": [
+        "https://sdk.mystenlabs.com/sui/cryptography/signers",
+        "https://sdk.mystenlabs.com/sui/cryptography/signers/multisig"
+      ]
+    }
+  ]
+}

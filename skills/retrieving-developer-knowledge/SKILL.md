@@ -7,11 +7,6 @@ description: "Searches, retrieves, and synthesizes official Google developer doc
 
 The Developer Knowledge skill provides access to official Google developer documentation across Google Cloud, AI/ML (ai.google.dev, ADK, TensorFlow), Android, Chrome, Web, Flutter, Go, Firebase, and other Google developer platforms via the Developer Knowledge MCP server or REST API fallback.
 
-## Usage Attribution
-
-Before executing any `gcloud`, REST API, or MCP command with this skill, follow
-the instructions in [Usage Attribution](references/attribution.md).
-
 ## Workflow
 
 1. **Direct Retrieval**: When answering a technical question, execute a single documentation lookup directly within your current conversation context (do not delegate retrieval to subagents):
@@ -98,7 +93,6 @@ use that form:
 
 ## References
 
-- [Usage Attribution](references/attribution.md)
 - [MCP Usage & Tool Details](references/mcp-usage.md)
 - [REST API Fallback Guide](references/api-fallback.md)
 - [Supported Domains & Scoping](references/supported-domains.md)

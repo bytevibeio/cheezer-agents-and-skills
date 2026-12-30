@@ -1,0 +1,13 @@
+{
+  "id": "alphagbm-opportunities",
+  "name": {
+    "zh": "今日机会",
+    "en": "Today’s opportunities"
+  },
+  "description": "Read dated stock or option opportunities from the same published feeds as the website.",
+  "purpose": "Read dated stock or option opportunities from the same published feeds as the website.",
+  "mode": "opportunities",
+  "status": "public_read",
+  "boundary": "Use --asset stocks or --asset options. This reads existing snapshots without creating or charging a new analysis. Unverified, future-dated or expired option candidates are excluded.",
+  "instructions": "Ask whether the user wants stocks or options. Preserve the original score model, contract identity, source snapshot and quote time. Empty or refresh-required results are not evidence of no opportunities. Scores are not win probabilities."
+}

@@ -22,7 +22,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import diagnose_lib  # pylint: disable=g-import-not-at-top
 
 # Re-export pure evaluation functions for backward compatibility & unit tests
-METRICS_ENV = diagnose_lib.METRICS_ENV
 resolve_network_info = diagnose_lib.resolve_network_info
 check_port_allowed = diagnose_lib.check_port_allowed
 check_export_acl = diagnose_lib.check_export_acl
@@ -33,16 +32,9 @@ _build_acl_remediation = diagnose_lib.build_acl_remediation
 _build_fw_remediation = diagnose_lib.build_fw_remediation
 
 
-def get_cmd_env() -> Dict[str, str]:
-  """Constructs process environment with Cloud SDK metrics attribution."""
-  return {**os.environ, "CLOUDSDK_METRICS_REQUEST_ATTRIBUTION": METRICS_ENV}
-
-
 def run_cmd(cmd: List[str], check: bool = False) -> Tuple[int, str, str]:
   """Executes a shell command and returns (returncode, stdout, stderr)."""
-  res = subprocess.run(
-      cmd, capture_output=True, text=True, env=get_cmd_env(), check=False
-  )
+  res = subprocess.run(cmd, capture_output=True, text=True, check=False)
   if check and res.returncode != 0:
     raise RuntimeError(f"Command failed: {' '.join(cmd)}\nError: {res.stderr}")
   return res.returncode, res.stdout, res.stderr
@@ -164,14 +156,16 @@ def _apply_remediations(
     instance: str,
     location: str,
     project: str,
-) -> None:
+) -> bool:
   """Executes remediation commands when --apply-fix is passed."""
   print("[!] --apply-fix specified. Executing verified remediation commands...")
+  all_ok = True
   for rem in remediations:
     if rem["type"] == "FIREWALL":
       print(f"Executing: {' '.join(rem['exec_args'])}")
       code, out, err = run_cmd(rem["exec_args"])
       ok = code == 0
+      all_ok = all_ok and ok
       msg = f"[SUCCESS] Rule created:\n{out.strip()}" if ok else err.strip()
       print(msg, file=sys.stdout if ok else sys.stderr)
     elif rem["type"] == "EXPORT_ACL":
@@ -191,11 +185,13 @@ def _apply_remediations(
         print(f"Executing: {' '.join(cmd)}")
         code, out, err = run_cmd(cmd)
         ok = code == 0
+        all_ok = all_ok and ok
         msg = f"[SUCCESS] ACL updated:\n{out.strip()}" if ok else err.strip()
         print(msg, file=sys.stdout if ok else sys.stderr)
       finally:
         if os.path.exists(tf.name):
           os.remove(tf.name)
+  return all_ok
 
 
 def run_diagnostics(
@@ -247,7 +243,8 @@ def run_diagnostics(
   root_causes, remediations = ev["root_causes"], ev["remediations"]
   if root_causes:
     if apply_fix:
-      _apply_remediations(remediations, instance, location, project)
+      if not _apply_remediations(remediations, instance, location, project):
+        return 1, root_causes, remediations
     else:
       print(
           "👉 Would you like me to run this remediation command for you? (Yes"
@@ -385,6 +382,12 @@ def main():
     is_blocked = bool(root_causes) or any(
         "BLOCKED" in r.get("status", "") for r in sink.get("instances", [])
     )
+    is_unverified = (
+        not args.client_ip and not args.client_subnet
+    ) or any(
+        "UNVERIFIED" in r.get("status", "")
+        for r in sink.get("instances", [])
+    )
     payload: Dict[str, Any] = {
         "project": project,
         "mode": "fleet" if args.all else "instance",
@@ -392,7 +395,11 @@ def main():
         "client_subnet": args.client_subnet,
         "root_causes": root_causes,
         "remediations": remediations,
-        "verdict": "BLOCKED" if is_blocked else "HEALTHY",
+        "verdict": (
+            "BLOCKED"
+            if is_blocked
+            else ("UNVERIFIED" if is_unverified else "HEALTHY")
+        ),
         **sink,
     }
     json.dump(payload, sys.stdout, indent=2)
@@ -403,3 +410,5 @@ def main():
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

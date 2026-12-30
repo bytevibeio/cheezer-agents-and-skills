@@ -278,17 +278,19 @@ def _resolve_action(args: argparse.Namespace) -> str:
 def run_explain(args: argparse.Namespace) -> int:
   """`--action explain`: prints the schema of a Kind / field path for the detected Kueue version."""
   ledger_vinfo = None
-  if (
-      args.ledger_path
-      and os.path.exists(args.ledger_path)
-      and not args.kueue_version
-      and not args.api_version
-  ):
-    ledger_vinfo = report_output.load_ledger(args.ledger_path, strict=True).get(
-        "detected_kueue_version"
-    )
+  raw_items: list[dict[str, Any]] = []
+  if args.ledger_path and os.path.exists(args.ledger_path):
+    ledger = report_output.load_ledger(args.ledger_path, strict=True)
+    if not args.kueue_version and not args.api_version:
+      ledger_vinfo = ledger.get("detected_kueue_version")
+    ledger_crds = ledger.get("bundled_crds")
+    if isinstance(ledger_crds, list):
+      raw_items.extend(x for x in ledger_crds if isinstance(x, dict))
+  if args.mode == "offline_data" and args.data_path:
+    raw_items.extend(load_static_items(args.data_path))
   vinfo = ledger_vinfo or kueue_schema.detect_target_kueue_version(
       mode=args.mode,
+      raw_items=raw_items,
       data_path=args.data_path,
       explicit_release_version=args.kueue_version,
       explicit_api_version=args.api_version,
@@ -299,6 +301,7 @@ def run_explain(args: argparse.Namespace) -> int:
           args.kind,
           version_info=vinfo,
           load_live_crds=_live_crds_arg(args),
+          raw_items=raw_items,
       ),
       sort_keys=False,
   )
@@ -659,6 +662,11 @@ def run_snapshot(args: argparse.Namespace, raw_obj: dict[str, Any]) -> int:
       **builder.payload(sample_bulk_groups(bulk_groups), ungrouped_items),
   }
   out_str = _fit_digest_to_budget(digest, args.max_output_bytes, report_file)
+  bundled_crds = [
+      x
+      for x in unfiltered_items
+      if isinstance(x, dict) and x.get("kind") == "CustomResourceDefinition"
+  ]
   update_ledger(
       LedgerInputs(
           args.ledger_path,
@@ -666,6 +674,7 @@ def run_snapshot(args: argparse.Namespace, raw_obj: dict[str, Any]) -> int:
           raw_obj,
           full_out_str,
           detected_version=detected_vinfo,
+          bundled_crds=bundled_crds,
       )
   )
   sys.stdout.write(out_str)
@@ -697,3 +706,5 @@ def main() -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

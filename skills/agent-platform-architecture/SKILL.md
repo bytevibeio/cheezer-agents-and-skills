@@ -7,12 +7,6 @@ description: "Designs, engineers, and validates enterprise Gemini platform archi
 
 This skill is the reference system for designing, engineering, and validating enterprise-grade **Gemini platform** architectures across multi-project hierarchies, hybrid/cross-cloud networks, zero-trust identity boundaries, and inline safety/policy enforcement planes.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 > [!IMPORTANT] **Architectural Scope and Reference Discipline**: Use `SKILL.md` to
 > select the target topology, egress mode, ingress pattern, and governance
 > plane, then consult the authoritative `references/*.md` manual for exact CLI

@@ -85,10 +85,6 @@ resource "google_monitoring_notification_channel" "pubsub_notification_channel" 
   labels = {
     topic = {target_pubsub_topic_id}
   }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-  }
 }
 ```
 
@@ -131,10 +127,6 @@ resource "google_monitoring_notification_channel" "pubsub_notification_channel" 
     topic = google_pubsub_topic.notification_topic.id
   }
 
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-  }
-
   depends_on = [google_pubsub_topic_iam_member.monitoring_publisher]
 }
 ```
@@ -156,3 +148,5 @@ Where:
 ## Supporting Links
 
 *   [Pub/Sub Notification Channel Options](https://docs.cloud.google.com/monitoring/support/notification-options.md.txt#pubsub)
+
+<!-- Changed by Cheezer AI. -->

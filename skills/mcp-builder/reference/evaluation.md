@@ -389,7 +389,7 @@ After creating your evaluation file, you can use the provided evaluation harness
 
    Or install manually:
    ```bash
-   pip install anthropic mcp
+   pip install anthropic "mcp>=1.1.0,<2"
    ```
 
 2. **Set API Key**
@@ -475,8 +475,7 @@ python scripts/evaluation.py \
 
 ```
 usage: evaluation.py [-h] [-t {stdio,sse,http}] [-m MODEL] [-c COMMAND]
-                     [-a ARGS [ARGS ...]] [-e ENV [ENV ...]] [-u URL]
-                     [-H HEADERS [HEADERS ...]] [-o OUTPUT]
+                     [-a ARGS] [-e ENV] [-u URL] [-H HEADERS] [-o OUTPUT]
                      eval_file
 
 positional arguments:
@@ -490,12 +489,12 @@ optional arguments:
 
 stdio options:
   -c, --command         Command to run MCP server (e.g., python, node)
-  -a, --args            Arguments for the command (e.g., server.py)
-  -e, --env             Environment variables in KEY=VALUE format
+  -a, --args            Arguments for the command (e.g., server.py; repeatable)
+  -e, --env             Environment variables in KEY=VALUE format (repeatable)
 
 sse/http options:
   -u, --url             MCP server URL
-  -H, --header          HTTP headers in 'Key: Value' format
+  -H, --header          HTTP headers in 'Key: Value' format (repeatable)
 ```
 
 ## Output
@@ -600,3 +599,5 @@ If tasks are timing out:
 - Check if tools are returning too much data
 - Verify pagination is working correctly
 - Consider simplifying complex questions
+
+<!-- Changed by Cheezer AI. -->

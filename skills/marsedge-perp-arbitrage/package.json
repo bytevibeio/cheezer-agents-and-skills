@@ -1,0 +1,66 @@
+{
+  "name": "@marsedge/mcp-server",
+  "version": "1.1.0",
+  "mcpName": "vip.marsedge/marsedge",
+  "description": "Open-source TypeScript MCP server (Stdio & Streamable HTTP) for 1-second perpetual futures spread arbitrage, bilateral funding-rate trap detection, directional mean-reversion statistics, 4-leg net PnL simulation, and self-hosted bot diagnostics.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "marsedge-mcp": "./dist/index.js",
+    "marsedge-mcp-http": "./dist/httpServer.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "start:http": "node dist/httpServer.js",
+    "test": "npm run build && node --test test/mcp-server.test.mjs",
+    "self-test": "node dist/index.js --self-test",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "model-context-protocol",
+    "typescript",
+    "crypto-arbitrage",
+    "spread-arbitrage",
+    "perpetual-futures",
+    "delta-neutral",
+    "hyperliquid",
+    "lighter",
+    "aster",
+    "arcus",
+    "perp-dex",
+    "quant",
+    "defi",
+    "usdt-usdc-basis",
+    "tokenized-stocks",
+    "self-hosted-bot",
+    "funding-arbitrage"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akgod/marsedge-mcp.git"
+  },
+  "homepage": "https://marsedge.vip/en/automation/#mcp",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.2"
+  }
+}

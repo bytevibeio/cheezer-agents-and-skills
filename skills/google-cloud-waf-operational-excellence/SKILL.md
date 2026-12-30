@@ -5,12 +5,6 @@ description: "Generates operational guidance for CI/CD deployment pipelines, obs
 
 # Google Cloud Well-Architected Framework skill for the Operational Excellence pillar
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview
 
 The operational excellence pillar in the Google Cloud Well-Architected Framework

@@ -68,7 +68,7 @@ def get_max_lookback_hours(query: str) -> float:
       max_hours = hours
 
   # Check offsets
-  offset_matches = re.finditer(r"\boffset\s+(\S+)", query)
+  offset_matches = re.finditer(r"\boffset\s+([^\s()\[\],]+)", query)
   for match in offset_matches:
     offset_str = match.group(1)
     hours = parse_promql_duration(offset_str)
@@ -140,7 +140,7 @@ def lint_query(query: str) -> list[str]:
       )
 
   # 4. Lookback offset range validation (e.g. offset 1w, offset 1d)
-  offset_matches = re.finditer(r"\boffset\s+(\S+)", query)
+  offset_matches = re.finditer(r"\boffset\s+([^\s()\[\],]+)", query)
   for match in offset_matches:
     offset_str = match.group(1)
     if not re.match(r"^\d+[smhdw]$", offset_str):
@@ -317,3 +317,5 @@ def extract_alert_policies(hcl_content: str) -> list[dict]:
     })
 
   return policies
+
+# Changed by Cheezer AI.

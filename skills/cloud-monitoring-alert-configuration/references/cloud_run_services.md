@@ -11,22 +11,22 @@ Best-practice observability for HTTP-triggered Cloud Run Services.
     *   [Generate Extended Dashboard and Resource Protection Alerts](#generate-extended-dashboard-and-resource-protection-alerts): Lines 43-52
 *   [Apply Default Constants and Override Parameters](#apply-default-constants-and-override-parameters): Lines 53-76
 *   [Delegate SLOs and Apply Fallback Templates](#delegate-slos-and-apply-fallback-templates): Lines 77-114
-*   [Apply PromQL and Terraform Query Templates](#apply-promql-and-terraform-query-templates): Lines 115-888
-    *   [Monitor Container Instance Saturation](#monitor-container-instance-saturation): Lines 117-223
-    *   [Monitor Container Memory and CPU Utilization (OOM Prevention and Throttling)](#monitor-container-memory-and-cpu-utilization-oom-prevention-and-throttling): Lines 224-341
-    *   [Configure Availability SLO Burn Rate Queries](#configure-availability-slo-burn-rate-queries): Lines 342-488
-    *   [Configure Request Latency SLO Queries (P95 and P99)](#configure-request-latency-slo-queries-p95-and-p99): Lines 489-596
-    *   [Detect Client Error Surges (4xx Response Code Storm)](#detect-client-error-surges-4xx-response-code-storm): Lines 597-666
-    *   [Detect Traffic and FinOps Anomalies](#detect-traffic-and-finops-anomalies): Lines 667-876
-    *   [Diagnose Cold Start Latency](#diagnose-cold-start-latency): Lines 877-888
-*   [Map Telemetry Data Sources](#map-telemetry-data-sources): Lines 889-903
+*   [Apply PromQL and Terraform Query Templates](#apply-promql-and-terraform-query-templates): Lines 115-876
+    *   [Monitor Container Instance Saturation](#monitor-container-instance-saturation): Lines 117-221
+    *   [Monitor Container Memory and CPU Utilization (OOM Prevention and Throttling)](#monitor-container-memory-and-cpu-utilization-oom-prevention-and-throttling): Lines 222-337
+    *   [Configure Availability SLO Burn Rate Queries](#configure-availability-slo-burn-rate-queries): Lines 338-482
+    *   [Configure Request Latency SLO Queries (P95 and P99)](#configure-request-latency-slo-queries-p95-and-p99): Lines 483-588
+    *   [Detect Client Error Surges (4xx Response Code Storm)](#detect-client-error-surges-4xx-response-code-storm): Lines 589-657
+    *   [Detect Traffic and FinOps Anomalies](#detect-traffic-and-finops-anomalies): Lines 658-864
+    *   [Diagnose Cold Start Latency](#diagnose-cold-start-latency): Lines 865-876
+*   [Map Telemetry Data Sources](#map-telemetry-data-sources): Lines 877-891
 
 ---
 
 ## Apply Fast-Path Defaults
 
 > [!IMPORTANT]
-> When the user prompt explicitly names the target Cloud Run service, job, or worker pool, do not run any shell commands, directory listings, workspace file searches, or `gcloud` discovery commands. Proceed directly to generating the complete Terraform HCL from the templates in this reference. Every generated `google_monitoring_alert_policy` resource **MUST** include `user_labels` with `created-with-google-skill = "cloud-monitoring-alert-configuration"`.
+> When the user prompt explicitly names the target Cloud Run service, job, or worker pool, do not run any shell commands, directory listings, workspace file searches, or `gcloud` discovery commands. Proceed directly to generating the complete Terraform HCL from the templates in this reference.
 
 When standard, recommended, or full alerting policies are requested for a Cloud Run HTTP service (or thresholds are unspecified), **always generate the complete recommended suite** covering **both** the Core SLO and Instance Saturation Suite (Policies 1–7) **and** the Extended Dashboard and Resource Protection Suite (Policies 8–12). Delegate the SLO burn-rate policies (Policies 1–4) to the `google-cloud-slo-alert-configuration` skill when it is installed; generate Policies 1–4 from the local fallback templates in this file only when `google-cloud-slo-alert-configuration` is unavailable (while still surfacing the referral to `google-cloud-slo-alert-configuration` as described in [Delegate SLOs and Apply Fallback Templates](#delegate-slos-and-apply-fallback-templates)):
 
@@ -179,10 +179,9 @@ resource "google_monitoring_alert_policy" "instance_saturation_warning" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -208,10 +207,9 @@ resource "google_monitoring_alert_policy" "instance_saturation_critical" {
   }
 
   user_labels = {
-    severity                    = "critical"
-    service                     = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "critical"
+    service  = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -292,10 +290,9 @@ resource "google_monitoring_alert_policy" "container_memory_saturation_critical"
   }
 
   user_labels = {
-    severity                    = "critical"
-    service                     = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "critical"
+    service  = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -326,10 +323,9 @@ resource "google_monitoring_alert_policy" "container_cpu_saturation_warning" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -431,10 +427,9 @@ resource "google_monitoring_alert_policy" "availability_slo_fast_burn" {
   }
 
   user_labels = {
-    severity                    = "critical"
-    service                     = each.key
-    tier                        = "slo"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "critical"
+    service  = each.key
+    tier     = "slo"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -473,10 +468,9 @@ resource "google_monitoring_alert_policy" "availability_slo_slow_burn" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "slo"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "slo"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -550,10 +544,9 @@ resource "google_monitoring_alert_policy" "request_latency_slo_p95" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "latency"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "latency"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -581,10 +574,9 @@ resource "google_monitoring_alert_policy" "request_latency_slo_p99" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "latency"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "latency"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -651,10 +643,9 @@ resource "google_monitoring_alert_policy" "client_error_4xx_surge" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "client_error"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "client_error"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -721,10 +712,9 @@ resource "google_monitoring_alert_policy" "traffic_drop_anomaly" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "traffic"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "traffic"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -791,10 +781,9 @@ resource "google_monitoring_alert_policy" "traffic_surge_anomaly" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "traffic"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "traffic"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -861,10 +850,9 @@ resource "google_monitoring_alert_policy" "billable_instance_time_surge" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "finops"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "finops"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -901,3 +889,5 @@ histogram_quantile(0.95,
 | **Container Memory Allocation** | `run.googleapis.com/container/memory/allocation_time` | **Regional RAM Quota Headroom Monitoring** |
 | **Traffic Drop Anomaly** | `run.googleapis.com/request_count` | **Guarded Anomaly Alert**: Drop compared to 1h baseline (`rate(...[1h]) > 1.0`) |
 | **Cold Start Latency** | `run.googleapis.com/container/startup_latencies` | **Conditional Diagnostic**: P95 startup latency over 30m window |
+
+<!-- Changed by Cheezer AI. -->

@@ -9,12 +9,6 @@ Configure high-signal alerting policies in Cloud Monitoring using
 Terraform (`google_monitoring_alert_policy`) and PromQL
 (`condition_prometheus_query_language`).
 
-## Usage Attribution
-
-For all `gcloud` CLI, REST API, and MCP attribution requirements when executing
-commands with this skill, follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Enforce Core Alerting Rules
 
 1.  **Apply the Four Golden Signals**: Cover latency, traffic, errors, and
@@ -26,13 +20,10 @@ commands with this skill, follow the instructions in
     conditions, and use log-based alerts
     (`condition_matched_log` or `google_logging_metric`) for lifecycle and
     audit events.
-4.  **Attach Skill Attribution Labels**: Always include `user_labels` with
-    `created-with-google-skill = "cloud-monitoring-alert-configuration"` on
-    every generated `google_monitoring_alert_policy` resource.
-5.  **Require User Confirmation Before Mutating Resources**: Never execute
+4.  **Require User Confirmation Before Mutating Resources**: Never execute
     commands that modify infrastructure, enable telemetry, create online
     monitors, or apply Terraform without waiting for explicit user confirmation.
-6.  **Prompt for Notification Channels**: Alerting policies without notification
+5.  **Prompt for Notification Channels**: Alerting policies without notification
     channels incur charges without notifying anyone during an incident. Whenever
     notification channels are not specified in the user prompt across any
     workflow, explicitly inform the user that no notification channels are
@@ -124,20 +115,13 @@ When delegating, you MUST also:
 1.  State the SLO target and window explicitly if the user gave them, or let the
     SLO skill apply its SRE defaults (99.9% over a rolling 28 days) if they did
     not.
-2.  Require the returned policies to carry `user_labels` with
-    `created-with-google-skill = "cloud-monitoring-alert-configuration"` so
-    attribution stays consistent with the rest of the generated suite. This
-    literal value does **NOT** change when you delegate: the label records the
-    entry-point skill, not whichever skill supplied the template. Do **NOT**
-    set `created-with-google-skill = "google-cloud-slo-alert-configuration"` on
-    policies generated through this delegation.
-3.  Preserve the burn-rate duration contract, which
+2.  Preserve the burn-rate duration contract, which
     `google-cloud-slo-alert-configuration` does not specify: Fast Burn (`1h` and
     `5m` windows, factor `14.4`) carries `duration = "300s"`, and Slow Burn
     (`[3d]` and `[6h]` lookback, factor `1.0`) **omits the `duration` field
     entirely** — do not emit `duration = "0s"` in its place. Cloud Monitoring
     rejects a non-zero retest buffer when the lookback window exceeds 25 hours.
-4.  When no notification channels are provided, inform the user that no
+3.  When no notification channels are provided, inform the user that no
     notification channels are attached to the alerting policies, advise them to
     configure and attach notification channels, and ask if they want to
     configure notification channels.
@@ -186,8 +170,7 @@ When delegating, you MUST also:
     for AI agents).
 2.  **Route**: Load the reference file for the target resource type or delegate
     SLOs to `google-cloud-slo-alert-configuration`.
-3.  **Generate**: Produce parameterized Terraform HCL configurations with
-    required `user_labels`.
+3.  **Generate**: Produce parameterized Terraform HCL configurations.
 4.  **Validate**: When the loaded reference file requires a validation script
     (such as [lint_promql.py](scripts/lint_promql.py),
     [validate_config.py](scripts/kubernetes/validate_config.py),

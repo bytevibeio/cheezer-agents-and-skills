@@ -12,15 +12,6 @@ environment (or available locally) to make them compatible with **Airflow
 
 --------------------------------------------------------------------------------
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:managed-airflow-migrations)"`
-and append `agent-skills/1.0 (skill:managed-airflow-migrations)` to `User-Agent` headers.
-
 ## Phase 1: Discovery & Download
 
 Before making any changes, download the existing DAG files if explicitly
@@ -211,7 +202,7 @@ migrating to Airflow 3).
 *   **Scan Command (Life Sciences):**
 
     ```bash
-    grep -rn "LifeSciencesRunPipelineOperator" ./dags`
+    grep -rn "LifeSciencesRunPipelineOperator" ./dags
     ```
 
     *   *Remediation:* Migrate to Google Cloud Batch operators

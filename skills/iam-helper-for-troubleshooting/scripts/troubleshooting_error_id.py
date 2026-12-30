@@ -60,18 +60,21 @@ def build_summary(data: Dict[str, Any]) -> Dict[str, Any]:
 def enable_service(target_project_id: str) -> None:
   """Enables the Policy Troubleshooter API for the target project."""
   if target_project_id:
-    subprocess.run(
-        [
-            "gcloud",
-            "services",
-            "enable",
-            "policytroubleshooter.googleapis.com",
-            f"--project={target_project_id}",
-        ],
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
-        check=False,
-    )
+    try:
+      subprocess.run(
+          [
+              "gcloud",
+              "services",
+              "enable",
+              "policytroubleshooter.googleapis.com",
+              f"--project={target_project_id}",
+          ],
+          stdout=subprocess.DEVNULL,
+          stderr=subprocess.DEVNULL,
+          check=False,
+      )
+    except OSError:
+      pass
 
 
 def get_access_token() -> str:
@@ -164,3 +167,5 @@ def main() -> None:
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

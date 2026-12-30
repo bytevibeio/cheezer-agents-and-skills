@@ -22,12 +22,6 @@ The skill also produces a demo frontend + backend service so the user can
 interactively validate the generated client (text, audio, video, transcription,
 and interrupt handling).
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites
 
 Before running the generation flow, verify or guide the user through the

@@ -17,12 +17,6 @@ This skill diagnoses and resolves autoscaling failures in Google Compute Engine
 > `list_instance_templates`, `get_instance_template_basic_info`,
 > `get_instance_template_properties`
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ---
 
 ## Prerequisites & Environment Setup

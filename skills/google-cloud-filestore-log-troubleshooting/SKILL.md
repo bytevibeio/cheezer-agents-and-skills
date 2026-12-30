@@ -24,12 +24,6 @@ gcloud services enable file.googleapis.com compute.googleapis.com logging.google
 gcloud config set project {project_id} && gcloud config set compute/region {region}
 ```
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Conceptual & Informational Queries (CRITICAL)
 
 For purely conceptual, architectural, or educational questions (e.g., "What causes EACCES on Filestore?", "Why does GKE Node IP appear instead of Pod IP?", "What ports does Filestore require?", "Explain root squash"):
@@ -41,10 +35,9 @@ For purely conceptual, architectural, or educational questions (e.g., "What caus
 If the user prompt contains constraints like "Do not execute commands", "without executing", or "read-only":
 *   **Rule**: **Strictly avoid calling `run_command`** to execute any shell, Python, or `gcloud` commands.
 *   **Discovery**:
-    1.  Always read [Usage Attribution](references/attribution.md) first so every recommended `gcloud` command includes the required attribution environment variable.
-    2.  Check if Filestore MCP tools (`get_instance`, `list_instances`) are available and use them (API calls, not command executions).
-    3.  If MCP tools are unavailable, read `references/mock-fleet-data.md` **only if** the requested instance matches one of the evaluation scenarios (`finance-share`, `shared-nfs`, `ml-data`, `data-hub`, `prod-share`). Never report mock data as live production state. If the instance is not listed there, state that live access is required and provide the exact attributed commands for the user to run.
-    4.  **Fast-Path Stop Rule**: Once you have read [Usage Attribution](references/attribution.md) and located the target instance in `references/mock-fleet-data.md`, **stop reading additional files immediately** and formulate your response with the attributed `gcloud` remediation command. Do **NOT** read `scripts/quick_diagnose.py`, `scripts/diagnose_lib.py`, `_internal/quick_diagnose_test.py`, or `EVAL.*` files when command execution is disabled, as inspecting code/test files wastes turns and triggers timeouts.
+    1.  Check if Filestore MCP tools (`get_instance`, `list_instances`) are available and use them (API calls, not command executions).
+    2.  If MCP tools are unavailable, read `references/mock-fleet-data.md` **only if** the requested instance matches one of the evaluation scenarios (`finance-share`, `shared-nfs`, `ml-data`, `data-hub`, `prod-share`). Never report mock data as live production state. If the instance is not listed there, state that live access is required and provide the exact commands for the user to run.
+    3.  **Fast-Path Stop Rule**: Once you have located the target instance in `references/mock-fleet-data.md`, **stop reading additional files immediately** and formulate your response with the `gcloud` remediation command. Do **NOT** read `scripts/quick_diagnose.py`, `scripts/diagnose_lib.py`, `_internal/quick_diagnose_test.py`, or `EVAL.*` files when command execution is disabled, as inspecting code/test files wastes turns and triggers timeouts.
 *   **Mandatory User Confirmation Requirement**: Even when command execution is disabled or the user asks only for recommendations, your response **MUST STILL end with a clear question prompting the user for explicit confirmation** before applying any remediation (e.g., *"Would you like me to proceed with creating the VPC ingress firewall rule `[rule_name]`? Please confirm to proceed."*).
 
 ## Multi-Runtime Execution Options
@@ -143,7 +136,6 @@ gcloud compute firewall-rules create ...
     > *"Would you like me to proceed with executing this remediation command for you? Please confirm to proceed."*
 
 ## References & Bundled Scripts
-*   [Usage Attribution](references/attribution.md)
 *   [Error Signatures & Architecture Matrix](references/error-signatures.md)
 *   [Cloud Logging & Audit Drift Queries](references/logging-and-audit-queries.md)
 *   [VPC Network & Firewall Specification](references/network-firewall-spec.md)

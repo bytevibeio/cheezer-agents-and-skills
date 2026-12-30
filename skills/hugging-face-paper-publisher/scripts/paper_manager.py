@@ -163,17 +163,14 @@ class PaperManager:
             # Upload updated README
             commit_message = f"Add paper reference: arXiv:{arxiv_id}"
 
-            if create_pr:
-                # Create PR (not implemented in basic version)
-                print("PR creation not yet implemented. Committing directly.")
-
             self.api.upload_file(
                 path_or_fileobj=updated_content.encode('utf-8'),
                 path_in_repo="README.md",
                 repo_id=repo_id,
                 repo_type=repo_type,
                 commit_message=commit_message,
-                token=self.token
+                token=self.token,
+                create_pr=create_pr
             )
 
             paper_url = f"https://huggingface.co/papers/{arxiv_id}"
@@ -359,13 +356,15 @@ class PaperManager:
             content = response.text
 
             # Extract basic info with regex (proper XML parsing would be better)
-            title_match = re.search(r'<title>(.*?)</title>', content, re.DOTALL)
-            authors_matches = re.findall(r'<name>(.*?)</name>', content)
-            summary_match = re.search(r'<summary>(.*?)</summary>', content, re.DOTALL)
+            entry_match = re.search(r'<entry>(.*?)</entry>', content, re.DOTALL)
+            entry = entry_match.group(1) if entry_match else content
+            title_match = re.search(r'<title>(.*?)</title>', entry, re.DOTALL)
+            authors_matches = re.findall(r'<name>(.*?)</name>', entry)
+            summary_match = re.search(r'<summary>(.*?)</summary>', entry, re.DOTALL)
 
             # Sanitize all text extracted from the external API
             raw_title = title_match.group(1).strip() if title_match else None
-            raw_authors = authors_matches[1:] if len(authors_matches) > 1 else []
+            raw_authors = [a.strip() for a in authors_matches]
             raw_abstract = summary_match.group(1).strip() if summary_match else None
 
             return {
@@ -604,3 +603,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Changed by Cheezer AI.

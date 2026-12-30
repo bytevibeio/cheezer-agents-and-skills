@@ -8,15 +8,6 @@ description: "Monitors, troubleshoots, and manages GKE TPU Dynamic Slices custom
 Monitors the status of TPU Slice custom resources, troubleshoots provisioning
 failures, validates workload manifests on dynamic slices, and performs cleanups.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-ai-troubleshooting-tpu-dynamic-slices-monitoring)"`
-and append `agent-skills/1.0 (skill:gke-ai-troubleshooting-tpu-dynamic-slices-monitoring)` to `User-Agent` headers.
-
 ## Prerequisites
 
 -   Cloud Logging enabled for the project.

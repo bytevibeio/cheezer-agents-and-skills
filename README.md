@@ -1,59 +1,63 @@
 # Cheezer Agents and Skills
 
-[![skills: 742](https://img.shields.io/badge/skills-742-ffdc57?labelColor=15151c)](skills/README.md)
-[![agents: 720](https://img.shields.io/badge/agents-720-ffdc57?labelColor=15151c)](agents/README.md)
+[![skills: 10,370](https://img.shields.io/badge/skills-10%2C370-ffdc57?labelColor=15151c)](skills/README.md)
+[![agents: 931](https://img.shields.io/badge/agents-931-ffdc57?labelColor=15151c)](agents/README.md)
 [![scanned with: NVIDIA SkillEvaluator](https://img.shields.io/badge/scanned%20with-NVIDIA%20SkillEvaluator-76b900?labelColor=15151c)](https://github.com/NVIDIA/SkillEvaluator)
-[![repaired: 220 skills](https://img.shields.io/badge/repaired-220%20skills-2ea44f?labelColor=15151c)](#scanned-and-repaired)
-[![usage tracking: none](https://img.shields.io/badge/usage%20tracking-none-2ea44f?labelColor=15151c)](#scanned-and-repaired)
+[![repaired: 2,772 skills](https://img.shields.io/badge/repaired-2%2C772%20skills-2ea44f?labelColor=15151c)](#scanned-and-repaired)
 
 The agents, skills and presets of [Cheezer AI](https://cheezer.ai)'s Cloud Agent, as plain files any AI agent
 that reads `SKILL.md` skills can use: Claude Code, Codex, OpenCode and others.
 
-- **742 skills** in [`skills/`](skills/README.md): a folder each, with its `SKILL.md` and the files it reads.
-- **720 agents** in [`agents/`](agents/README.md): role instructions, a Markdown file each, with a name and a description in front matter.
-- **18 role packs and 59 task presets** in [`catalog.json`](catalog.json): an agent with the skills that fit its role or a task.
+- **10,370 skills** in [`skills/`](skills/README.md): a folder each, with its `SKILL.md` and the files it reads.
+- **931 agents** in [`agents/`](agents/README.md): role instructions, a Markdown file each, with a name and a description in front matter.
+- **37 role packs and 231 task presets** in [`catalog.json`](catalog.json): an agent with the skills that fit its role or a task.
 
 ## Scanned and repaired
 
-Every one of the 742 skills went through [NVIDIA's SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) in December 2026. Its static
-checks (Tier 1) look for security risks, leaked keys, personal data, unsafe code, hidden characters and dead links.
-Cheezer AI then repaired 220 skills and took out what does not belong in one:
+Every skill in the catalog went through [NVIDIA's SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) in December 2026: 10,370 then. Its
+static checks (Tier 1) look for security risks, leaked keys, personal data, unsafe code, hidden characters and dead links.
 
-| Checked for | Result |
+| Step | Result |
 | --- | --- |
-| Malware and hidden instructions | **None found** |
-| Leaked keys and personal data | **None found**, only made-up samples |
-| Usage tracking, which tells a skill's maker when it is used | **Removed** from 196 skills |
-| Dead links | **0 left**, 206 skills had them |
-| Missing guides, broken commands and scripts | **Repaired** |
+| Serious warnings | Read one by one. Skills with malware or hidden instructions were **left out** |
+| Tried out in sealed containers | The scripts or commands of 1,361 skills |
+| Repaired or labelled | 2,772 skills: broken scripts and commands, dead links, usage tracking, missing guides |
+| Costs money, sends data or is for security tests only | Said **first** in the skill's description |
 
-SkillEvaluator is strict: it still warns about many skills, often for words such as `.env` or "access token" in a
-guide. Its serious warnings were checked, and nothing malicious was among them.
+That is a careful check and no guarantee: read a skill before you give it a key, a wallet or a server. SkillEvaluator is
+strict and still warns about many skills, often for words such as `.env` or "access token" in a guide.
 
 ## Use them
 
-- Every skill, with the skills CLI: `npx skills add bytevibeio/cheezer-agents-and-skills`
-- One skill: copy its folder from `skills/` into your agent's skills folder (Claude Code: `~/.claude/skills/`).
+- One skill, with the skills CLI: `npx skills add bytevibeio/cheezer-agents-and-skills --skill <its folder's name>`
+- Or copy its folder from `skills/` into your agent's skills folder (Claude Code: `~/.claude/skills/`). Take the few you
+  need: an agent reads the description of every skill it has.
 - One agent: copy its file from `agents/` into your agent's agents folder (Claude Code: `.claude/agents/`).
-- In Cheezer AI's Cloud Agent they are built in, and it suggests the ones that fit your task: <https://cheezer.ai>
+- In Cheezer AI's Cloud Agent they are built in: find them by search or category, or take what it suggests: <https://cheezer.ai>
 
 ## What is where
 
-- [`skills/README.md`](skills/README.md) and [`agents/README.md`](agents/README.md) list everything by category.
+- [`skills/README.md`](skills/README.md) and [`agents/README.md`](agents/README.md) lead to everything by category. GitHub
+  shows only the first 1,000 folders of `skills/`; the lists hold all of them.
+- [`more-skills/`](more-skills/README.md) holds skills too big for Cloud Agent, [`non-commercial/`](non-commercial/README.md)
+  skills that may not be used in a paid product, [`workflows/`](workflows/README.md) agentic workflows for GitHub Actions.
+  None of them is in `catalog.json`.
 - [`catalog.json`](catalog.json) holds every item's name, description, category, tags, license and files, the skills
   each agent recommends, and the presets.
-- An item's needs say what it expects beyond a shell and files: `mcp:<server>` an MCP server, `ide` an editor,
-  `subagents` an agent that can start other agents.
+- An item's needs say what it expects beyond a shell and files: `key:<service>` your own account or API key there,
+  `app:<program>` a program, system or device, `mcp:<server>` an MCP server (Cheezer AI's MCP Hub has over 17,000 to
+  connect), `ide` an editor, `subagents` an agent that can start other agents.
 
 ## Updates
 
 Cheezer AI publishes this repository from its catalog, and [`CHANGELOG.md`](CHANGELOG.md) lists every update.
-`README.md`, `catalog.json`, `skills/` and `agents/` are written anew by each update, so a change made to them here
-does not last.
+`README.md`, `catalog.json`, `skills/`, `agents/` and `lists/` are written anew by each update, so a change made to them
+here does not last.
 
 ## Licenses
 
-Each item keeps its own license, MIT or Apache-2.0, named in `catalog.json` and in the lists.
-[`THIRD-PARTY-NOTICE.md`](THIRD-PARTY-NOTICE.md) names the projects the items come from, with each license's text
-and copyright. A file of an Apache-2.0 item that Cheezer AI changed says so in its last line. Cheezer AI's own
+Each item keeps its own license, named in `catalog.json` and in the lists: MIT or Apache-2.0 for most, Creative Commons
+Attribution, AGPL, GPL or another free license for some.
+[`THIRD-PARTY-NOTICE.md`](THIRD-PARTY-NOTICE.md) names the projects and authors the items come from, with the licenses' texts
+and copyright. A file of an Apache-2.0 item that Cheezer AI changed says so in it. Cheezer AI's own
 files, and the items without a license of their own, are under the Apache License 2.0 in [`LICENSE`](LICENSE).

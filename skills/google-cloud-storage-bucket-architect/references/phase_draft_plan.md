@@ -122,8 +122,7 @@ For zonal buckets (AI/ML co-location):
     execute bucket creation or mutating commands does NOT skip this read-only
     check.)*
 *   **Batch Execution**: Run this check as the 5th command in the same single
-    shell command as the 4 Phase 1 project checks (`SKILL.md` Step 2), always
-    including the inline `CLOUDSDK_METRICS_ENVIRONMENT` prefix. Do **not**
+    shell command as the 4 Phase 1 project checks (`SKILL.md` Step 2). Do **not**
     re-run it for an unchanged name; if the name changes (the user edits it, or
     you propose a replacement), check the new name before using it unless the
     user explicitly forbade running commands.
@@ -175,3 +174,5 @@ Based on your requirements, we will configure a bucket optimized for **[Use Case
 
 Does this draft plan look correct? Please confirm if you'd like to proceed or if you want to make any adjustments.
 ```
+
+<!-- Changed by Cheezer AI. -->

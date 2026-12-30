@@ -26,7 +26,6 @@ import re
 import sys
 from typing import Any
 
-USER_AGENT = "agent-skills/1.0 (skill:assured-workloads-basics)"
 _ORG_ID_RE = re.compile(r"^\d+$")
 _ERROR_CODE_RE = re.compile(r"\b(ERROR_CODE_[A-Z0-9_]+)\b")
 
@@ -220,12 +219,11 @@ ERROR_CATALOG: dict[str, dict[str, Any]] = {
 
 
 def _create_discovery_service(location: str) -> Any:
-  """Creates a regional Assured Workloads v1 Discovery service with telemetry."""
+  """Creates a regional Assured Workloads v1 Discovery service."""
   try:
     import google.auth  # pylint: disable=g-import-not-at-top
     from google.api_core.client_options import ClientOptions  # pylint: disable=g-import-not-at-top
     from googleapiclient import discovery  # pylint: disable=g-import-not-at-top
-    import googleapiclient.http  # pylint: disable=g-import-not-at-top
   except ImportError as exc:
     raise RuntimeError(
         "Missing required Python packages 'google-api-python-client' and"
@@ -241,10 +239,6 @@ def _create_discovery_service(location: str) -> Any:
       credentials=credentials,
       client_options=ClientOptions(api_endpoint=endpoint),
   )
-  if hasattr(service, "_http") and hasattr(
-      googleapiclient.http, "set_user_agent"
-  ):
-    googleapiclient.http.set_user_agent(service._http, USER_AGENT)
   return service
 
 
@@ -451,3 +445,5 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

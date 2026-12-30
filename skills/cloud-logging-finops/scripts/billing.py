@@ -9,7 +9,6 @@ import re
 import time
 from typing import Any, Dict, Iterator, List, Optional, Tuple
 
-import attribution
 from constants import DEFAULT_ANALYSIS_MONTHS
 from constants import INGESTION_PRICING_UNIT
 from constants import INGESTION_SKU_NAME
@@ -304,9 +303,6 @@ def discover_account_export(
         googleapiclient.discovery.build,
         credentials=_discovery_credentials(bq_client),
         cache_discovery=False,
-        requestBuilder=attribution.discovery_request_builder(
-            attribution.COLLECT_LOGGING_DATA
-        ),
     )
     billing_svc = build("cloudbilling", "v1")
     info = (
@@ -675,3 +671,5 @@ def query_logging_billing_costs(
       },
       "currency": (rows[0]["currency"] if rows else None) or "USD",
   }
+
+# Changed by Cheezer AI.

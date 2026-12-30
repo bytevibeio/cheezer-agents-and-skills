@@ -118,5 +118,5 @@ Workflow 1 is a one-off teardown. When you want the same view every week, build 
 ## Where the outputs go
 
 - **Ad-library + format/partnership findings →** the concept slate and hook briefs in [ad-creative](../../ad-creative/SKILL.md).
-- **Personas doc →** shared context for [customer-research](../../customer-research/SKILL.md), [copywriting](../../copywriting/SKILL.md), and [product-marketing](../../product-marketing/SKILL.md).
+- **Personas doc →** shared context for [customer-research](../../customer-research/SKILL.md), [copywriting](../../marketing-copywriting/SKILL.md), and [product-marketing](../../product-marketing/SKILL.md).
 - **Organic teardown shortlist →** a full dossier in [competitor-profiling](../../competitor-profiling/SKILL.md).

@@ -1,0 +1,124 @@
+{
+  "skill_name": "sui-move",
+  "source_constraint": "All facts in these evals must be verifiable against docs.sui.io or move-book.com. No third-party blogs, tutorials, or unofficial documentation.",
+  "evals": [
+    {
+      "id": "sui-move-abilities",
+      "prompt": "Can you explain what the key, store, copy, and drop abilities do in Sui Move? When should I use each one?",
+      "expected_output": "A complete explanation of all four Move abilities with practical guidance on common combinations and when to use them.",
+      "expectations": [
+        "The response explains that 'key' marks a struct as a Sui object and requires an 'id: UID' field",
+        "The response explains that 'store' allows a struct to be stored inside other objects and enables public_transfer",
+        "The response explains that 'copy' allows a struct to be duplicated",
+        "The response explains that 'drop' allows a struct to be silently discarded without explicit destruction",
+        "The response covers the common combination 'has key, store' for freely composable objects",
+        "The response explains that 'has key' alone restricts transfer to the defining module only",
+        "The response provides practical guidance on when to use each combination"
+      ],
+      "sources": [
+        "https://move-book.com/move-basics/abilities-introduction.html",
+        "https://docs.sui.io/concepts/sui-move-concepts"
+      ]
+    },
+    {
+      "id": "sui-move-package-upgrade-and-upgradecap",
+      "prompt": "How do I upgrade a published Move package on Sui? What is the UpgradeCap?",
+      "expected_output": "An explanation of the package upgrade process, the UpgradeCap object, upgrade policies (compatible, additive, dependency-only), and how to restrict upgrade capabilities.",
+      "expectations": [
+        "The response explains that the UpgradeCap is an address-owned object sent to the publisher at publish time",
+        "The response explains that the original package version is always preserved onchain",
+        "The response describes at least two upgrade policies (compatible, additive, dependency-only)",
+        "The response explains that restrictions cannot be widened once applied",
+        "The response mentions the option to transfer the UpgradeCap to a multisig or destroy it to make the package permanently immutable"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/publish-upgrade-packages/upgrade"
+      ]
+    },
+    {
+      "id": "sui-move-init-and-one-time-witness",
+      "prompt": "What is the init function in Sui Move? Why would I use a One-Time Witness for currency creation?",
+      "expected_output": "An explanation of the init function running once at publish time, and the OTW pattern proving module authority for operations like coin_registry::new_currency_with_otw.",
+      "expectations": [
+        "The response explains that init runs exactly once when the package is published and is never callable again",
+        "The response mentions common init use cases: creating admin capabilities, registries, or treasury caps",
+        "The response explains that a One-Time Witness is a struct with the module name in ALL CAPS, has only the 'drop' ability, and has no fields",
+        "The response explains that the runtime creates the OTW instance and passes it to init",
+        "Names `coin_registry::new_currency_with_otw` (not the deprecated `coin::create_currency`) as the currency-creation function that takes the OTW as proof of uniqueness",
+        "The response explains that OTW guarantees the currency can only be created once"
+      ],
+      "sources": [
+        "https://move-book.com/programmability/module-initializer",
+        "https://move-book.com/programmability/one-time-witness",
+        "https://move-book.com/programmability/one-time-witness.html"
+      ]
+    },
+    {
+      "id": "sui-move-epoch-from-txcontext",
+      "prompt": "How to get the current epoch in Sui Move using TxContext? What does ctx.epoch() return? What's the difference between ctx.epoch_timestamp_ms() and the Clock object?",
+      "expected_output": "An explanation of TxContext methods for time and epoch access, plus how the Clock object differs in precision.",
+      "expectations": [
+        "The response explains that ctx.epoch() returns the current epoch number",
+        "The response explains that the Clock object (at address 0x6) provides a more precise current network timestamp",
+        "The response clarifies that ctx.epoch_timestamp_ms() only gives the epoch start time, not the current time",
+        "Explains that Move code reads the Clock (shared object `0x6`) either through a `&Clock` parameter or, from protocol version 142, through `sui::clock::borrow()` without a Clock input",
+        "Explains that transaction callers (PTBs, the CLI, SDKs) never pass `TxContext`; the runtime injects it into the called function wherever it declares a `&TxContext` or `&mut TxContext` parameter"
+      ],
+      "sources": [
+        "https://docs.sui.io/sui-stack/on-chain-primitives/access-time",
+        "https://move-book.com/programmability/epoch-and-time.html"
+      ]
+    },
+    {
+      "id": "sui-move-events",
+      "prompt": "What are Sui Move events and how do I emit events in smart contracts? How do I subscribe to them offchain?",
+      "expected_output": "An explanation of Move events including how to define event structs, emit them, and read them offchain: stream them with the TypeScript SDK over gRPC, or query past events with GraphQL.",
+      "expectations": [
+        "The response explains that events are emitted using sui::event::emit()",
+        "The response states that event structs must have 'copy' and 'drop' abilities",
+        "Explains that events are not objects and are not kept in onchain object state; they are recorded with the transaction that emitted them and read offchain",
+        "Names at least one current way to receive events offchain: gRPC (`SubscribeEvents` / `ListEvents`), the TypeScript SDK's `listEvents` / `streamEvents`, GraphQL RPC, or a custom indexer",
+        "The response includes a code example or describes the code pattern for defining and emitting an event",
+        "The response mentions filtering events by type"
+      ],
+      "sources": [
+        "https://docs.sui.io/develop/accessing-data/using-events",
+        "https://move-book.com/programmability/events.html"
+      ]
+    },
+    {
+      "id": "sui-move-create-currency",
+      "prompt": "How do I create a new fungible token (currency) on Sui? What are the key coin operations like mint, burn, split, and merge?",
+      "expected_output": "An explanation of the coin_registry::new_currency_with_otw flow using an OTW, the role of the TreasuryCap and of the Currency<T> object and MetadataCap that replace CoinMetadata, and the standard coin operations.",
+      "expectations": [
+        "Uses `coin_registry::new_currency_with_otw` (OTW, decimals, symbol, name, description, icon URL) to create the currency, not the deprecated `coin::create_currency`",
+        "Explains that creating the currency returns a `TreasuryCap<T>` that authorizes minting and burning",
+        "Shows or explains consuming the `CurrencyInitializer` returned with the `TreasuryCap` with `finalize`, which returns the `MetadataCap<T>` (or with `finalize_and_delete_metadata_cap`)",
+        "The response covers coin::mint for creating new coins using the TreasuryCap",
+        "The response covers coin::burn for destroying coins",
+        "The response covers coin::split for splitting a coin into two",
+        "The response covers coin::join (or merge) for combining two coins of the same type"
+      ],
+      "sources": [
+        "https://docs.sui.io/standards/coin",
+        "https://docs.sui.io/references/framework/sui/coin"
+      ]
+    },
+    {
+      "id": "sui-move-destroy-without-drop",
+      "prompt": "How do I destroy an object in Sui Move that doesn't have the drop ability?",
+      "expected_output": "An explanation of how to explicitly unpack and handle each field of a struct that lacks the drop ability, including the object::delete(id) call for the UID.",
+      "expectations": [
+        "The response explains that objects without 'drop' cannot be silently discarded",
+        "The response describes unpacking (destructuring) the struct to extract all fields",
+        "The response mentions that the UID must be deleted using object::delete(id) or id.delete()",
+        "The response provides a code example showing the let MyStruct { id, ... } = obj; id.delete(); pattern"
+      ],
+      "sources": [
+        "https://move-book.com/storage/uid-and-id.html",
+        "https://move-book.com/move-basics/struct.html",
+        "https://move-book.com/storage/storage-functions.html"
+      ]
+    }
+  ]
+}

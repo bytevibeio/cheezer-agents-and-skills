@@ -26,11 +26,16 @@ def format_tree_output(
     return
   print(f"\n📂 Filestore Directory Tree: {res.get('path', requested_path)}")
   print("-" * WIDE_SEPARATOR_WIDTH)
+  root = (res.get("path") or requested_path).rstrip("/")
   for e in res.get("entries", []):
-    if e.get("type") == "dir":
-      print(f"📁 {e['name']}/")
+    rel = (e.get("path") or e.get("name", "")).removeprefix(root).lstrip("/")
+    indent = "  " * rel.count("/")
+    if e.get("type") in ("dir", "directory"):
+      print(f"{indent}📁 {rel}/")
     else:
-      print(f"📄 {e['name']:<35} ({format_size(e.get('size_bytes', 0))})")
+      print(f"{indent}📄 {rel:<35} ({format_size(e.get('size_bytes', 0))})")
+  if res.get("truncated"):
+    print("⚠️ [TRUNCATED]: Max entry limit reached. Specify subpaths for more.")
   print("-" * WIDE_SEPARATOR_WIDTH)
   print(f"Total entries listed: {len(res.get('entries', []))}\n")
 
@@ -84,3 +89,5 @@ def format_stat_output(res: Dict[str, Any], as_json: bool) -> None:
   print(f"  UID / GID:   {res.get('uid')} / {res.get('gid')}")
   print(f"  Modified:    {res.get('mtime')}")
   print("-" * NARROW_SEPARATOR_WIDTH + "\n")
+
+# Changed by Cheezer AI.

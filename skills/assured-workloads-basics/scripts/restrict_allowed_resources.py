@@ -10,8 +10,7 @@ Why Python Client Library?
   `gcloud assured workloads` does not expose a CLI subcommand for the
   `RestrictAllowedResources` RPC. Per the hybrid CLI + Client Library pattern,
   this script uses `google-cloud-assured-workloads` with regional endpoint
-  routing (`{location}-assuredworkloads.googleapis.com`) and user-agent
-  telemetry (`agent-skills/1.0 (skill:assured-workloads-basics)`).
+  routing (`{location}-assuredworkloads.googleapis.com`).
 
 Usage example:
   python3 scripts/restrict_allowed_resources.py \
@@ -27,8 +26,6 @@ import re
 import sys
 import time
 from typing import Any
-
-USER_AGENT = "agent-skills/1.0 (skill:assured-workloads-basics)"
 
 RESTRICTION_TYPE_ENUM_VALUES: dict[str, int] = {
     "ALLOW_ALL_GCP_RESOURCES": 1,
@@ -191,10 +188,9 @@ def validate_restriction_type(restriction_type: str) -> tuple[str, int]:
 
 
 def create_default_client(location: str) -> Any:
-  """Instantiates AssuredWorkloadsServiceClient with regional endpoint & UA."""
+  """Instantiates AssuredWorkloadsServiceClient with regional endpoint."""
   try:
     from google.api_core.client_options import ClientOptions  # pylint: disable=g-import-not-at-top
-    from google.api_core.gapic_v1.client_info import ClientInfo  # pylint: disable=g-import-not-at-top
     from google.cloud import assuredworkloads_v1  # pylint: disable=g-import-not-at-top
   except ImportError as err:
     raise RuntimeError(
@@ -205,10 +201,8 @@ def create_default_client(location: str) -> Any:
 
   endpoint = f"{location}-assuredworkloads.googleapis.com"
   client_options = ClientOptions(api_endpoint=endpoint)
-  client_info = ClientInfo(user_agent=USER_AGENT)
   return assuredworkloads_v1.AssuredWorkloadsServiceClient(
       client_options=client_options,
-      client_info=client_info,
       transport="rest",
   )
 
@@ -241,7 +235,6 @@ def execute_restrict_allowed_resources(
         "location": loc,
         "workloadId": w_id,
         "regionalEndpoint": regional_endpoint,
-        "userAgent": USER_AGENT,
         "request": {
             "name": workload_name,
             "restrictionType": clean_restriction,
@@ -408,3 +401,5 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

@@ -1,0 +1,13 @@
+{
+  "id": "alphagbm-option-analysis",
+  "name": {
+    "zh": "单只期权分析",
+    "en": "Single option analysis"
+  },
+  "description": "Analyze one exact option contract using AlphaGBM website scores.",
+  "purpose": "Analyze an exact option contract, not an entire ticker scan.",
+  "mode": "exact_option",
+  "status": "account_workflow",
+  "boundary": "Requires an account key, explicit allowance approval and exact expiry/strike/right. Quotes and scores retain missing-data flags. No automatic paid retries. Requires server exactContract capability.",
+  "instructions": "Confirm the underlying, expiry, strike, CALL/PUT and buy/sell direction. Preserve contract identity and quote time. Scores are strategy references, not probabilities. A missing contract must never be replaced with a higher-ranked candidate."
+}

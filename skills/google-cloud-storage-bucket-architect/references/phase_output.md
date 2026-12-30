@@ -20,23 +20,17 @@ format and offers execution if authorized.
         **not** read `sdk.md`)
     *   **Terraform**: [terraform.md](terraform.md) (do **not** read `sdk.md`)
     *   **SDK**: [sdk.md](sdk.md) + `sdk_<lang>.md`
-2.  **Attribution (Mandatory for `gcloud` and `REST`)**: Prefix every generated
-    `gcloud` command (except `gcloud auth print-access-token` inside REST
-    `curl`) with the inline `CLOUDSDK_METRICS_ENVIRONMENT` append prefix, and
-    include
-    `User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)`
-    on every REST `curl` command.
-3.  **Keep Output Focused & Concise**: Output only the commands/code and helper
+2.  **Keep Output Focused & Concise**: Output only the commands/code and helper
     JSON files (`encryption_enforcement.json`, `lifecycle.json`, `cors.json`,
     `ip_filter.json`) needed for the active settings in the Draft Plan. Do
     **not** generate unrequested `gcloud kms keys add-iam-policy-binding`
     commands or unrequested `--update-labels` commands when the user did not
     request labels.
-4.  **Other Recommendations**: Include a concise prose **Other Recommendations**
+3.  **Other Recommendations**: Include a concise prose **Other Recommendations**
     section covering the ecosystem tools proposed in the plan
     (`Cloud Audit Logs`, `Cloud Monitoring`, `Storage Insights`,
     `Storage Transfer Service`, or CMEK IAM role notes).
-5.  **SDK Version Warnings (SDK Format Only)**: When generating **SDK** code for
+4.  **SDK Version Warnings (SDK Format Only)**: When generating **SDK** code for
     features with version gates (such as `EncryptionEnforcementConfig`, which
     requires Python `>= 3.10.0`, Go `>= 1.61.0`, C++ `>= 2.46.0`, Java
     `>= 2.55.0`), include a warning specifying the minimum SDK version and
@@ -51,3 +45,5 @@ format and offers execution if authorized.
     confirmation.
 *   **For `Terraform` and `SDK`**: Display the snippet and instruct the user on
     how to integrate it into their project (do not offer to execute it).
+
+<!-- Changed by Cheezer AI. -->

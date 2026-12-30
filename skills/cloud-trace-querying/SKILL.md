@@ -12,15 +12,6 @@ This skill equips the agent to interact with Cloud Trace by providing standard q
 > You MUST execute the tool scripts directly in bash to query telemetry.
 > Do NOT just describe query strings or write Python scripts. Run the provided bash tools directly and report the exact results.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-trace-querying)"`
-and append `agent-skills/1.0 (skill:cloud-trace-querying)` to `User-Agent` headers.
-
 ## Prerequisites & Setup
 1. **Google Cloud SDK**: Verify `gcloud` is installed ([Installation Guide](https://docs.cloud.google.com/sdk/docs/install-sdk)).
 2. **Authentication**: Authenticate CLI and application default credentials:
@@ -56,7 +47,7 @@ bash scripts/search_traces/run.sh --filter 'root:/v1/booking/book latency:1.5s' 
 
 *Note: `--filter` is required. To list traces without specific filtering, pass `--filter ''` or `--filter 'root:'`.*
 *Filter syntax: The Cloud Trace API uses `latency:<duration>` (such as `latency:1.5s` for duration >= 1.5s), which corresponds to "Span duration" in Trace Explorer.*
-*The script outputs JSON where each cluster's `examples` array contains sample trace objects with `trace_id`, `duration_seconds`, span count, and error status.*
+*The script outputs JSON where each cluster has `num_spans` and `num_error_spans`, and its `examples` array contains sample trace objects with `trace_id`, `duration_seconds`, timestamps, the longest non-root span duration, and an `errors` list when errors exist.*
 
 ### 3. Fetch Entire Trace Hierarchy
 To view all spans and status codes/labels within a trace:

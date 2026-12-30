@@ -10,12 +10,6 @@ pipeline for agentic analytics solution across structured and unstructured data
 that's distributed across Google Cloud, on-premises systems, and other cloud
 providers.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview of the workflow
 
 The workflow consists of the following phases:

@@ -5,12 +5,6 @@ description: "Evaluates Google Cloud workloads and provides actionable recommend
 
 # Google Cloud Well-Architected Framework skill for the Security, Privacy, and Compliance pillar
 
-## Usage attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview
 
 The Security, Privacy, and Compliance pillar of the Google Cloud

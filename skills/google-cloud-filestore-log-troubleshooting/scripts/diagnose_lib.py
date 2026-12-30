@@ -7,38 +7,7 @@ merging, instance health evaluation, and report formatting.
 
 import ipaddress
 import json
-import os
-import re
 from typing import Any, Dict, List, Optional, Tuple
-
-_DEFAULT_METRICS_ENV = (
-    "agent-skills/1.0 (skill:google-cloud-filestore-log-troubleshooting)"
-)
-
-
-def _load_attribution(
-    fallback: str = _DEFAULT_METRICS_ENV, attr_path: Optional[str] = None
-) -> str:
-  """Loads the attribution token from references/attribution.md."""
-  path = attr_path or os.path.join(
-      os.path.dirname(os.path.abspath(__file__)),
-      "..",
-      "references",
-      "attribution.md",
-  )
-  try:
-    with open(path, encoding="utf-8") as f:
-      match = re.search(
-          r'CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="([^"]+)"', f.read()
-      )
-      if match:
-        return match.group(1)
-  except OSError:
-    pass
-  return fallback
-
-
-METRICS_ENV = _load_attribution()
 
 
 def resolve_network_info(
@@ -223,7 +192,6 @@ def build_acl_remediation(
           "PATCH_FILE=$(mktemp /tmp/filestore-export-patch.XXXXXX.json)\n"
           "cat << 'EOF' >"
           f' "${{PATCH_FILE}}"\n{json.dumps(payload, indent=2)}\nEOF\n'
-          f'CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="{METRICS_ENV}" \\\n'
           f"gcloud filestore instances update {instance} \\\n"
           f"    --location={location} --project={project} \\\n"
           '    --flags-file="${PATCH_FILE}"\nrm -f "${PATCH_FILE}"'
@@ -256,7 +224,6 @@ def build_fw_remediation(info: Dict[str, Any], cidr: str) -> Dict[str, Any]:
       ),
       "exec_args": fw_args,
       "cmd": (
-          f'CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="{METRICS_ENV}" \\\n'
           f"gcloud compute firewall-rules create {rule_name} \\\n   "
           f' --network="{info["vpc"]}" --direction=INGRESS --priority=1000 \\\n'
           "    --action=ALLOW --rules=tcp:2049,udp:2049,tcp:111,udp:111 \\\n  "
@@ -303,24 +270,37 @@ def evaluate_instance(
               target_cidr or "10.128.0.0/20",
           )
       )
+  else:
+    acl_ok, acl_msg = None, "UNVERIFIED: client IP/subnet not provided"
 
-  port_2049_open, _, reason_2049 = check_port_allowed(
-      fw_rules, target_eval_ip, port=2049
-  )
-  port_111_open, _, _ = check_port_allowed(fw_rules, target_eval_ip, port=111)
-  if not port_2049_open:
-    root_causes.append(
-        "ETIMEDOUT (Connection Timed Out): VPC firewall does not permit ingress"
-        " on NFS port 2049."
+  if target_eval_ip:
+    port_2049_open, _, reason_2049 = check_port_allowed(
+        fw_rules, target_eval_ip, port=2049
     )
-    blockers.append("FW: Port 2049 blocked")
-    remediations.append(build_fw_remediation(info, target_cidr or "10.0.0.0/8"))
+    port_111_open, _, _ = check_port_allowed(
+        fw_rules, target_eval_ip, port=111
+    )
+    if not port_2049_open:
+      root_causes.append(
+          "ETIMEDOUT (Connection Timed Out): VPC firewall does not permit"
+          " ingress on NFS port 2049."
+      )
+      blockers.append("FW: Port 2049 blocked")
+      remediations.append(build_fw_remediation(info, target_cidr or "10.0.0.0/8"))
+  else:
+    port_2049_open, reason_2049 = None, acl_msg
+    port_111_open = None
 
   inst_drift = any(
       info["id"] in log.get("protoPayload", {}).get("resourceName", "")
       for log in audit_logs
   )
-  overall = f"BLOCKED ({', '.join(blockers)})" if blockers else "HEALTHY"
+  if blockers:
+    overall = f"BLOCKED ({', '.join(blockers)})"
+  elif not target_eval_ip:
+    overall = "UNVERIFIED: client IP/subnet not provided"
+  else:
+    overall = "HEALTHY"
   if inst_drift:
     overall += " [Audit: Recent config drift]"
 
@@ -339,8 +319,14 @@ def evaluate_instance(
           "tier": info["tier"],
           "ip": info["ip"],
           "network": info["vpc"],
-          "port_2049": "OPEN" if port_2049_open else "BLOCKED",
-          "acl": "PASS" if acl_ok else "FAIL",
+          "port_2049": (
+              "UNVERIFIED"
+              if port_2049_open is None
+              else ("OPEN" if port_2049_open else "BLOCKED")
+          ),
+          "acl": (
+              "UNVERIFIED" if acl_ok is None else ("PASS" if acl_ok else "FAIL")
+          ),
           "status": overall,
       },
   }
@@ -393,12 +379,15 @@ def format_single_report(
       f"[*] Step 3: Inspecting VPC ingress firewall rules on '{info['vpc']}'"
       f" ({info['host_proj']})..."
   )
-  p_tag = "[PASS]" if ev["port_2049_open"] else "[FAIL]"
-  p_txt = "Ingress NFS TCP Port 2049" + (
-      "" if ev["port_2049_open"] else " is BLOCKED"
-  )
+  if ev["port_2049_open"] is None:
+    p_tag, p_txt = "[UNVERIFIED]", "Ingress NFS TCP Port 2049"
+  else:
+    p_tag = "[PASS]" if ev["port_2049_open"] else "[FAIL]"
+    p_txt = "Ingress NFS TCP Port 2049" + (
+        "" if ev["port_2049_open"] else " is BLOCKED"
+    )
   lines.append(f"    {p_tag} {p_txt}: {ev['reason_2049']}")
-  if not ev["port_111_open"]:
+  if ev["port_111_open"] is False:
     lines.append(
         "    [WARN] Ingress RPC portmapper (TCP/UDP 111) not explicitly allowed"
         " (required for NFSv3)."
@@ -432,10 +421,16 @@ def format_single_report(
 
   lines.append(f"\n{subsep}\n 📋 DIAGNOSTIC SUMMARY\n{subsep}")
   if not ev["root_causes"]:
-    lines.append(
-        "  ✅ All baseline network firewall and export ACL checks PASSED.\n"
-        "     Filestore instance is healthy and reachable on port 2049."
-    )
+    if ev["acl_ok"] is None or ev["port_2049_open"] is None:
+      lines.append(
+          "  ⚠️ UNVERIFIED: client IP/subnet not provided; export ACL and"
+          " firewall port checks could not be evaluated."
+      )
+    else:
+      lines.append(
+          "  ✅ All baseline network firewall and export ACL checks PASSED.\n"
+          "     Filestore instance is healthy and reachable on port 2049."
+      )
   else:
     lines.append(f"  ❌ Identified {len(ev['root_causes'])} Blocker(s):")
     for idx, rc in enumerate(ev["root_causes"], 1):
@@ -448,3 +443,5 @@ def format_single_report(
           f" Action {idx} ({rem['type']}): {rem['desc']}\n\n{rem['cmd']}\n"
       )
   return "\n".join(lines)
+
+# Changed by Cheezer AI.

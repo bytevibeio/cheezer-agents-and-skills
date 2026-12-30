@@ -17,7 +17,7 @@ def get_gcp_access_token():
 _, project_id = google.auth.default()
 
 client = openai.OpenAI(
-    base_url=f"https://aiplatform.googleapis.com/v1/projects/{project_id}/locations/us-central1/endpoints/openapi",
+    base_url=f"https://us-central1-aiplatform.googleapis.com/v1/projects/{project_id}/locations/us-central1/endpoints/openapi",
     api_key=get_gcp_access_token(),
 )
 
@@ -26,3 +26,5 @@ response = client.chat.completions.create(
     messages=[{"role": "user", "content": "Why is the sky blue?"}],
 )
 print(response.choices[0].message.content)
+
+# Changed by Cheezer AI.

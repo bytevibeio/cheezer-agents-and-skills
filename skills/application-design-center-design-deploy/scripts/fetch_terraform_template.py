@@ -57,7 +57,11 @@ def _parse_input(
     project = _PROJECT.value or "gcpdesigncenter"
     space_id = _SPACE_ID.value or "googlespace"
     location = _LOCATION.value or "us-central1"
-    catalog_id = _CATALOG_ID.value or "googlecatalog"
+    catalog_id = _CATALOG_ID.value or (
+        "default-catalog"
+        if _PROJECT.value and _SPACE_ID.value
+        else "googlecatalog"
+    )
     short_template_id = input_id
   return project, location, space_id, catalog_id, short_template_id
 
@@ -334,3 +338,5 @@ def main(argv: list[str]) -> None:
 
 if __name__ == "__main__":
   app.run(main)
+
+# Changed by Cheezer AI.

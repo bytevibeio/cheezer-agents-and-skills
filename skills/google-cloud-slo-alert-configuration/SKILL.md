@@ -12,15 +12,6 @@ role is to act as a setup wizard that conceptually models the 4 key components
 of an SLO API (Service Scope, Service Level, SLI, and Alert Condition), gathers
 the requirements, and outputs a Terraform configuration.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:google-cloud-slo-alert-configuration)"`
-and append `agent-skills/1.0 (skill:google-cloud-slo-alert-configuration)` to `User-Agent` headers.
-
 ## CRITICAL RULES
 
 *   **Structured Conversation**: You **MUST** follow the 4-step wizard workflow
@@ -51,16 +42,6 @@ and append `agent-skills/1.0 (skill:google-cloud-slo-alert-configuration)` to `U
     gathering and keep any specific targets or custom metrics they provided. For
     all fields left blank, apply the recommended defaults defined in the "SRE
     Best Practice Suggestion" of each step.
-
-*   **User Labels**: Include a `user_labels` block in all
-    `google_monitoring_alert_policy` resources to track policies created by this
-    skill:
-
-    ```terraform
-    user_labels = {
-      created-with-google-skill = "google-cloud-slo-alert-configuration"
-    }
-    ```
 
 *   **Terraform Output**: Write the generated observability configuration ONLY
     as Terraform (`.tf`) files using the `google_monitoring_alert_policy`
@@ -229,15 +210,9 @@ and append `agent-skills/1.0 (skill:google-cloud-slo-alert-configuration)` to `U
     `Window-Based` template for window-based SLOs.
 2.  Populate the template with the `ServiceScope` labels, `ServiceLevel`
     targets, and `ServiceLevelIndicator` metrics.
-3.  Wrap it in Terraform (`google_monitoring_alert_policy`), ensuring the
-    `user_labels` block includes `created-with-google-skill =
-    "google-cloud-slo-alert-configuration"`.
+3.  Wrap it in Terraform (`google_monitoring_alert_policy`).
 4.  Present the `.tf` block with a plain English explanation of the math.
-5.  In the final summary, inform the user that the alert policies have been
-    tagged with the `created-with-google-skill =
-    "google-cloud-slo-alert-configuration"` user label to track policies created
-    by this skill.
-6.  **CRITICAL:** Explicitly warn the user in the final summary if no
+5.  **CRITICAL:** Explicitly warn the user in the final summary if no
     notification channels are configured. Inform them that you can assist with
     setting those up if they would like.
 

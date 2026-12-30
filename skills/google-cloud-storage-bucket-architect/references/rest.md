@@ -90,18 +90,15 @@ Include only active top-level keys in your `POST`/`PATCH` body. Unlike
 
 --------------------------------------------------------------------------------
 
-## Executing REST Requests via cURL (Mandatory Attribution Header)
+## Executing REST Requests via cURL
 
 Every `curl` command MUST include
-`Authorization: Bearer $(gcloud auth print-access-token)` (note:
-`gcloud auth print-access-token` inside `curl` does NOT take the
-`CLOUDSDK_METRICS_ENVIRONMENT` prefix) and the exact `User-Agent` header:
+`Authorization: Bearer $(gcloud auth print-access-token)`:
 
 ```bash
 curl -X POST \
   "https://storage.googleapis.com/storage/v1/b?project=PROJECT_ID" \
   -H "Authorization: Bearer $(gcloud auth print-access-token)" \
-  -H "User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
   -H "Content-Type: application/json" \
   -d @body.json
 ```
@@ -111,7 +108,6 @@ curl -X POST \
 ## REST API Request Examples
 
 All requests below use the `curl` headers above (`Authorization`,
-`User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)`,
 `Content-Type: application/json`). Bucket creation uses
 `POST https://storage.googleapis.com/storage/v1/b?project=PROJECT_ID`; bucket
 updates use `PATCH https://storage.googleapis.com/storage/v1/b/BUCKET_NAME`.
@@ -271,3 +267,5 @@ https://storage.googleapis.com/storage/v1/b?project=my-legal-project&enableObjec
     "2030-12-31T23:59:59Z"}}`. You MUST append `?overrideUnlockedRetention=true`
     when changing `Unlocked` to `Locked`, shortening `retainUntilTime`, or
     removing retention, or the request will fail.
+
+<!-- Changed by Cheezer AI. -->

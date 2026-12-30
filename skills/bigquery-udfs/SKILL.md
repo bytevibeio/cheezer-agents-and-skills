@@ -9,12 +9,6 @@ BigQuery User-Defined Functions (UDFs) extend GoogleSQL with custom logic
 written in SQL, JavaScript, managed Python (`python-3.11`), or hosted externally
 as Remote Functions on Cloud Run and Cloud Run functions.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Choosing the Right UDF Type
 
 Always select the lightest-weight runtime that satisfies the requirement,
@@ -56,7 +50,6 @@ Ensure the Google Cloud project has an active billing account attached (see
         for Remote Functions)
 
     ```bash
-    CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:bigquery-udfs)" \
     gcloud services enable bigquery.googleapis.com \
       bigqueryconnection.googleapis.com \
       run.googleapis.com --quiet
@@ -301,7 +294,6 @@ functions (for non-Python languages, VPC networking, or custom hardware):
     with the user before modifying the Cloud Run service IAM policy):
 
     ```bash
-    CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:bigquery-udfs)" \
     gcloud run services add-iam-policy-binding {cloud_run_service} \
       --region={region} \
       --member="serviceAccount:{connection_sa_email}" \
@@ -367,9 +359,7 @@ and per region is restricted to a sum total of 10 GiB):
 ```bash
 bq query --use_legacy_sql=false "DROP FUNCTION IF EXISTS \`{project_id}.{dataset_id}.{udf_name}\`;"
 bq rm --connection --location={region} {connection_id}
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:bigquery-udfs)" \
 gcloud run services delete {cloud_run_service} --region={region} --project={project_id}
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:bigquery-udfs)" \
 gcloud storage rm gs://{bucket_name}/udf_libs/bundle.js
 ```
 

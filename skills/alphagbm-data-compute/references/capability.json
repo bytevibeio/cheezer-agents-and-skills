@@ -1,0 +1,14 @@
+{
+  "id": "alphagbm-data-compute",
+  "name": {
+    "zh": "GPU算力合约行情",
+    "en": "Compute contract data"
+  },
+  "description": "Read H100/B200 perpetual contract data, not physical GPU rental prices.",
+  "purpose": "Read H100/B200 perpetual contract data, not physical GPU rental prices.",
+  "mode": "public",
+  "status": "public_read",
+  "boundary": "Preserve contract currency, quote time and history completeness; this is not a rental-price index.",
+  "instructions": "Present H100/B200 perpetual-contract prices with their actual observation times, venues and units. Distinguish perpetual contract marks from physical GPU rental costs and spot hardware prices. Chart only the history actually returned, preserving gaps; explain funding or settlement definitions only where supplied. No order placement, wallet access or inferred execution price.",
+  "endpoint": "/api/homepage/compute-market"
+}

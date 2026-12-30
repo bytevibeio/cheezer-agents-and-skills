@@ -9,10 +9,6 @@ description: "Manages Google Cloud Agent Registry (agentregistry.googleapis.com)
 
 Interact with Google Cloud Agent Registry using `gcloud agent-registry` (`agents`, `mcp-servers`, `services`, `endpoints`, `bindings`, `skills`, `findings`, `publishers`, `ai-applications`, `operations`), `gcloud beta run` (`--functional-type` and `--identity-type` for automatic registration of Cloud Run services and jobs), Kubernetes manifests and [scripts/annotate_gke.py](scripts/annotate_gke.py) (GKE automatic registration), `gcloud resource-manager` (`boundary-configs`, `capability-configs`, `boundaries`, and `tags bindings` for management boundaries), and Python ADK (`google-adk`).
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you MUST read and follow the instructions in [Usage Attribution](references/attribution.md).
-
 ## Workflow
 
 1. **Resolve session context** — at the start of each session, silently run:

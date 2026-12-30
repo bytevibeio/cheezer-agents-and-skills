@@ -1,14 +1,13 @@
 # Triage, logs, and inspection commands
 
--   [Identify the gateway](#identify-the-gateway): Lines 13-47
--   [Read the gateway logs](#read-the-gateway-logs): Lines 49-84
--   [When the logs are empty](#when-the-logs-are-empty): Lines 86-99
--   [Metrics](#metrics): Lines 101-106
--   [Inspect the deployed API config](#inspect-the-deployed-api-config): Lines 108-128
--   [Inspect the backend](#inspect-the-backend): Lines 130-161
+-   [Identify the gateway](#identify-the-gateway): Lines 12-46
+-   [Read the gateway logs](#read-the-gateway-logs): Lines 48-83
+-   [When the logs are empty](#when-the-logs-are-empty): Lines 85-98
+-   [Metrics](#metrics): Lines 100-105
+-   [Inspect the deployed API config](#inspect-the-deployed-api-config): Lines 107-127
+-   [Inspect the backend](#inspect-the-backend): Lines 129-160
 
-All commands are read-only. Prefix each `gcloud` command as described in
-[attribution.md](attribution.md).
+All commands are read-only.
 
 ## Identify the gateway
 
@@ -159,3 +158,5 @@ gcloud logging read 'resource.type="cloud_run_revision" AND resource.labels.serv
 Cloud Run documents that a request blocked by ingress settings returns `404`
 and doesn't appear in this log
 ([Cloud Run troubleshooting](https://docs.cloud.google.com/run/docs/troubleshooting.md.txt)).
+
+<!-- Changed by Cheezer AI. -->

@@ -11,16 +11,6 @@ is the process of proving **who you are**. In Google Cloud, you represent a
 before [Authorization](https://docs.cloud.google.com/iam/docs/overview.md.txt)
 (determining **what you can do**).
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:google-cloud-recipe-auth)"`
-and append `agent-skills/1.0 (skill:google-cloud-recipe-auth)` to `User-Agent`
-headers.
-
 ## Authentication
 
 ### Clarifying Questions for the Agent

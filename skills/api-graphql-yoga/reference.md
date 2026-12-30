@@ -1,6 +1,6 @@
 # GraphQL Yoga Quick Reference
 
-> Decision frameworks, plugin reference, production checklist. Referenced from [SKILL.md](../SKILL.md).
+> Decision frameworks, plugin reference, production checklist. Referenced from [SKILL.md](SKILL.md).
 
 ---
 

@@ -12,6 +12,7 @@ from collections.abc import Mapping, Sequence
 import copy
 import json
 import re
+import shlex
 import sys
 from typing import Any
 
@@ -1094,8 +1095,8 @@ def generate_gcloud_commands(
       expr = r['upgraded_expression']
       commands.append(
           f'gcloud compute security-policies rules update {prio} \\\n'
-          f'  --security-policy="{pol_name}" \\\n'
-          f'  --expression="{expr}"'
+          f'  --security-policy={shlex.quote(pol_name)} \\\n'
+          f'  --expression={shlex.quote(expr)}'
       )
   elif mode == 'preview':
     for r in policy.get('rules', []):
@@ -1110,11 +1111,11 @@ def generate_gcloud_commands(
           continue
         commands.append(
             f'gcloud compute security-policies rules create {prio} \\\n'
-            f'  --security-policy="{pol_name}" \\\n'
-            f'  --expression="{expr}" \\\n'
-            f'  --action="{action}" \\\n'
+            f'  --security-policy={shlex.quote(pol_name)} \\\n'
+            f'  --expression={shlex.quote(expr)} \\\n'
+            f'  --action={shlex.quote(action)} \\\n'
             '  --preview \\\n'
-            f'  --description="{desc}"'
+            f'  --description={shlex.quote(desc)}'
         )
 
   return commands
@@ -1249,3 +1250,5 @@ def main(argv: Sequence[str] | None = None) -> None:
 
 if __name__ == '__main__':
   main(sys.argv[1:])
+
+# Changed by Cheezer AI.

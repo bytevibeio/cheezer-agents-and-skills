@@ -11,12 +11,12 @@ increased agent latency and high error rates with model and tool requests.
 -   [Critical Rules](#critical-rules) (~Line 89)
 -   [Policy Specifications](#policy-specifications) (~Line 127)
     -   [Latency](#latency) (~Line 129)
-    -   [Error Rate Fast Burn SLO](#error-rate-fast-burn-slo-1-hour-and-5-minute-windows) (~Line 261)
-    -   [Error Rate Slow Burn SLO](#error-rate-slow-burn-slo-3-day-and-6-hour-windows) (~Line 317)
-    -   [Model Call Error Rate](#model-call-error-rate) (~Line 374)
-    -   [Tool Call Error Rate](#tool-call-error-rate) (~Line 447)
--   [Tooling Scripts](#tooling-scripts) (~Line 519)
--   [Gotchas & Behavioral Corrections](#gotchas-behavioral-corrections) (~Line 526)
+    -   [Error Rate Fast Burn SLO](#error-rate-fast-burn-slo-1-hour-and-5-minute-windows) (~Line 257)
+    -   [Error Rate Slow Burn SLO](#error-rate-slow-burn-slo-3-day-and-6-hour-windows) (~Line 309)
+    -   [Model Call Error Rate](#model-call-error-rate) (~Line 362)
+    -   [Tool Call Error Rate](#tool-call-error-rate) (~Line 431)
+-   [Tooling Scripts](#tooling-scripts) (~Line 499)
+-   [Gotchas & Behavioral Corrections](#gotchas-behavioral-corrections) (~Line 506)
 
 ## Prerequisites
 
@@ -248,10 +248,6 @@ EOT
     mime_type = "text/markdown"
     subject   = "Agent Reliability - Latency {latency_algorithm_name_long} on $${metric.label.gen_ai_agent_name}"
   }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
-  }
 }
 ```
 
@@ -306,10 +302,6 @@ resource "google_monitoring_alert_policy" "error_rate_fast_burn" {
     mime_type = "text/markdown"
     subject   = "Error Rate Fast Burn (1h/5m) on $${metric.label.gen_ai_agent_name}"
   }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
-  }
 }
 ```
 
@@ -362,10 +354,6 @@ EOT
     content   = "Slow Burn error rate SLO violation detected."
     mime_type = "text/markdown"
     subject   = "Error Rate Slow Burn (3d/6h) on $${metric.label.gen_ai_agent_name}"
-  }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
   }
 }
 ```
@@ -433,10 +421,6 @@ EOT
         threshold  = 0
       }
     }
-  }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
   }
 
   notification_channels = [google_monitoring_notification_channel.email.name]
@@ -507,10 +491,6 @@ EOT
     }
   }
 
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
-  }
-
   notification_channels = [google_monitoring_notification_channel.email.name]
 }
 ```
@@ -569,3 +549,5 @@ Where:
 *   **Script Failures**: If `list_trace_scope_table_names.py` fails
     unexpectedly, verify the project ID and ensure you have permissions to view
     trace scopes and linked datasets.
+
+<!-- Changed by Cheezer AI. -->

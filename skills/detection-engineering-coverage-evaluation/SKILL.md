@@ -12,12 +12,6 @@ lifecycle using Google SecOps MCP tools. It handles multiple Threat Detection
 Opportunities (TDOs) and ensures exhaustive coverage evaluation for all
 generated synthetic events.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Workflow Execution Checklist
 
 Copy this checklist and track progress for each iteration:

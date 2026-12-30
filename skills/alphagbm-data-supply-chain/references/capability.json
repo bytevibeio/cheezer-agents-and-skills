@@ -1,0 +1,15 @@
+{
+  "id": "alphagbm-data-supply-chain",
+  "name": {
+    "zh": "全球供应链关系",
+    "en": "Supply chain relationships"
+  },
+  "description": "Query company relationships from the published customer supply-chain snapshot.",
+  "purpose": "Query company relationships from the published customer supply-chain snapshot.",
+  "mode": "dataset",
+  "status": "account_dataset",
+  "boundary": "Existing account audience permissions are required in addition to allowance. A subscription or installation does not grant unpublished dataset access. One bounded page per approved query.",
+  "instructions": "First search with --query; then use the returned company ID and snapshotVersion with --company-id/--snapshot. Preserve snapshot date, relationship direction and source caveats. Each successful search/page uses one shared unit; do not automatically fetch all pages or request internal reader keys. Use a stable --request-id and --confirm-usage after approval; retries of the same request reuse the receipt.",
+  "dataset": "supply-chain",
+  "endpoint": "/api/v1/datasets/query"
+}

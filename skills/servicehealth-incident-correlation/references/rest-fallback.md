@@ -7,21 +7,20 @@ connected.
     REST evaluates `?filter=` server-side, whereas `gcloud` evaluates `--filter`
     client-side after auto-paginating the unfiltered collection (always pass
     both `--filter=...` and `--page-size=100` on `gcloud`).
-*   Follow the attribution headers and environment variables in
-    `references/attribution.md`. Always pass `{project_id}` explicitly (never
-    the host's default `gcloud` project).
+*   Always pass `{project_id}` explicitly (never the host's default `gcloud`
+    project).
 
 ## Contents
 
-*   [Authentication](#authentication): Lines 21–28
-*   [List events](#list-events): Lines 30–67
-*   [Get one event](#get-one-event): Lines 69–80
-*   [List and get resource-level impacts (`v1beta` Preview)](#list-and-get-resource-level-impacts-v1beta-preview): Lines 82–113
+*   [Authentication](#authentication): Lines 20–27
+*   [List events](#list-events): Lines 29–62
+*   [Get one event](#get-one-event): Lines 64–73
+*   [List and get resource-level impacts (`v1beta` Preview)](#list-and-get-resource-level-impacts-v1beta-preview): Lines 75–102
 
 ## Authentication
 
 ```bash
-TOKEN="$(CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:servicehealth-incident-correlation)" gcloud auth print-access-token)"
+TOKEN="$(gcloud auth print-access-token)"
 ```
 
 With user credentials (ADC), pass `-H "x-goog-user-project: {project_id}"` on
@@ -37,10 +36,8 @@ event history, so listings do not return the full historical archive.
 # Active incidents (live/ongoing check without a calendar date):
 curl -s \
   -H "Authorization: Bearer ${TOKEN}" \
-  -H "User-Agent: curl agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
   "https://servicehealth.googleapis.com/v1/projects/{project_id}/locations/global/events?filter=state%3DACTIVE&pageSize=100"
 
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
 gcloud service-health events list --project={project_id} \
   --location=global --page-size=100 --filter="state=ACTIVE" --format=json
 ```
@@ -51,10 +48,8 @@ When correlating a calendar timestamp, use
 ```bash
 curl -s \
   -H "Authorization: Bearer ${TOKEN}" \
-  -H "User-Agent: curl agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
   "https://servicehealth.googleapis.com/v1/projects/{project_id}/locations/global/events?filter=state%3DACTIVE%20OR%20update_time%3E%3D%222026-10-15T09%3A40%3A00Z%22&pageSize=100"
 
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
 gcloud service-health events list --project={project_id} \
   --location=global --page-size=100 --format=json \
   --filter='state=ACTIVE OR update_time>="2026-10-15T09:40:00Z"'
@@ -71,10 +66,8 @@ gcloud service-health events list --project={project_id} \
 ```bash
 curl -s \
   -H "Authorization: Bearer ${TOKEN}" \
-  -H "User-Agent: curl agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
   "https://servicehealth.googleapis.com/v1/projects/{project_id}/locations/global/events/{event_id}"
 
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
 gcloud service-health events describe {event_id} --project={project_id} \
   --location=global --format=json
 ```
@@ -87,23 +80,19 @@ gcloud service-health events describe {event_id} --project={project_id} \
 ```bash
 curl -s \
   -H "Authorization: Bearer ${TOKEN}" \
-  -H "User-Agent: curl agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
   "https://servicehealth.googleapis.com/v1beta/projects/{project_id}/locations/global/impacts?filter=events%3A%22projects%2F{project_id}%2Flocations%2Fglobal%2Fevents%2F{event_id}%22&pageSize=100"
 
 curl -s \
   -H "Authorization: Bearer ${TOKEN}" \
-  -H "User-Agent: curl agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
   "https://servicehealth.googleapis.com/v1beta/projects/{project_id}/locations/global/impacts/{impact_id}"
 ```
 
 ```bash
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
 gcloud beta service-health impacts list --project={project_id} \
   --location=global --page-size=100 \
   --filter='events:"projects/{project_id}/locations/global/events/{event_id}"' \
   --format=json
 
-CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:servicehealth-incident-correlation)" \
 gcloud beta service-health impacts describe {impact_id} --project={project_id} \
   --location=global --format=json
 ```
@@ -111,3 +100,5 @@ gcloud beta service-health impacts describe {impact_id} --project={project_id} \
 See the REST references for
 [events (`v1`)](https://docs.cloud.google.com/service-health/docs/reference/rest/v1/projects.locations.events.md.txt)
 and [impacts (`v1beta`)](https://docs.cloud.google.com/service-health/docs/reference/rest/v1beta/projects.locations.impacts.md.txt).
+
+<!-- Changed by Cheezer AI. -->

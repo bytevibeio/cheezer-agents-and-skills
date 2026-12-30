@@ -1,0 +1,4 @@
+# Changed by Cheezer AI, 2026-12-29: repaired after a test run
+eth-account>=0.8.0
+requests>=2.31.0
+matplotlib>=3.7.0

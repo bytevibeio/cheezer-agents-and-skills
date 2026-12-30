@@ -7,9 +7,9 @@ Best-practice observability for scheduled or on-demand Cloud Run Jobs.
 * [Configure the Fast-Path Job Execution Failure Alert](#configure-the-fast-path-job-execution-failure-alert): Lines 16-25
 * [Apply Default Constants and Parameterization](#apply-default-constants-and-parameterization): Lines 26-36
 * [Delegate SLOs and Apply the Fallback Rule](#delegate-slos-and-apply-the-fallback-rule): Lines 37-71
-* [Configure PromQL and Terraform Policies](#configure-promql-and-terraform-policies): Lines 72-133
-  * [Configure the Immediate Job Failure Alert](#configure-the-immediate-job-failure-alert): Lines 74-133
-* [Map Telemetry Data Sources](#map-telemetry-data-sources): Lines 134-139
+* [Configure PromQL and Terraform Policies](#configure-promql-and-terraform-policies): Lines 72-132
+  * [Configure the Immediate Job Failure Alert](#configure-the-immediate-job-failure-alert): Lines 74-132
+* [Map Telemetry Data Sources](#map-telemetry-data-sources): Lines 133-138
 
 ---
 
@@ -118,10 +118,9 @@ resource "google_monitoring_alert_policy" "job_execution_failure" {
   }
 
   user_labels = {
-    severity                    = "critical"
-    job                         = each.value
-    tier                        = "failure"
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration"
+    severity = "critical"
+    job      = each.value
+    tier     = "failure"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -137,3 +136,5 @@ resource "google_monitoring_alert_policy" "job_execution_failure" {
 | :--- | :--- | :--- |
 | **Job Execution Failure** | `run.googleapis.com/job/completed_execution_count` | **Immediate Failure Alert**: Alert immediately on any failed execution (`result="failed"`) |
 | **Execution Success SLO** | `run.googleapis.com/job/completed_execution_count` | **Delegate to `google-cloud-slo-alert-configuration`**: multi-window burn rate, Fast Burn (1h/5m, 14.4x) & Slow Burn (3d/6h, 1.0x) |
+
+<!-- Changed by Cheezer AI. -->

@@ -147,14 +147,14 @@ def normalize_ucum_unit(
   unit = re.sub(r"\s+", "", unit)
   unit = unit.replace("(rate)", "/s")
 
-  if has_rate_aligner and not unit.endswith("/s") and unit != "1/s":
-    unit = f"{unit}/s" if unit != "1" else "1/s"
-
   unit = re.sub(r"([^\.\/\{\}]+)(\{[^\{\}]+\})", r"\1", unit)
   unit = re.sub(r"\{[^\{\}]+\}", "1", unit)
 
   if unit == "10^2.%":
     unit = "%"
+
+  if has_rate_aligner and not unit.endswith("/s") and unit != "1/s":
+    unit = f"{unit}/s" if unit != "1" else "1/s"
   return unit
 
 
@@ -411,3 +411,5 @@ def main() -> None:
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

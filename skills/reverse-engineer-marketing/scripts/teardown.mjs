@@ -3,11 +3,17 @@
 // Run with no arguments for usage.
 
 import { gunzipSync } from 'node:zlib';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const UA = 'Mozilla/5.0 (compatible; marketingskills-teardown/1.0)';
 const WAYBACK_DELAY_MS = 1500;
+
+function writeOut(p, s) {
+  mkdirSync(dirname(p), { recursive: true });
+  writeFileSync(p, s);
+}
 
 export const SIGNATURES = [
   { tool: 'Meta Pixel', group: 'ads', patterns: [/connect\.facebook\.net\/[^"']*fbevents\.js/, /\bfbq\(\s*['"]init/] },
@@ -568,7 +574,7 @@ async function cmdSite(domain, opts) {
   for (const u of urls) families[pathFamily(u)] = (families[pathFamily(u)] || 0) + 1;
   const locales = [...new Set(urls.map(localeOf).filter(Boolean))].sort();
   const rows = Object.entries(families).sort((a, b) => b[1] - a[1]).map(([family, pages]) => ({ family, pages }));
-  if (opts.out) writeFileSync(opts.out, toCsv(urls.map(url => ({ url, family: pathFamily(url), locale: localeOf(url) || '' }))));
+  if (opts.out) writeOut(opts.out, toCsv(urls.map(url => ({ url, family: pathFamily(url), locale: localeOf(url) || '' }))));
   return { domain, pulled: new Date().toISOString().slice(0, 10), urls: urls.length, locales, families: rows };
 }
 
@@ -977,7 +983,7 @@ async function cmdShopify(domain, opts) {
       tags: (Array.isArray(p.tags) ? p.tags : String(p.tags || '').split(',')).join('|'),
     };
   });
-  if (opts.out) writeFileSync(opts.out, toCsv(rows));
+  if (opts.out) writeOut(opts.out, toCsv(rows));
   const byMonth = {};
   for (const r of rows) if (r.created) byMonth[r.created.slice(0, 7)] = (byMonth[r.created.slice(0, 7)] || 0) + 1;
   const types = {};
@@ -1317,7 +1323,7 @@ async function cmdJobs(target, opts) {
     const jobs = normalizeJobs(c.ats, json);
     if (!jobs.length && c.found === 'guessed from the name') { tried.push(`${c.ats}/${c.slug}: no jobs`); continue; }
     if (opts.out) {
-      writeFileSync(opts.out, toCsv(jobs.map(j => ({ id: j.id, title: j.title, function: jobFunction(j.title, j.department), department: j.department, location: j.location, posted: j.posted, url: j.url }))));
+      writeOut(opts.out, toCsv(jobs.map(j => ({ id: j.id, title: j.title, function: jobFunction(j.title, j.department), department: j.department, location: j.location, posted: j.posted, url: j.url }))));
     }
     return {
       query: target,
@@ -1432,7 +1438,7 @@ async function cmdReviews(name, opts) {
     pages = page;
     await sleep(300);
   }
-  if (opts.out) writeFileSync(opts.out, toCsv(reviews.map(({ date, rating, version, title, text }) => ({ date, rating, version, title, text }))));
+  if (opts.out) writeOut(opts.out, toCsv(reviews.map(({ date, rating, version, title, text }) => ({ date, rating, version, title, text }))));
   Object.assign(out, reviewStats(reviews));
   out.feed_capped = pages === 10;
   if (feedError) {
@@ -1548,7 +1554,7 @@ async function cmdAdoption(opts) {
     for (const r of out.npm?.monthly || []) (rows[r.month] ??= { month: r.month }).npm_downloads = r.partial ? '' : r.downloads;
     for (const r of out.pypi?.monthly || []) (rows[r.month] ??= { month: r.month }).pypi_downloads = r.partial ? '' : r.downloads;
     for (const r of out.github?.history || []) (rows[r.month] ??= { month: r.month }).github_stars = r.stars ?? '';
-    writeFileSync(opts.out, toCsv(Object.values(rows).sort((a, b) => a.month.localeCompare(b.month)).map(r => ({ month: r.month, npm_downloads: r.npm_downloads ?? '', pypi_downloads: r.pypi_downloads ?? '', github_stars: r.github_stars ?? '' }))));
+    writeOut(opts.out, toCsv(Object.values(rows).sort((a, b) => a.month.localeCompare(b.month)).map(r => ({ month: r.month, npm_downloads: r.npm_downloads ?? '', pypi_downloads: r.pypi_downloads ?? '', github_stars: r.github_stars ?? '' }))));
   }
   out.note = 'Downloads count installs, including CI and bots, so read the trend, not the level. Partial months are flagged and left blank in --out. Monthly downloads from one registry can stand in for visits in traffic.csv for developer tools: keep to one source for the whole series.';
   return out;
@@ -1639,7 +1645,7 @@ async function cmdCompare(domains, opts) {
   const matrix = compareMatrix(profiles, you);
   if (opts.out) {
     const signals = [...new Set(profiles.flatMap(p => p.signals))].sort();
-    writeFileSync(opts.out, toCsv(signals.map(s => ({ signal: s, ...Object.fromEntries(profiles.map(p => [p.domain, p.signals.includes(s) ? 'yes' : ''])) }))));
+    writeOut(opts.out, toCsv(signals.map(s => ({ signal: s, ...Object.fromEntries(profiles.map(p => [p.domain, p.signals.includes(s) ? 'yes' : ''])) }))));
   }
   return {
     pulled: new Date().toISOString().slice(0, 10),
@@ -1653,14 +1659,14 @@ async function cmdCompare(domains, opts) {
 function cmdMoves(opts) {
   if (!opts.moves || !opts.traffic) throw new Error('moves needs --moves moves.csv --traffic traffic.csv');
   const result = analyzeMoves(parseCsv(readFileSync(opts.moves, 'utf8')), parseCsv(readFileSync(opts.traffic, 'utf8')));
-  if (opts.out) writeFileSync(opts.out, toCsv(result.clusters));
+  if (opts.out) writeOut(opts.out, toCsv(result.clusters));
   return result;
 }
 
 function cmdDiff(opts) {
   if (!opts.old || !opts.new) throw new Error('diff needs --old moves-previous.csv --new moves.csv');
   const added = diffMoves(parseCsv(readFileSync(opts.old, 'utf8')), parseCsv(readFileSync(opts.new, 'utf8')));
-  if (opts.out) writeFileSync(opts.out, toCsv(added));
+  if (opts.out) writeOut(opts.out, toCsv(added));
   return { new_moves: added.length, moves: added };
 }
 

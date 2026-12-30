@@ -5,12 +5,6 @@ description: "Provides foundational Firebase CLI setup, CLI installation, versio
 
 # Firebase Basics
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites
 
 Complete these setup steps before proceeding:

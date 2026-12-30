@@ -93,23 +93,28 @@ def list_tree(
         detail=f"Path not found: {path}",
     )
   entries = []
+  truncated = False
   for r, dirs, files in os.walk(target):
     d = 0 if r == target else os.path.relpath(r, target).count(os.sep) + 1
     if d >= depth:
       dirs.clear()
     else:
       for name in sorted(dirs):
+        if len(entries) >= max_entries:
+          truncated = True
+          break
         entries.append({
             "name": name,
             "type": "directory",
             "path": "/" + os.path.relpath(os.path.join(r, name), MOUNT_ROOT),
         })
-        if len(entries) >= max_entries:
-          break
-    if len(entries) >= max_entries:
+    if truncated:
       break
     if d < depth:
       for name in sorted(files):
+        if len(entries) >= max_entries:
+          truncated = True
+          break
         st = os.stat(os.path.join(r, name))
         entries.append({
             "name": name,
@@ -117,11 +122,14 @@ def list_tree(
             "size_bytes": st.st_size,
             "path": "/" + os.path.relpath(os.path.join(r, name), MOUNT_ROOT),
         })
-        if len(entries) >= max_entries:
-          break
-    if len(entries) >= max_entries:
+    if truncated:
       break
-  return {"path": path, "entries": entries, "total_entries": len(entries)}
+  return {
+      "path": path,
+      "entries": entries,
+      "total_entries": len(entries),
+      "truncated": truncated,
+  }
 
 
 @app.get("/api/v1/search")
@@ -217,22 +225,16 @@ def read_file(
         s, e, tot, sel = 1, 0, 0, []
     elif start_line and end_line:
       s = start_line
-      for idx, line in enumerate(fh, 1):
-        if idx >= start_line and idx <= end_line:
+      for tot, line in enumerate(fh, 1):
+        if start_line <= tot <= end_line:
           sel.append(line)
-        elif idx > end_line:
-          break
       e = start_line + len(sel) - 1 if sel else start_line
-      tot = max(e, end_line)
     else:
       limit = head if head else DEFAULT_HEAD_LINES
-      for idx, line in enumerate(fh, 1):
-        if idx <= limit:
+      for tot, line in enumerate(fh, 1):
+        if tot <= limit:
           sel.append(line)
-        else:
-          break
       e = len(sel)
-      tot = e
 
   return {
       "file": path,
@@ -264,3 +266,5 @@ def stat_file(
       "gid": st.st_gid,
       "mtime": int(st.st_mtime),
   }
+
+# Changed by Cheezer AI.

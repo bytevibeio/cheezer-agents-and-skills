@@ -13,7 +13,7 @@ positives, or hallucinations.
 -   [Critical Rules](#critical-rules) (~Line 78)
     -   [High Model Armor Safety Policy Trigger Rate](#high-model-armor-safety-policy-trigger-rate)
         (~Line 87)
--   [Tooling Scripts](#tooling-scripts) (~Line 198)
+-   [Tooling Scripts](#tooling-scripts) (~Line 194)
 
 ## Prerequisites
 
@@ -179,10 +179,6 @@ resource "google_monitoring_alert_policy" "high_model_armor_safety_policy_trigge
       }
     }
   }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
-  }
 }
 ```
 
@@ -203,3 +199,5 @@ Where:
     unexpectedly, verify the project ID. Ensure you have permissions to list
     trace scopes and linked datasets. If no table is found, verify if a linked
     BigQuery dataset exists as per prerequisites.
+
+<!-- Changed by Cheezer AI. -->

@@ -63,7 +63,7 @@ def main():
     parser.add_argument(
         "--array-cast-mode",
         choices=["string", "array_string", "json_extract_string_array", "preserve"],
-        default=None,
+        default="array_string",
         help="How to cast untyped ARRAY<JSON> columns: 'string' -> CAST(col AS STRING), 'array_string' -> CAST(col AS ARRAY<STRING>), 'json_extract_string_array' -> JSON_EXTRACT_STRING_ARRAY(col), 'preserve' -> leave as ARRAY<JSON>",
     )
     parser.add_argument(
@@ -101,3 +101,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Changed by Cheezer AI.

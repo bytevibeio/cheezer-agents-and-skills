@@ -1,0 +1,15 @@
+{
+  "id": "alphagbm-data-commodities",
+  "name": {
+    "zh": "商品行情",
+    "en": "Commodity market data"
+  },
+  "description": "Retrieve a supported commodity’s published daily continuous-contract reference.",
+  "purpose": "Retrieve a supported commodity’s published daily continuous-contract reference.",
+  "mode": "dataset",
+  "status": "account_dataset",
+  "boundary": "One approved account query retrieves one commodity from the existing daily snapshot. Preserve date, currency and price unit. This is a continuous-contract daily reference, not a live executable contract or official settlement. Missing or nonready snapshots cost zero.",
+  "instructions": "Use --commodity, a stable --request-id and --confirm-usage after approval. Explain USD versus US cents from priceUnit/currency. Never label a continuous-contract value an official settlement or infer verified causes from the price move.",
+  "dataset": "commodity-quotes",
+  "endpoint": "/api/v1/datasets/query"
+}

@@ -49,12 +49,6 @@ gcloud alpha bq migration {metadata|query-logs} extract \
 > component manager), upgrade the `google-cloud-cli` package with that package
 > manager.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Before you begin
 
 1.  **Google Cloud CLI, authentication, project, region, and zone**: Ensure the

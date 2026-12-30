@@ -13,24 +13,24 @@ Google Cloud Managed Service for Prometheus (GMP) and Cloud Monitoring.
 
 # Table of Contents
 
-- [Enforce Kubernetes and GKE Telemetry Guardrails](#enforce-kubernetes-and-gke-telemetry-guardrails): Lines 37-138
-  - [Classify Telemetry Tiers and Optimize Ingestion Costs](#classify-telemetry-tiers-and-optimize-ingestion-costs): Lines 102-138
-  - [Filter Tier 2 Metrics with a PodMonitoring Allowlist](#filter-tier-2-metrics-with-a-podmonitoring-allowlist): Lines 112-138
-- [Query Native GKE System Metrics](#query-native-gke-system-metrics): Lines 139-189
-  - [Monitor Container and Pod Core Metrics](#monitor-container-and-pod-core-metrics): Lines 144-163
-  - [Monitor Node and Infrastructure Core Metrics](#monitor-node-and-infrastructure-core-metrics): Lines 164-177
-  - [Monitor Autoscaling and Hardware Accelerator Metrics](#monitor-autoscaling-and-hardware-accelerator-metrics): Lines 178-189
-- [Map Open Source Kubernetes Alert Rules](#map-open-source-kubernetes-alert-rules): Lines 190-241
-  - [Configure Node Health and Capacity Alerts](#configure-node-health-and-capacity-alerts): Lines 194-204
-  - [Configure Workload and Container Reliability Alerts](#configure-workload-and-container-reliability-alerts): Lines 205-219
-  - [Configure Job CronJob and Storage Alerts](#configure-job-cronjob-and-storage-alerts): Lines 220-230
-  - [Configure API Server and Control Plane Alerts](#configure-api-server-and-control-plane-alerts): Lines 231-241
-- [Implement Non KSM Native Alternative Alerts](#implement-non-ksm-native-alternative-alerts): Lines 242-350
-  - [Alert on Container Memory Saturation and OOM Risk](#alert-on-container-memory-saturation-and-oom-risk): Lines 248-277
-  - [Alert on Pod CrashLoopBackOff and Container Restarts](#alert-on-pod-crashloopbackoff-and-container-restarts): Lines 278-297
-  - [Alert on Node Readiness and Health](#alert-on-node-readiness-and-health): Lines 298-307
-  - [Alert on Multi Window Multi Burn Rate SLO Error Rates](#alert-on-multi-window-multi-burn-rate-slo-error-rates): Lines 308-340
-  - [Detect Traffic Outages](#detect-traffic-outages): Lines 341-350
+- [Enforce Kubernetes and GKE Telemetry Guardrails](#enforce-kubernetes-and-gke-telemetry-guardrails): Lines 37-136
+  - [Classify Telemetry Tiers and Optimize Ingestion Costs](#classify-telemetry-tiers-and-optimize-ingestion-costs): Lines 100-136
+  - [Filter Tier 2 Metrics with a PodMonitoring Allowlist](#filter-tier-2-metrics-with-a-podmonitoring-allowlist): Lines 110-136
+- [Query Native GKE System Metrics](#query-native-gke-system-metrics): Lines 137-187
+  - [Monitor Container and Pod Core Metrics](#monitor-container-and-pod-core-metrics): Lines 142-161
+  - [Monitor Node and Infrastructure Core Metrics](#monitor-node-and-infrastructure-core-metrics): Lines 162-175
+  - [Monitor Autoscaling and Hardware Accelerator Metrics](#monitor-autoscaling-and-hardware-accelerator-metrics): Lines 176-187
+- [Map Open Source Kubernetes Alert Rules](#map-open-source-kubernetes-alert-rules): Lines 188-239
+  - [Configure Node Health and Capacity Alerts](#configure-node-health-and-capacity-alerts): Lines 192-202
+  - [Configure Workload and Container Reliability Alerts](#configure-workload-and-container-reliability-alerts): Lines 203-217
+  - [Configure Job CronJob and Storage Alerts](#configure-job-cronjob-and-storage-alerts): Lines 218-228
+  - [Configure API Server and Control Plane Alerts](#configure-api-server-and-control-plane-alerts): Lines 229-239
+- [Implement Non KSM Native Alternative Alerts](#implement-non-ksm-native-alternative-alerts): Lines 240-348
+  - [Alert on Container Memory Saturation and OOM Risk](#alert-on-container-memory-saturation-and-oom-risk): Lines 246-275
+  - [Alert on Pod CrashLoopBackOff and Container Restarts](#alert-on-pod-crashloopbackoff-and-container-restarts): Lines 276-295
+  - [Alert on Node Readiness and Health](#alert-on-node-readiness-and-health): Lines 296-305
+  - [Alert on Multi Window Multi Burn Rate SLO Error Rates](#alert-on-multi-window-multi-burn-rate-slo-error-rates): Lines 306-338
+  - [Detect Traffic Outages](#detect-traffic-outages): Lines 339-348
 
 ---
 
@@ -80,14 +80,12 @@ specifies a target file path.**
     (`resources.limits`) must be defined in pod specs for saturation alerts to
     resolve, and provide a clear plain-English explanation of the alert and
     thresholds.
-3.  **Mandatory Terraform Variables (`project_id`, `cluster_name`, `namespace`)
-    and `user_labels`**: In EVERY Kubernetes Terraform HCL configuration
+3.  **Mandatory Terraform Variables (`project_id`, `cluster_name`,
+    `namespace`)**: In EVERY Kubernetes Terraform HCL configuration
     (including multi-service latency and SLO burn-rate alerts), you **MUST**
     define `variable "project_id"`, `variable "cluster_name"`, and `variable
-    "namespace"` blocks, interpolate all three (`var.project_id`,
-    `${var.cluster_name}`, `${var.namespace}`), and include `user_labels = {
-    "created-with-google-skill" = "cloud-monitoring-alert-configuration" }` in
-    every `google_monitoring_alert_policy` resource.
+    "namespace"` blocks, and interpolate all three (`var.project_id`,
+    `${var.cluster_name}`, `${var.namespace}`).
 
 ```mermaid
 flowchart TD
@@ -348,3 +346,5 @@ traffic loss:
 and
 (sum(rate(http_requests_total{cluster="${var.cluster_name}", namespace="${var.namespace}"}[5m] offset 1w)) by (service)) > 1
 ```
+
+<!-- Changed by Cheezer AI. -->

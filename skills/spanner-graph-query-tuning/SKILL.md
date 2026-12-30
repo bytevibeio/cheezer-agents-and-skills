@@ -11,12 +11,6 @@ syntactic choices in `MATCH` and `NEXT` statements can mean the difference
 between a targeted index seek (`SeekableKeySize: [N]`) and a full multi-way
 cross apply over millions of intermediate paths.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you MUST
-read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites & Cloud Environment Setup
 
 Before profiling or executing queries against a Spanner instance (see

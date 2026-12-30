@@ -8,12 +8,6 @@ description: "Audits AI agent data access, blast radius, and blocked policy oper
 Use this skill to audit AI agent resource accesses, blast radius, and policy
 denials in Google Cloud using Cloud Audit Logs.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites
 
 Only refer to this section if a command fails. Proceed directly with the

@@ -136,40 +136,15 @@ When you add an arXiv paper link to a model or dataset README:
 
 Verify your authorship on papers published on Hugging Face.
 
-**Start Claim Process:**
-```bash
-uv run scripts/paper_manager.py claim \
-  --arxiv-id "2301.12345" \
-  --email "your.email@institution.edu"
-```
-
 **Manual Process:**
 1. Navigate to your paper's page: `https://huggingface.co/papers/{arxiv-id}`
 2. Find your name in the author list
 3. Click your name and select "Claim authorship"
 4. Wait for admin team verification
 
-**Check Authorship Status:**
-```bash
-uv run scripts/paper_manager.py check-authorship \
-  --arxiv-id "2301.12345"
-```
-
 ### Method 4: Manage Paper Visibility
 
 Control which verified papers appear on your public profile.
-
-**List Your Papers:**
-```bash
-uv run scripts/paper_manager.py list-my-papers
-```
-
-**Toggle Visibility:**
-```bash
-uv run scripts/paper_manager.py toggle-visibility \
-  --arxiv-id "2301.12345" \
-  --show true
-```
 
 **Manage in Settings:**
 Navigate to your account settings → Papers section to toggle "Show on profile" for each paper.
@@ -200,14 +175,6 @@ uv run scripts/paper_manager.py create \
   --authors "Jane Doe, John Smith" \
   --abstract "$(cat abstract.txt)" \
   --output "paper.md"
-```
-
-**Convert to HTML:**
-```bash
-uv run scripts/paper_manager.py convert \
-  --input "paper.md" \
-  --output "paper.html" \
-  --style "modern"
 ```
 
 ### Paper Template Structure
@@ -276,20 +243,6 @@ uv run scripts/paper_manager.py link \
   [--create-pr]
 ```
 
-**Claim Authorship:**
-```bash
-uv run scripts/paper_manager.py claim \
-  --arxiv-id "2301.12345" \
-  --email "your.email@edu"
-```
-
-**Manage Visibility:**
-```bash
-uv run scripts/paper_manager.py toggle-visibility \
-  --arxiv-id "2301.12345" \
-  --show true|false
-```
-
 **Create Research Article:**
 ```bash
 uv run scripts/paper_manager.py create \
@@ -300,22 +253,9 @@ uv run scripts/paper_manager.py create \
   [--output "filename.md"]
 ```
 
-**Convert Markdown to HTML:**
-```bash
-uv run scripts/paper_manager.py convert \
-  --input "paper.md" \
-  --output "paper.html" \
-  [--style "modern|classic"]
-```
-
 **Check Paper Status:**
 ```bash
 uv run scripts/paper_manager.py check --arxiv-id "2301.12345"
-```
-
-**List Your Papers:**
-```bash
-uv run scripts/paper_manager.py list-my-papers
 ```
 
 **Search Papers:**
@@ -401,11 +341,6 @@ uv run scripts/paper_manager.py link \
   --repo-id "your-username/your-model" \
   --repo-type "model" \
   --arxiv-id "2301.12345"
-
-# 6. Claim authorship
-uv run scripts/paper_manager.py claim \
-  --arxiv-id "2301.12345" \
-  --email "your.email@edu"
 ```
 
 **Workflow 2: Link Existing Paper**
@@ -508,14 +443,6 @@ uv run scripts/paper_manager.py citation \
   --format "bibtex"
 ```
 
-**Validate Links:**
-```bash
-# Check all paper links in a repository
-uv run scripts/paper_manager.py validate \
-  --repo-id "username/model-name" \
-  --repo-type "model"
-```
-
 ### Error Handling
 
 - **Paper Not Found**: arXiv ID doesn't exist or isn't indexed yet
@@ -566,7 +493,7 @@ You can use tfrere's template for writing, then use this skill to publish and li
 **Pattern 1: New Paper Publication**
 ```bash
 # Write → Publish → Index → Link
-uv run scripts/paper_manager.py create --template modern --output paper.md
+uv run scripts/paper_manager.py create --template modern --title "Paper Title" --output paper.md
 # (Submit to arXiv)
 uv run scripts/paper_manager.py index --arxiv-id "2301.12345"
 uv run scripts/paper_manager.py link --repo-id "user/model" --arxiv-id "2301.12345"
@@ -578,14 +505,6 @@ uv run scripts/paper_manager.py link --repo-id "user/model" --arxiv-id "2301.123
 uv run scripts/paper_manager.py search --query "transformers"
 uv run scripts/paper_manager.py check --arxiv-id "2301.12345"
 uv run scripts/paper_manager.py link --repo-id "user/model" --arxiv-id "2301.12345"
-```
-
-**Pattern 3: Author Portfolio Management**
-```bash
-# Claim → Verify → Organize
-uv run scripts/paper_manager.py claim --arxiv-id "2301.12345"
-uv run scripts/paper_manager.py list-my-papers
-uv run scripts/paper_manager.py toggle-visibility --arxiv-id "2301.12345" --show true
 ```
 
 ### API Integration
@@ -600,7 +519,7 @@ pm = PaperManager(hf_token="your_token")
 pm.index_paper("2301.12345")
 
 # Link to model
-pm.link_paper(
+pm.link_paper_to_repo(
     repo_id="username/model",
     repo_type="model",
     arxiv_id="2301.12345",

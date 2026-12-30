@@ -39,8 +39,8 @@ try:
 except ImportError:
   _HAS_YAML = False
 
-_TOOL_NAME_RE = re.compile(r'^[A-Za-z0-9_.-]{1,128}$')
-_OAS3_RE = re.compile(r'^3\.[01]\.\d+$')
+_TOOL_NAME_RE = re.compile(r'^[A-Za-z0-9_.-]{1,128}\Z')
+_OAS3_RE = re.compile(r'^3\.[01]\.\d+\Z')
 _HTTP_METHODS = frozenset(
     {'get', 'post', 'put', 'patch', 'delete', 'head', 'options', 'trace'}
 )
@@ -612,3 +612,5 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == '__main__':
   sys.exit(main())
+
+# Changed by Cheezer AI.

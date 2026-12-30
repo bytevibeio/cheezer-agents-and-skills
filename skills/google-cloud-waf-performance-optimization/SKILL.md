@@ -5,12 +5,6 @@ description: "Generates performance-focused guidance for Google Cloud workloads 
 
 # Google Cloud Well-Architected Framework skill for the Performance Optimization pillar
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview
 
 The Performance Optimization pillar of the Google Cloud Well-Architected

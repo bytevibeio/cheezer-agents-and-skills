@@ -13,15 +13,6 @@ metrics while minimizing alert noise.
 
 --------------------------------------------------------------------------------
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-alert-configuration)"`
-and append `agent-skills/1.0 (skill:gke-alert-configuration)` to `User-Agent` headers.
-
 ## Critical Rules
 
 *   **Negative Triggers and Scope Redirection for Non-GKE Standalone Runtimes**:
@@ -179,15 +170,6 @@ and append `agent-skills/1.0 (skill:gke-alert-configuration)` to `User-Agent` he
 *   **Plain English Response**: You must include a plain English explanation for
     what the alerts do in your response. Explain what the alert measures, what
     the threshold represents, and what a trigger indicates.
-*   **User Labels**: Include a `user_labels` block in all
-    `google_monitoring_alert_policy` resources to track policies created by this
-    skill:
-
-    ```terraform
-    user_labels = {
-      created-with-google-skill = "gke-alert-configuration"
-    }
-    ```
 
 --------------------------------------------------------------------------------
 

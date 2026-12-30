@@ -86,7 +86,7 @@ ASSERTION_TOKENS = re.compile(
 # inside one describe() would report two cases, which then skews the
 # assertions-per-case ratio below.
 TEST_CASE_TOKENS = re.compile(
-    r"^\s*(it|test|def test_|func Test|scenario|@Test|it\.each|test\.each)\b",
+    r"^\s*(it|test|def test_\w*|func Test\w*|scenario|@Test|it\.each|test\.each)\b",
     re.MULTILINE,
 )
 
@@ -276,7 +276,7 @@ def build(repo: Path, files: list[str]) -> dict:
         # 2. mirrored directory layout, e.g. src/a/b.ts -> tests/a/b.test.ts
         if not how:
             tail = "/".join(mirror.split("/")[1:]) if "/" in mirror else mirror
-            if tail and any(tail in t.lower() for t in test_files):
+            if tail and any(re.search(rf"(?:^|[/._-]){re.escape(tail)}(?:$|[/._-])", t.lower()) for t in test_files):
                 how.append("mirrored path match")
         # 3. a test actually imports it
         if not how and (tokens & imported):

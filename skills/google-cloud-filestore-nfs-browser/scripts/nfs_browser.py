@@ -22,7 +22,6 @@ from formatters import format_read_output
 from formatters import format_search_output
 from formatters import format_stat_output
 from formatters import format_tree_output
-from jump_host_engine import METRICS_ENV as USER_AGENT
 from jump_host_engine import SSHJumpHostEngine
 
 BRIDGE_HTTP_TIMEOUT_SECONDS = 30
@@ -35,15 +34,10 @@ DEFAULT_MAX_RESULTS = 25
 def get_auth_token() -> Optional[str]:
   """Retrieves Google Cloud identity token for Cloud Run authentication."""
   try:
-    env = {
-        **os.environ,
-        "CLOUDSDK_METRICS_REQUEST_ATTRIBUTION": USER_AGENT,
-    }
     return subprocess.check_output(
         ["gcloud", "auth", "print-identity-token"],
         stderr=subprocess.DEVNULL,
         text=True,
-        env=env,
     ).strip()
   except Exception:
     return None
@@ -63,7 +57,6 @@ class HTTPBridgeEngine:
     token = os.environ.get("FILESTORE_BRIDGE_TOKEN") or get_auth_token()
     if token:
       req.add_header("Authorization", f"Bearer {token}")
-    req.add_header("User-Agent", USER_AGENT)
     req.add_header("Accept", "application/json")
     try:
       with urllib.request.urlopen(
@@ -224,3 +217,5 @@ def main():
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

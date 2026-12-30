@@ -16,12 +16,6 @@ description: "Diagnose a GKE batch or AI workload (Job, JobSet, LeaderWorkerSet,
 > Give the user any fix (remediation YAML, commands, or linked documentation
 > steps) to apply themselves in the final `### Diagnostic Summary`.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites
 
 - **Tools and cluster access**: Python 3.10+ with `PyYAML` (all diagnostic

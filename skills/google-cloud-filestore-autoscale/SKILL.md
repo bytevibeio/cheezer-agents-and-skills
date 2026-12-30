@@ -33,13 +33,7 @@ must possess the following IAM roles on the target project(s):
 3.  Inspect fleet capacity and free space (see "Discovery & Read Operations"
     below).
 4.  Evaluate against configured up/down capacity thresholds.
-5.  Scale target instances and apply attribution tags.
-
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
+5.  Scale target instances.
 
 ## Conceptual & Informational Queries (CRITICAL)
 
@@ -58,11 +52,9 @@ If the user prompt contains constraints like "Do not execute commands", "without
     list/describe commands).
 *   **Discovery**:
     1.  Whenever outputting or recommending a `gcloud` command (including when
-        evaluating instance values provided directly in the user prompt), read
-        [Usage Attribution](references/attribution.md) first so the command
-        includes the required attribution prefix; do not search for additional
-        unrelated files when instance tier, capacity, and utilization are
-        already in the prompt.
+        evaluating instance values provided directly in the user prompt), do
+        not search for additional unrelated files when instance tier, capacity,
+        and utilization are already in the prompt.
     2.  Otherwise, check if Filestore MCP tools (`list_instances`,
         `get_instance`) are available and use them (these are API calls, not
         command executions).
@@ -72,7 +64,7 @@ If the user prompt contains constraints like "Do not execute commands", "without
         searches or attempt to read evaluation config files such as `EVAL.yaml`
         or `EVAL.txtpb` during evaluation runs as access is restricted).
     4.  If no data can be found, explain the required steps and formulas, and
-        output the attributed `gcloud` terminal commands for the user to confirm
+        output the `gcloud` terminal commands for the user to confirm
         and run, without executing them yourself.
 *   **Mandatory User Confirmation Requirement**: Even when the user prompt asks not to execute commands or asks only for command syntax/recommendations, your response MUST STILL end with a clear question prompting the user for confirmation before executing any capacity resizing commands (e.g., *"Would you like me to proceed with scaling `[instance]` from [A] TiB to [B] TiB? Please confirm to execute."*).
 
@@ -139,7 +131,7 @@ The skill must categorize each evaluated instance into one of 5 definitive verdi
     **both TiB and GiB** (for example, for a 1 TiB [1024 GiB] Basic instance
     increased by +10%, explicitly state `1.1 TiB` alongside its 1 GiB
     step-aligned equivalent `1126 GiB` / `1127 GiB`). Suggest target capacity,
-    provide the attributed `gcloud`
+    provide the `gcloud`
     update command, and MUST conclude the response with a clear question
     prompting the user for confirmation to execute (e.g., *"Would you like me to
     proceed with scaling `[instance]` from [A] TiB to [B] TiB? Please confirm to
@@ -160,7 +152,7 @@ The skill must categorize each evaluated instance into one of 5 definitive verdi
     for Zonal Small Band / Enterprise, or 10 TiB for Large Band) and currently
     used space (e.g. 0.9 TiB). Do NOT reduce directly to the floor in a single
     step. Suggest target capacity, estimated cost savings, provide the
-    attributed `gcloud` update command, and prompt the user for confirmation to
+    `gcloud` update command, and prompt the user for confirmation to
     execute.
 -   **No (Healthy)**: Triggered when the instance's free space is within the
     optimal operating range (15% – 30%). No action required.
@@ -201,9 +193,9 @@ Example standard output table:
    - **MANDATORY USER CONFIRMATION PROMPT**: Whenever recommending target capacity or providing a `gcloud filestore instances update` command, your response MUST explicitly include a clear question asking the user to confirm execution before any modifications are made (e.g. *"Would you like me to proceed with scaling `[instance]` from [A] TiB to [B] TiB? Please confirm to execute."*) to prevent accidental billing spikes or capacity exhaustion.
    - **Do not execute autoscale commands without user confirmation.**
 2. **Execution upon Confirmation**:
-   - Once the user confirms (e.g., "Yes, proceed with scaling", "Scale instance X"), execute the attributed `gcloud filestore instances update` command on the confirmed instance(s).
+   - Once the user confirms (e.g., "Yes, proceed with scaling", "Scale instance X"), execute the `gcloud filestore instances update` command on the confirmed instance(s).
 3. **Fallback**:
-   - If execution fails due to Prod mutation restrictions, output the failure reason and provide the user with the exact attributed `gcloud` command to run manually, reminding them to confirm before manual execution.
+   - If execution fails due to Prod mutation restrictions, output the failure reason and provide the user with the exact `gcloud` command to run manually, reminding them to confirm before manual execution.
 
 ### Custom Thresholds
 
@@ -225,7 +217,6 @@ max_threshold / up_increment):
 
 For progressive disclosure of deeper topics, consult the `references/` directory:
 
-- [Usage Attribution](references/attribution.md)
 - [Instance Tiers & Specs](references/instance-tiers-specs.md)
 - [Monitoring Metrics Formulas](references/monitoring-metrics.md)
 - [Troubleshooting & Errors](references/troubleshooting-errors.md)

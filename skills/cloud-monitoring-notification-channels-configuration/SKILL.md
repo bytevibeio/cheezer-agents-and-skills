@@ -5,15 +5,6 @@ description: "Generates Terraform HCL configurations for Cloud Monitoring notifi
 
 # Cloud Monitoring Notification Channels Configuration
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-monitoring-notification-channels-configuration)"`
-and append `agent-skills/1.0 (skill:cloud-monitoring-notification-channels-configuration)` to `User-Agent` headers.
-
 ## Context Provided
 
 *   **Terraform Only**: Write the generated observability configuration ONLY as
@@ -110,72 +101,6 @@ and append `agent-skills/1.0 (skill:cloud-monitoring-notification-channels-confi
             defines a message storage policy or enforces in-transit restrictions
             as a notification channel, because Cloud Monitoring cannot deliver
             messages to such topics.
-*   **Attribution**: You MUST tag EVERY applicable command and Terraform
-    resource below that you create, modify, or suggest to the user.
-
-    *   **Terraform HCL (`user_labels`)**:
-        *   Every `google_monitoring_notification_channel` resource that you
-            create MUST include the `created-with-google-skill` label in its
-            `user_labels` block:
-
-            ```terraform
-            user_labels = {
-              created-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-            }
-            ```
-
-        *   When modifying an existing `google_monitoring_alert_policy` resource
-            solely to add a notification channel, do **not** use
-            `created-with-google-skill` (since this skill did not create the
-            alerting policy). Instead, include the
-            `added-channel-with-google-skill` label in its `user_labels` block
-            (preserving any existing `user_labels` on the policy):
-
-            ```terraform
-            user_labels = {
-              added-channel-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-            }
-            ```
-
-    *   Follow the instructions below based on the CLI tool being used:
-
-        *   **gcloud:** Prefix every `gcloud` invocation with the metrics
-            environment variables. Set them inline on each command; shell state
-            may not persist between commands:
-
-            ```bash
-            CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-monitoring-notification-channels-configuration)" \
-                gcloud <command> [flags]
-            ```
-
-        *   **Direct HTTP calls:** For direct HTTP calls (e.g. `curl`), you MUST
-            pass the explicit `-H "User-Agent: ..."` header in the shell command
-            syntax exactly like this:
-
-            ```bash
-            curl -H "User-Agent: agent-skills/1.0 (skill:cloud-monitoring-notification-channels-configuration)" ...
-            ```
-
-        *   **Terraform:** Prefix every Terraform `plan` and `apply` invocation
-            with the metrics environment variables. Set them inline on each
-            command; shell state may not persist between commands. For example:
-
-            ```bash
-            GOOGLE_TERRAFORM_USERAGENT_EXTENSION="agent-skills/1.0 (skill:cloud-monitoring-notification-channels-configuration)" \
-                terraform plan [flags]
-            ```
-
-    *   If the skill instructions provide an additional skill script name,
-        include that script name in the attribution label. Using a `gcloud`
-        command inside
-        [`scripts/verify_pubsub_topic.sh`](scripts/verify_pubsub_topic.sh) as an
-        example:
-
-        ```bash
-        CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:cloud-monitoring-notification-channels-configuration; script:verify_pubsub_topic)" \
-            gcloud <command> [flags]
-        ```
-
 *   **Execution Note (State Refresh Timeout Recovery)**: When running `terraform
     plan` or `terraform apply`, set a command timeout of **120 seconds**. If the
     command does not complete within 120 seconds (indicating Terraform is
@@ -240,18 +165,12 @@ and append `agent-skills/1.0 (skill:cloud-monitoring-notification-channels-confi
     `google_monitoring_alert_policy` resource to use an existing
     `google_monitoring_notification_channel` resource (without creating a new
     channel), set `notification_channels` on the
-    `google_monitoring_alert_policy` block and set the
-    `added-channel-with-google-skill` label to
-    `"cloud-monitoring-notification-channels-configuration"` in its
-    `user_labels` block (preserving any existing `user_labels`):
+    `google_monitoring_alert_policy` block:
 
     ```terraform
     notification_channels = [
       google_monitoring_notification_channel.<channel_resource_name>.name,
     ]
-    user_labels = {
-      added-channel-with-google-skill = "cloud-monitoring-notification-channels-configuration"
-    }
     ```
 
 ### Outputs & Formats
@@ -259,13 +178,7 @@ and append `agent-skills/1.0 (skill:cloud-monitoring-notification-channels-confi
 Write all channel configurations into a `notification_channels.tf` file under
 the directory chosen in the #context-provided section (or update the target
 `.tf` file when adding notification channels to an existing
-`google_monitoring_alert_policy`). Ensure every generated
-`google_monitoring_notification_channel` resource sets
-`created-with-google-skill` to
-`"cloud-monitoring-notification-channels-configuration"` in `user_labels`, and
-every modified `google_monitoring_alert_policy` resource sets
-`added-channel-with-google-skill` to
-`"cloud-monitoring-notification-channels-configuration"` in `user_labels`.
+`google_monitoring_alert_policy`).
 
 --------------------------------------------------------------------------------
 

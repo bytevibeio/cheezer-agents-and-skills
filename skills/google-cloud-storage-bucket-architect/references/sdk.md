@@ -62,10 +62,11 @@ integration patterns:
 2.  **Pattern 2: Hybrid SDK + Direct REST API Call**: Use the SDK to create the
     bucket and obtain an OAuth2 token from the SDK credentials helper, then send
     a `PATCH https://storage.googleapis.com/storage/v1/b/BUCKET_NAME` request
-    with the JSON payload, `Authorization: Bearer <token>`, and
-    `User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)`
-    headers (see [REST API Reference](rest.md)).
+    with the JSON payload and an `Authorization: Bearer <token>` header
+    (see [REST API Reference](rest.md)).
 3.  **Pattern 3: Hybrid SDK + Auto-Generated API Client (Go Only)**: Combine the
     standard `cloud.google.com/go/storage` client with the raw auto-generated
     `google.golang.org/api/storage/v1` client for unexposed fields (both clients
     can share the same authenticated HTTP client for connection reuse).
+
+<!-- Changed by Cheezer AI. -->

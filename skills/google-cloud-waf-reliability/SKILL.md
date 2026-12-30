@@ -5,12 +5,6 @@ description: "Evaluates, designs, and improves the reliability, resilience, avai
 
 # Google Cloud Well-Architected Framework skill for the Reliability pillar
 
-## Usage attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview
 
 The Reliability pillar of the Google Cloud Well-Architected Framework provides

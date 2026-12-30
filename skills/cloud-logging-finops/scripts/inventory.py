@@ -7,21 +7,16 @@ reported as one with nothing to clean up or no logs to sample.
 
 from typing import Any, Dict, Iterator, List, Optional, Tuple
 
-import attribution
-
 _SCOPES = ("https://www.googleapis.com/auth/cloud-platform",)
 
 
 def authed_session() -> Any:
-  """Returns an authorized, attributed requests session; raises without ADC."""
+  """Returns an authorized requests session; raises without ADC."""
   import google.auth  # pylint: disable=g-import-not-at-top
   from google.auth.transport import requests as auth_requests  # pylint: disable=g-import-not-at-top
 
   credentials, _ = google.auth.default(scopes=list(_SCOPES))
-  return attribution.tag_session(
-      auth_requests.AuthorizedSession(credentials),
-      attribution.COLLECT_LOGGING_DATA,
-  )
+  return auth_requests.AuthorizedSession(credentials)
 
 
 def _pages(
@@ -221,3 +216,5 @@ def resolve_log_read_scope(session: Any, project_id: str) -> Dict[str, Any]:
       # Order kept; a repeated resource would only duplicate samples.
       "resource_names": list(dict.fromkeys(resources)),
   }
+
+# Changed by Cheezer AI.

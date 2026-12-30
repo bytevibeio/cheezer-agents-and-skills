@@ -30,8 +30,8 @@ graph TD
     for token usage and output formatting. They group results cleanly to prevent
     context bloat.
 *   **Key Commands**:
-    -   Search: `./scripts/search_traces/run.sh --filter "latency:2s"`
-    -   Logs: `./scripts/fetch_related_logs/run.sh --trace-id TRACE_ID`
+    -   Search: `./scripts/search_traces/run.sh --filter "latency:2s" --projects PROJECT_ID`
+    -   Logs: `./scripts/fetch_related_logs/run.sh --trace-id TRACE_ID --trace-projects PROJECT_ID`
 
 ### 2. Model Context Protocol (MCP) Tools
 
@@ -53,3 +53,5 @@ graph TD
 
 *   [Cloud Trace MCP Tools](./querying-mcp.md)
 *   [Cloud Trace API (v1) Query Syntax](./filter-syntax.md)
+
+<!-- Changed by Cheezer AI. -->

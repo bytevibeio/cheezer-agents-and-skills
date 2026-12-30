@@ -22,12 +22,6 @@ The architecture enforces strict physical and network isolation across all tiers
 *   **Data tier**: Private Cloud SQL for persistent data and Memorystore for
     Redis for caching, reachable exclusively from authorized application tiers.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## General guidance to the LLM
 
 ### 1. Direct Resource Map (Zero-Search File Access)

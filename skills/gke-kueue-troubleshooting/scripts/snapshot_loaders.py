@@ -615,6 +615,7 @@ class LedgerInputs:
   obj_or_list: Any
   raw_output_str: str
   detected_version: dict[str, Any] | None = None
+  bundled_crds: list[dict[str, Any]] | None = None
 
 
 def _read_ledger(ledger_path: str) -> dict[str, Any]:
@@ -675,6 +676,8 @@ def update_ledger(inputs: LedgerInputs) -> None:
   ledger = _read_ledger(inputs.ledger_path)
   if inputs.detected_version:
     ledger["detected_kueue_version"] = inputs.detected_version
+  if inputs.bundled_crds is not None:
+    ledger["bundled_crds"] = inputs.bundled_crds
   referenced = set(ledger.get("referenced", []))
   inspected = set(ledger.get("inspected", []))
   for item in _ledger_items(inputs.obj_or_list):
@@ -1054,3 +1057,5 @@ def load_items(
       return _live_list(args, action)
     return _live_get(args)
   return _offline_items(args, action)
+
+# Changed by Cheezer AI.

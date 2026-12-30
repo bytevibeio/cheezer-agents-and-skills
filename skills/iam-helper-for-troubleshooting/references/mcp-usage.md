@@ -39,15 +39,11 @@ dynamically fetch a valid access token:
 {
   "mcpServers": {
     "policy_troubleshooter": {
-      "command": "npx",
+      "command": "sh",
       "args": [
-        "-y",
-        "@modelcontextprotocol/server-sse-client",
-        "https://policytroubleshooter.googleapis.com/mcp"
-      ],
-      "env": {
-        "AUTHORIZATION": "Bearer $(gcloud auth print-access-token)"
-      }
+        "-c",
+        "npx -y mcp-remote https://policytroubleshooter.googleapis.com/mcp --header \"Authorization: Bearer $(gcloud auth print-access-token)\""
+      ]
     }
   }
 }
@@ -74,3 +70,5 @@ For detailed tool schemas and parameter descriptions, see the
 [Policy Troubleshooter MCP tools reference](https://cloud.google.com/policy-intelligence/docs/reference/policytroubleshooter/mcp).
 For general IAM access troubleshooting concepts, see
 [Troubleshooting access with Policy Troubleshooter](https://cloud.google.com/policy-intelligence/docs/troubleshoot-access).
+
+<!-- Changed by Cheezer AI. -->

@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Changed by Cheezer AI, 2026-12-29: repaired after a test run
+# Fetch per-user Copilot usage metrics for an organization
+# Usage: get-org-user-metrics.sh <org> [day]
+#   org  - GitHub organization name
+#   day  - (optional) specific day in YYYY-MM-DD format
+
+set -euo pipefail
+
+ORG="${1:?Usage: get-org-user-metrics.sh <org> [day]}"
+DAY="${2:-}"
+
+if [ -n "$DAY" ]; then
+  URL="/orgs/$ORG/copilot/metrics/reports/users-1-day?day=$DAY"
+else
+  URL="/orgs/$ORG/copilot/metrics/reports/users-28-day/latest"
+fi
+
+RESPONSE=$(gh api \
+  -H "Accept: application/vnd.github+json" \
+  -H "X-GitHub-Api-Version: 2022-11-28" \
+  "$URL")
+
+if LINKS=$(printf '%s\n' "$RESPONSE" | jq -r '.download_links[]' 2>/dev/null); then
+  if [ -n "$LINKS" ]; then
+    while IFS= read -r link; do
+      curl -fsSL "$link"
+    done <<< "$LINKS"
+  fi
+elif [ -n "$RESPONSE" ]; then
+  printf '%s\n' "$RESPONSE"
+fi

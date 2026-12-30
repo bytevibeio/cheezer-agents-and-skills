@@ -241,7 +241,7 @@ Measure what the views produce: a tracked link in bio (UTM tags), App Store camp
 
 ### Post Once, Publish Everywhere
 
-Make each video once and send it to TikTok, Reels, Shorts, and the other short-form feeds. A scheduler that posts to several accounts and platforms through one API or MCP (Buffer, Post Bridge, and others in `tools/REGISTRY.md`) keeps the routine to about an hour a day.
+Make each video once and send it to TikTok, Reels, Shorts, and the other short-form feeds. A scheduler that posts to several accounts and platforms through one API or MCP (such as Buffer or Post Bridge) keeps the routine to about an hour a day.
 
 ### Batch Creation Workflow
 

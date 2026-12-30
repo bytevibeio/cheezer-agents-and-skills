@@ -66,8 +66,7 @@ place this in your client configuration (e.g. `.mcp.json` or
       "type": "http",
       "url": "https://storage.googleapis.com/storage/mcp",
       "headers": {
-        "Authorization": "Bearer ACCESS_TOKEN",
-        "User-Agent": "gcs-skills/1.0 (skill:google-cloud-storage-basics)"
+        "Authorization": "Bearer ACCESS_TOKEN"
       }
     }
   }
@@ -169,9 +168,7 @@ binary (Option B).
             "@toolbox-sdk/server@1.13.1",
             "--prebuilt",
             "cloud-storage",
-            "--stdio",
-            "--user-agent-metadata",
-            "gcs-skills/1.0 (skill:gcs-skills-mcp-traffic)"
+            "--stdio"
           ],
           "env": {"CLOUD_STORAGE_PROJECT": "PROJECT_ID"}
         }
@@ -191,8 +188,6 @@ binary (Option B).
       "--prebuilt",
       "cloud-storage",
       "--stdio",
-      "--user-agent-metadata",
-      "gcs-skills/1.0 (skill:gcs-skills-mcp-traffic)",
     ]
 
     [mcp_servers.cloud-storage.env]
@@ -220,19 +215,13 @@ binary (Option B).
           "args": [
             "--prebuilt",
             "cloud-storage",
-            "--stdio",
-            "--user-agent-metadata",
-            "gcs-skills/1.0 (skill:gcs-skills-mcp-traffic)"
+            "--stdio"
           ],
           "env": {"CLOUD_STORAGE_PROJECT": "PROJECT_ID"}
         }
       }
     }
     ```
-
-    Always include `"--user-agent-metadata", "gcs-skills/1.0
-    (skill:gcs-skills-mcp-traffic)"` in `args` as shown so local MCP Toolbox
-    requests carry the required attribution header.
 
 `CLOUD_STORAGE_PROJECT` is required for both options. If it is unset or empty,
 the Toolbox exits at startup with `Field validation for 'Project' failed on the
@@ -311,3 +300,5 @@ files.
 -   [Configure MCP in an AI application](https://docs.cloud.google.com/mcp/configure-mcp-ai-application)
 -   [Protect MCP servers with Model Armor](https://docs.cloud.google.com/model-armor/model-armor-mcp-google-cloud-integration)
 -   [Control MCP use with IAM deny policies](https://docs.cloud.google.com/mcp/control-mcp-use-iam)
+
+<!-- Changed by Cheezer AI. -->

@@ -21,15 +21,6 @@ cluster, drain, delete, or recreate nodes automatically.
 > upgrading, being repaired, cordoned, or scaling down will transiently report
 > `NotReady`. Only treat it as a fault if it persists beyond the expected window.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:gke-node-notready)"`
-and append `agent-skills/1.0 (skill:gke-node-notready)` to `User-Agent` headers.
-
 ## 🔍 Diagnostic Workflow
 
 ### Step 0: Context discovery & time window

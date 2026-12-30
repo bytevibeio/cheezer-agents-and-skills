@@ -23,12 +23,6 @@ pins a zone that is out of the shape, or when the cause is not capacity. This
 skill orders the checks, separates quota from resource availability and from
 configuration causes, and drafts the change for the user to apply.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites
 
 - **Google Cloud SDK and tools**:

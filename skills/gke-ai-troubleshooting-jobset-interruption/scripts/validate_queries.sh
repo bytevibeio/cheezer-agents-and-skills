@@ -37,6 +37,7 @@ validate_promql() {
 
   response=$(curl -s -w "%{http_code}" -o /dev/null -H "Authorization: Bearer $(gcloud auth print-access-token 2>/dev/null || echo '')" \
     "https://monitoring.googleapis.com/v1/projects/${PROJECT_ID}/location/global/prometheus/api/v1/query?query=${query}" 2>/dev/null || echo "000")
+  response="${response:0:3}"
 
   if [[ "${response}" == "200" ]]; then
     echo "  - ${name} validated successfully (HTTP 200 OK)."
@@ -61,3 +62,5 @@ validate_promql "Node Ready Status Query" "sum%20by%20%28status%2C%20condition%2
 validate_promql "Pod Lifecycle Query" "sum%20by%20%28phase%29%20%28avg_over_time%28%7B__name__%3D%22kube_pod_status_phase%22%2C%20cluster%3D%22test-cluster%22%2C%20pod%3D~%22test-jobset.*%22%7D%5B10m%5D%29%29"
 
 echo "✅ Validation pass completed."
+
+# Changed by Cheezer AI.

@@ -1,7 +1,7 @@
 # /// script
 # requires-python = ">=3.10"
 # dependencies = [
-#     "lighteval[accelerate,vllm]>=0.6.0",
+#     "lighteval[accelerate,vllm]>=0.13.0",
 #     "torch>=2.0.0",
 #     "transformers>=4.40.0",
 #     "accelerate>=0.30.0",
@@ -68,16 +68,32 @@ def run_lighteval_vllm(
     """
     setup_environment()
 
+    model_args = [
+        f"model_name={model_id}",
+        f"dtype={dtype}",
+        f"tensor_parallel_size={tensor_parallel_size}",
+        f"gpu_memory_utilization={gpu_memory_utilization}",
+        f"trust_remote_code={str(trust_remote_code).lower()}",
+    ]
+
+    # 1 would make vLLM answer one question at a time; without the option it takes up to 128
+    if batch_size != 1:
+        model_args.append(f"max_num_seqs={batch_size}")
+
+    if use_chat_template:
+        model_args.append("override_chat_template=true")
+
+    if system_prompt:
+        if "," in system_prompt or "=" in system_prompt:
+            raise SystemExit("--system-prompt must not contain a comma or =, lighteval would cut it off there")
+        model_args.append(f"system_prompt={system_prompt}")
+
     # Build lighteval vllm command
     cmd = [
         "lighteval",
         "vllm",
-        model_id,
+        ",".join(model_args),
         tasks,
-        "--batch-size", str(batch_size),
-        "--tensor-parallel-size", str(tensor_parallel_size),
-        "--gpu-memory-utilization", str(gpu_memory_utilization),
-        "--dtype", dtype,
     ]
 
     if output_dir:
@@ -85,15 +101,6 @@ def run_lighteval_vllm(
 
     if max_samples:
         cmd.extend(["--max-samples", str(max_samples)])
-
-    if trust_remote_code:
-        cmd.append("--trust-remote-code")
-
-    if use_chat_template:
-        cmd.append("--use-chat-template")
-
-    if system_prompt:
-        cmd.extend(["--system-prompt", system_prompt])
 
     print(f"Running: {' '.join(cmd)}")
 
@@ -134,14 +141,27 @@ def run_lighteval_accelerate(
     """
     setup_environment()
 
+    model_args = [
+        f"model_name={model_id}",
+        f"dtype={dtype}",
+        f"batch_size={batch_size}",
+        f"trust_remote_code={str(trust_remote_code).lower()}",
+    ]
+
+    if use_chat_template:
+        model_args.append("override_chat_template=true")
+
+    if system_prompt:
+        if "," in system_prompt or "=" in system_prompt:
+            raise SystemExit("--system-prompt must not contain a comma or =, lighteval would cut it off there")
+        model_args.append(f"system_prompt={system_prompt}")
+
     # Build lighteval accelerate command
     cmd = [
         "lighteval",
         "accelerate",
-        model_id,
+        ",".join(model_args),
         tasks,
-        "--batch-size", str(batch_size),
-        "--dtype", dtype,
     ]
 
     if output_dir:
@@ -149,15 +169,6 @@ def run_lighteval_accelerate(
 
     if max_samples:
         cmd.extend(["--max-samples", str(max_samples)])
-
-    if trust_remote_code:
-        cmd.append("--trust-remote-code")
-
-    if use_chat_template:
-        cmd.append("--use-chat-template")
-
-    if system_prompt:
-        cmd.extend(["--system-prompt", system_prompt])
 
     print(f"Running: {' '.join(cmd)}")
 
@@ -227,7 +238,7 @@ Task format:
         "--batch-size",
         type=int,
         default=1,
-        help="Batch size for evaluation (default: 1)",
+        help="Batch size for evaluation (default: 1; vLLM: up to 128)",
     )
     parser.add_argument(
         "--tensor-parallel-size",
@@ -295,3 +306,5 @@ Task format:
 
 if __name__ == "__main__":
     main()
+
+# Changed by Cheezer AI.

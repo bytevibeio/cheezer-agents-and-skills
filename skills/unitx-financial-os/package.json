@@ -1,0 +1,47 @@
+{
+  "name": "@unitxfi/unitx-mcp",
+  "version": "2.6.0",
+  "mcpName": "io.github.unitxfi/unitx-mcp",
+  "type": "module",
+  "bin": {
+    "unitx-mcp": "bin/unitx-mcp-stdio.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "SKILL.md",
+    "llms-install.md",
+    "mcp_config.json",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "description": "Non-Custodial AI Quant IDE & Cross-Venue Trading MCP Server (66 live tools + ?profile=builder 85% token saving): Zero-DSL Python L1/L2/L3 15bps strategy verifier, Hyperliquid ratchet shield, Polymarket CLOB V2 Kelly EV, Base B20 US stocks & DeFi",
+  "homepage": "https://unitxfi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unitxfi/unitx-mcp.git"
+  },
+  "license": "MIT",
+  "author": "UnitX <hello@unitxfi.com>",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "hyperliquid",
+    "hyperliquid-mcp",
+    "polymarket",
+    "polymarket-mcp",
+    "crypto-trading-bot",
+    "backtesting",
+    "defi",
+    "base",
+    "tokenized-stocks",
+    "quantitative-finance",
+    "liquidation-protection",
+    "ai-agents"
+  ]
+}

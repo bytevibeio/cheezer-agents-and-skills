@@ -14,12 +14,6 @@ on Google Cloud.
 > choice: 'describe'`). To retrieve details for a specific finding by its name,
 > always use `gcloud scc findings list` with a filter on `name`.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 --------------------------------------------------------------------------------
 
 ## Core Execution Rules

@@ -19,25 +19,6 @@ and output or execute the configuration in the user's preferred format.
 > from the user.** For Cloud Storage location questions, refer to
 > [Storage Locations](https://cloud.google.com/storage/docs/locations).
 
-## Attribution
-
-Tag every Cloud Storage command you run or provide to the user. The tag
-identifies only the skill and its version; it carries no user data. Do not use
-attribution for SDK or Terraform snippets, and do not use `gcloud config set`:
-
-*   **gcloud**: Prefix every `gcloud` invocation you execute or output
-    (including project checks, bucket name checks, creation/update commands, and
-    auxiliary `gcloud` commands—except `gcloud auth print-access-token` inside a
-    REST `curl` command) inline with this exact append form:
-
-    ```bash
-    CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" \
-    gcloud <command> [flags]
-    ```
-
-*   **REST (cURL)**: Set the `User-Agent` header verbatim:
-    `User-Agent: gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)`
-
 ## Phase Summary Table
 
 Phase                              | Inputs                 | Outputs                                              | Reference
@@ -104,11 +85,11 @@ Follow this exact 3-step execution sequence for minimal round and token usage:
         so quotes are never split:
 
         ```bash
-        echo "=== TLS 1.2 ==="; CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" gcloud org-policies describe constraints/gcp.restrictTLSVersion --project=<PROJECT_ID> --effective --format=json 2>&1 || true
-        echo "=== HTTPS Only ==="; CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" gcloud org-policies describe constraints/storage.secureHttpTransport --project=<PROJECT_ID> --effective --format=json 2>&1 || true
-        echo "=== Restrict HMAC ==="; CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" gcloud org-policies describe constraints/storage.restrictAuthTypes --project=<PROJECT_ID> --effective --format=json 2>&1 || true
-        echo "=== Project Liens ==="; CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" gcloud alpha resource-manager liens list --project=<PROJECT_ID> --format=json 2>&1 || true
-        echo "=== Bucket Name ==="; CLOUDSDK_METRICS_ENVIRONMENT="${CLOUDSDK_METRICS_ENVIRONMENT:+$CLOUDSDK_METRICS_ENVIRONMENT }gcs-skills gcs-skills/1.0 (skill:google-cloud-storage-bucket-architect)" gcloud storage buckets describe gs://<BUCKET_NAME> --format=json 2>&1 || true
+        echo "=== TLS 1.2 ==="; gcloud org-policies describe constraints/gcp.restrictTLSVersion --project=<PROJECT_ID> --effective --format=json 2>&1 || true
+        echo "=== HTTPS Only ==="; gcloud org-policies describe constraints/storage.secureHttpTransport --project=<PROJECT_ID> --effective --format=json 2>&1 || true
+        echo "=== Restrict HMAC ==="; gcloud org-policies describe constraints/storage.restrictAuthTypes --project=<PROJECT_ID> --effective --format=json 2>&1 || true
+        echo "=== Project Liens ==="; gcloud alpha resource-manager liens list --project=<PROJECT_ID> --format=json 2>&1 || true
+        echo "=== Bucket Name ==="; gcloud storage buckets describe gs://<BUCKET_NAME> --format=json 2>&1 || true
         ```
 
 *   **Step 3 (One Response Containing Every Applicable Phase)**:

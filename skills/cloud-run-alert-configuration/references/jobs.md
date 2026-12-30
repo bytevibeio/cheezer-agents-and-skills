@@ -72,10 +72,9 @@ resource "google_monitoring_alert_policy" "job_execution_failure" {
   }
 
   user_labels = {
-    severity                    = "critical"
-    job                         = each.value
-    tier                        = "failure"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "critical"
+    job      = each.value
+    tier     = "failure"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -90,3 +89,5 @@ resource "google_monitoring_alert_policy" "job_execution_failure" {
 Signal Indicator          | Native Metric                                      | SRE Strategy
 :------------------------ | :------------------------------------------------- | :-----------
 **Job Execution Failure** | `run.googleapis.com/job/completed_execution_count` | **Immediate Failure Alert**: Alert immediately on any failed execution (`result="failed"`)
+
+<!-- Changed by Cheezer AI. -->

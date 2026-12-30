@@ -7,12 +7,6 @@ description: "Guides a developer's first steps on Google Cloud, covering account
 
 This skill provides a streamlined, non-interactive "happy path" for a singleton developer to get started with [Google Cloud](https://cloud.google.com/). It covers everything from environment verification and authentication to project selection, billing account linkage, and downstream safety chaining.
 
-## Attribution
-
-For all `gcloud` CLI, REST API, and MCP attribution requirements when executing
-commands with this skill, follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 > [!IMPORTANT]
 > For autonomous agents executing this skill:
 > 1. **Check-Before-Mutate Audits**: Always perform silent pre-execution state audits prior to proposing or executing any project or billing changes.
@@ -224,6 +218,5 @@ After completing the onboarding steps, programmatically verify the completed env
 - [Google Cloud Free Program](https://docs.cloud.google.com/free/docs/free-cloud-features)
 - [Google Cloud Setup overview](https://docs.cloud.google.com/docs/enterprise/cloud-setup.md.txt)
 - [Google Cloud Setup Advanced production foundation](https://docs.cloud.google.com/docs/enterprise/advanced-production.md.txt)
-- [Usage Attribution](references/attribution.md): Standardized usage attribution tags for `gcloud` CLI, REST API, and MCP requests.
 
 <!-- Changed by Cheezer AI. -->

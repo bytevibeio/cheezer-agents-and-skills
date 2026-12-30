@@ -115,7 +115,7 @@ def normalize_file_uri(uri):
     match = re.search(r'files/([a-zA-Z0-9]+)', uri)
     if match:
         file_id = match.group(1)
-        return f"https://generativelanguage.googleapis.com/files/{file_id}"
+        return f"https://generativelanguage.googleapis.com/v1beta/files/{file_id}"
     return strip_query_params(uri)
 
 def slugify(text):
@@ -722,3 +722,4 @@ def main():
 if __name__ == "__main__":
     main()
 
+# Changed by Cheezer AI.

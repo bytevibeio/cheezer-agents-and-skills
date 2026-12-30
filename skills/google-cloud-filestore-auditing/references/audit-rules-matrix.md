@@ -147,7 +147,7 @@ Sorted strictly in descending order of severity (`CRITICAL` $\to$ `HIGH` $\to$
 | Severity | Instance ID | Category | Finding Description | Remediation Plan |
 | :--- | :--- | :--- | :--- | :--- |
 | 🚨 **CRITICAL** | `[instance]` | Security | [Clear description of vulnerability] | [Specific remediation action] |
-| ⚠️ **HIGH** | `[instance]` | Disaster Recovery | [Clear description of backup gap] | [Attributed gcloud command or MCP action] |
+| ⚠️ **HIGH** | `[instance]` | Disaster Recovery | [Clear description of backup gap] | [gcloud command or MCP action] |
 ```
 
 ### 4.3 Instance Inventory & Compliance Status Table
@@ -159,3 +159,5 @@ Sorted strictly in descending order of severity (`CRITICAL` $\to$ `HIGH` $\to$
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `[name]` | `[zone/region]` | `[tier]` | `[capacity] GiB` | `[cidr]` | `[iops]` | `[mb_s] MB/s` | ✅ Yes / ❌ No | ✅ Yes / ❌ No / N/A | 🔴 0 / ✅ `[count]` | `[date]` |
 ```
+
+<!-- Changed by Cheezer AI. -->

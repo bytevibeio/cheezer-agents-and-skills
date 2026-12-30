@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PaulieB14/subgraph-registry-mcp",
+  "description": "Discover, inspect, and optionally query 15,000+ classified subgraphs on The Graph Network",
+  "repository": {
+    "url": "https://github.com/PaulieB14/subgraph-registry",
+    "source": "github"
+  },
+  "version": "0.13.11",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "subgraph-registry-mcp",
+      "version": "0.13.11",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

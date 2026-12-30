@@ -72,7 +72,6 @@ def tune_open_model(
       tuning_mode=mapped_tuning_mode,
       adapter_size=mapped_adapter,
       output_uri=output_uri,
-      labels={"mg-source": "agent-platform-tuning-skill"},
       **method_args,
   )
   with genai.Client(
@@ -133,3 +132,5 @@ if __name__ == "__main__":
 
   args = parser.parse_args()
   tune_open_model(**vars(args))
+
+# Changed by Cheezer AI.

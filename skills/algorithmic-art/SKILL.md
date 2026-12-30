@@ -230,14 +230,15 @@ The `templates/viewer.html` file is the foundation. It contains the exact struct
 **FIXED (always include exactly as shown):**
 - Layout structure (header, sidebar, main canvas area)
 - Anthropic branding (UI colors, fonts, gradients)
-- Seed section in sidebar:
+- Seed section in sidebar (as in the template's `#seed-input` + `Go` button calling `updateSeed()`):
   - Seed display
   - Previous/Next buttons
   - Random button
   - Jump to seed input + Go button
-- Actions section in sidebar:
-  - Regenerate button
-  - Reset button
+- Actions section in sidebar (as in the template's `.button-row` + `.download-button`):
+  - Regenerate button (calls `regenerate()`)
+  - Reset button (calls `resetParameters()`)
+  - Download PNG button (calls `downloadPNG()` → `saveCanvas`)
 
 **VARIABLE (customize for each artwork):**
 - The entire p5.js algorithm (setup/draw/classes)
@@ -304,9 +305,9 @@ The `templates/viewer.html` file is the foundation. It contains the exact struct
 
 The sidebar structure:
 
-**1. Seed (FIXED)** - Always include exactly as shown:
-- Seed display
-- Prev/Next/Random/Jump buttons
+**1. Seed (FIXED)** - Always include exactly as shown in `templates/viewer.html`:
+- Seed display/input with Go button
+- Prev/Next/Random buttons
 
 **2. Parameters (VARIABLE)** - Create controls for the art:
 ```html
@@ -323,10 +324,10 @@ Add as many control-group divs as there are parameters.
 - Skip this section if the art uses fixed colors
 - Skip if the art is monochrome
 
-**4. Actions (FIXED)** - Always include exactly as shown:
-- Regenerate button
-- Reset button
-- Download PNG button
+**4. Actions (FIXED)** - Always include exactly as shown in `templates/viewer.html`:
+- Regenerate button (`regenerate()`)
+- Reset button (`resetParameters()`)
+- Download PNG button (`downloadPNG()` → `saveCanvas('generative-art-' + params.seed, 'png')`)
 
 **Requirements**:
 - Seed controls must work (prev/next/random/jump/display)

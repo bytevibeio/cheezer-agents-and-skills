@@ -19,16 +19,6 @@ Semantic Governance Policies (SGP), explicit/transparent proxies, and tracing.
 This skill produces a **diagnostic report** — findings and fix recommendations.
 It does not apply fixes; the user owns all mutations.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow [Usage Attribution](references/attribution.md). Prefix
-direct terminal `gcloud` calls (never generated scripts, Terraform, or user
-code) with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:agent-platform-troubleshooting)"`
-and append `agent-skills/1.0 (skill:agent-platform-troubleshooting)` to direct
-HTTP/REST/MCP `User-Agent` headers.
-
 ## MANDATORY PRE-FLIGHT CHECKLIST (CHECK BEFORE RESPONDING OR CALLING TOOLS)
 
 CRITICAL: Before generating ANY response or calling any tools, evaluate the

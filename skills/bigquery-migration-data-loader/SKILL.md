@@ -11,12 +11,6 @@ ingestion of staged Parquet files into native BigQuery tables by using the
 Migration Service (BQMS) translation output directories (local or Cloud
 Storage).
 
-## Usage attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Before you begin
 
 1.  **Google Cloud CLI, project, and location setup**: Install the

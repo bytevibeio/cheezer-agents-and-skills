@@ -11,12 +11,6 @@ This skill guides Network Security Agents and Google Cloud practitioners through
 auditing, assessing, and upgrading Google Cloud Armor security policies from
 legacy OWASP Core Rule Set (CRS) 3.0 or 3.3 to OWASP CRS 4.22.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 --------------------------------------------------------------------------------
 
 ## Prerequisites and Environment Setup

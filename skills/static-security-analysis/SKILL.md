@@ -177,7 +177,7 @@ semgrep --config p/pci-dss --json -o pci-scan-results.json
 ## Related Skills
 
 - [STRIDE Analysis Patterns](../stride-threat-modeling/SKILL.md)
-- [Threat Mitigation Mapping](../threat-mitigation-mapping/SKILL.md)
+- Threat Mitigation Mapping
 
 ## Tool Comparison
 

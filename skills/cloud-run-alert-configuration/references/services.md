@@ -144,10 +144,9 @@ resource "google_monitoring_alert_policy" "instance_saturation_warning" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -173,10 +172,9 @@ resource "google_monitoring_alert_policy" "instance_saturation_critical" {
   }
 
   user_labels = {
-    severity                    = "critical"
-    service                     = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "critical"
+    service  = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -257,10 +255,9 @@ resource "google_monitoring_alert_policy" "container_memory_saturation_critical"
   }
 
   user_labels = {
-    severity                    = "critical"
-    service                     = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "critical"
+    service  = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -291,10 +288,9 @@ resource "google_monitoring_alert_policy" "container_cpu_saturation_warning" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "saturation"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "saturation"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -437,10 +433,9 @@ resource "google_monitoring_alert_policy" "client_error_4xx_surge" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "client_error"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "client_error"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -507,10 +502,9 @@ resource "google_monitoring_alert_policy" "traffic_drop_anomaly" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "traffic"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "traffic"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -577,10 +571,9 @@ resource "google_monitoring_alert_policy" "traffic_surge_anomaly" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "traffic"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "traffic"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -647,10 +640,9 @@ resource "google_monitoring_alert_policy" "billable_instance_time_surge" {
   }
 
   user_labels = {
-    severity                    = "warning"
-    service                     = each.key
-    tier                        = "finops"
-    "created-with-google-skill" = "cloud-run-alert-configuration"
+    severity = "warning"
+    service  = each.key
+    tier     = "finops"
   }
 
   alert_strategy { auto_close = "604800s" }
@@ -687,3 +679,5 @@ histogram_quantile(0.95,
 | **Container Memory Allocation** | `run.googleapis.com/container/memory/allocation_time` | **Regional RAM Quota Headroom Monitoring** |
 | **Traffic Drop Anomaly** | `run.googleapis.com/request_count` | **Guarded Anomaly Alert**: Drop vs. 1h baseline (`rate(...[1h]) > 1.0`) |
 | **Cold Start Latency** | `run.googleapis.com/container/startup_latencies` | **Conditional Diagnostic**: P95 startup latency over 30m window |
+
+<!-- Changed by Cheezer AI. -->

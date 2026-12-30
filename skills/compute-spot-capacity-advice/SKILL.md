@@ -14,10 +14,6 @@ Spot VMs run on spare compute capacity and are subject to preemption. Assessing 
 > [!NOTE]
 > Spot Capacity Advice is served on the Compute Engine Beta API (`compute.beta.AdviceService.Capacity`, `POST /compute/beta/projects/{project}/regions/{region}/advice/capacity`) and requires no project allowlisting. Always invoke it via the `gcloud beta` release track (`gcloud beta compute advice capacity`) — never omit `beta` even if `gcloud compute advice capacity` appears in `--help`, as the `v1` backend rejects `SPOT`. Flex-start Capacity Advice (`--provisioning-model=FLEX_START`) is currently in Private Preview; for public workloads without explicit allowlists, always use `--provisioning-model=SPOT`.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you MUST read and follow the instructions in [Usage Attribution](references/attribution.md).
-
 ---
 
 ## Prerequisites & IAM Requirements

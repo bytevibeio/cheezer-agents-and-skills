@@ -29,7 +29,6 @@ from analytics import detect_log_analytics_buckets
 from analytics import fetch_logging_api_samples
 from analytics import probe_log_analytics_data
 from analytics import query_log_analytics_breakdown
-import attribution
 import billing
 from billing import resolve_billing_source
 from constants import DEFAULT_ANALYSIS_MONTHS
@@ -126,15 +125,12 @@ def collect_data(
 ) -> Dict[str, Any]:
   """Collects all sources, writes the summary JSON, and returns it."""
   timer = perf.StageTimer()
-  client_info = attribution.client_info(attribution.COLLECT_LOGGING_DATA)
   if config_client is None:
-    config_client = ConfigServiceV2Client(client_info=client_info)
+    config_client = ConfigServiceV2Client()
   if bq_client is None:
-    bq_client = bigquery.Client(project=project_id, client_info=client_info)
+    bq_client = bigquery.Client(project=project_id)
   if logging_client is None:
-    logging_client = logging_v2.Client(
-        project=project_id, client_info=client_info
-    )
+    logging_client = logging_v2.Client(project=project_id)
   # Inventory checks that could not run are disclosed, never read as "none".
   inventory_unavailable: List[str] = []
   if http_session is None:
@@ -534,9 +530,7 @@ def main(argv: Sequence[str]) -> None:
 
   # Optional clients are built by `collect_data`.
   collect_data(
-      monitoring_client=monitoring_v3.MetricServiceClient(
-          client_info=attribution.client_info(attribution.COLLECT_LOGGING_DATA)
-      ),
+      monitoring_client=monitoring_v3.MetricServiceClient(),
       project_id=project_id,
       output_path=FLAGS["output"].value,
       now=datetime.datetime.now(datetime.timezone.utc),
@@ -549,3 +543,5 @@ def main(argv: Sequence[str]) -> None:
 
 if __name__ == "__main__":
   app.run(main)
+
+# Changed by Cheezer AI.

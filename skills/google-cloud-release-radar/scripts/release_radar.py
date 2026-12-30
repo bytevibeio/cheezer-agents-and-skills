@@ -61,10 +61,7 @@ DEFAULT_SUBSCRIPTIONS_PATH = os.path.join(
 )
 DEFAULT_STATE_PATH = os.path.join(DEFAULT_CONFIG_DIR, "seen_state.json")
 
-USER_AGENT = (
-    "Mozilla/5.0 (compatible; GoogleCloudReleaseRadar/1.0) "
-    "agent-skills/1.0 (skill:google-cloud-release-radar)"
-)
+USER_AGENT = "Mozilla/5.0 (compatible; GoogleCloudReleaseRadar/1.0)"
 
 LABEL_ICONS = {
     "feature": "✨",
@@ -720,18 +717,11 @@ def _matches_wanted_types(
   """Returns True if entry matches any of the requested release note types."""
   raw_types = entry.get("types")
   entry_types = raw_types if isinstance(raw_types, list) else ["UPDATE"]
-  md_upper = str(entry.get("markdown", "")).upper()
   expanded_wanted: set[str] = set()
   for wt in wanted_types:
     wt_upper = wt.upper()
     expanded_wanted.update(_TYPE_ALIASES.get(wt_upper, (wt_upper,)))
-  for wt in expanded_wanted:
-    if wt in md_upper:
-      return True
-    for rt in entry_types:
-      if wt in str(rt).upper():
-        return True
-  return False
+  return any(str(rt).upper() in expanded_wanted for rt in entry_types)
 
 
 def main() -> None:
@@ -882,8 +872,7 @@ def main() -> None:
     subs["products"] = sorted(
         {p["name"] for p in prod_objs if isinstance(p, dict)}
     )
-    if resolved["bundles"]:
-      subs["bundles"] = sorted(set(str(b) for b in resolved["bundles"]))
+    subs["bundles"] = sorted(set(str(b) for b in resolved["bundles"]))
     modified_subs = True
 
   if args.add:
@@ -911,6 +900,12 @@ def main() -> None:
 
   if args.remove:
     rem_terms = [t.strip().lower() for t in args.remove.split(",") if t.strip()]
+    removed_members: set[str] = set()
+    bundles_map = catalog.get("bundles", {})
+    if isinstance(bundles_map, dict):
+      for b_name, b_items in bundles_map.items():
+        if any(rt in b_name.lower() for rt in rem_terms):
+          removed_members.update(str(x).lower() for x in b_items)
     for key in ("products", "bundles"):
       existing_raw = subs.get(key, [])
       if isinstance(existing_raw, list):
@@ -918,6 +913,7 @@ def main() -> None:
             item
             for item in existing_raw
             if not any(rt in str(item).lower() for rt in rem_terms)
+            and not (key == "products" and str(item).lower() in removed_members)
         ]
     modified_subs = True
 
@@ -1049,3 +1045,5 @@ def main() -> None:
 
 if __name__ == "__main__":
   main()
+
+# Changed by Cheezer AI.

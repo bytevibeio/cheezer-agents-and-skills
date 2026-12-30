@@ -16,7 +16,7 @@ Cloud Filestore operation.
     Lines 79-100
 *   [3. Shared VPC (Cross-Project Networking)](#3-shared-vpc-cross-project-networking):
     Lines 104-132
-*   [4. Attributed Ingress Firewall Rule Remediation](#4-attributed-ingress-firewall-rule-remediation):
+*   [4. Ingress Firewall Rule Remediation](#4-ingress-firewall-rule-remediation):
     Lines 136-148
 
 --------------------------------------------------------------------------------
@@ -146,3 +146,5 @@ gcloud compute firewall-rules create allow-{network_name}-filestore-nfs \
     --source-ranges="{client_subnet_cidr}" \
     --project="{host_project_id}"
 ```
+
+<!-- Changed by Cheezer AI. -->

@@ -24,12 +24,6 @@ client packages (`nfs-common`), root privileges, or manual VPC network mounting.
 4.  Run inspection actions using the self-contained runner
     `scripts/nfs_browser.py` included within this skill package.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Conceptual & Informational Queries (CRITICAL)
 
 For purely conceptual, educational, or architectural questions (e.g., "How do I
@@ -60,9 +54,8 @@ run any commands", "without executing", or "read-only":
     1.  Check if mock definitions or instance parameters are provided directly
         in the user's prompt, conversation history, or local documentation
         files.
-    2.  Read [Usage Attribution](references/attribution.md), explain the
-        required steps, output the exact terminal commands with proper
-        attribution, and explain what the commands do.
+    2.  Explain the required steps, output the exact terminal commands,
+        and explain what the commands do.
     3.  Do not attempt to read or search `EVAL.*` configuration files during
         evaluations as access to eval suites is restricted.
 
@@ -250,7 +243,6 @@ python3 scripts/nfs_browser.py stat \
 For progressive disclosure of deeper topics, consult the `references/`
 directory:
 
--   [Usage Attribution](references/attribution.md)
 -   [Multi-Engine Architecture & Execution Flow](references/architecture.md)
 -   [Serverless NFS Bridge Setup Guide](references/nfs-bridge-setup.md)
 -   [GCE Jump Host IAP SSH Guide](references/iap-jump-host.md)

@@ -15,12 +15,12 @@ an agent gets stuck in an infinite reasoning or tool call loop.
 -   [Follow Critical Rules](#follow-critical-rules): Lines 118-161
     -   [Review Telemetry Metrics](#review-telemetry-metrics): Lines 134-146
     -   [Construct the Metric Filter](#construct-the-metric-filter): Lines 147-161
--   [Configure Policy Specifications](#configure-policy-specifications): Lines 162-263
-    -   [Configure Final Response Quality](#configure-final-response-quality): Lines 164-196
-    -   [Configure Tool Use Quality](#configure-tool-use-quality): Lines 197-229
-    -   [Configure Hallucination Alerts](#configure-hallucination-alerts): Lines 230-263
--   [Run Tooling Scripts](#run-tooling-scripts): Lines 264-281
--   [Validate and Finalize](#validate-and-finalize): Lines 282-292
+-   [Configure Policy Specifications](#configure-policy-specifications): Lines 162-251
+    -   [Configure Final Response Quality](#configure-final-response-quality): Lines 164-192
+    -   [Configure Tool Use Quality](#configure-tool-use-quality): Lines 193-221
+    -   [Configure Hallucination Alerts](#configure-hallucination-alerts): Lines 222-251
+-   [Run Tooling Scripts](#run-tooling-scripts): Lines 252-269
+-   [Validate and Finalize](#validate-and-finalize): Lines 270-280
 
 ## Verify Prerequisites
 
@@ -187,10 +187,6 @@ resource "google_monitoring_alert_policy" "final_response_quality" {
       }
     }
   }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
-  }
 }
 ```
 
@@ -219,10 +215,6 @@ resource "google_monitoring_alert_policy" "tool_use_quality" {
         per_series_aligner = "ALIGN_PERCENTILE_50"
       }
     }
-  }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
   }
 }
 ```
@@ -253,10 +245,6 @@ resource "google_monitoring_alert_policy" "hallucination" {
         per_series_aligner = "ALIGN_PERCENTILE_50"
       }
     }
-  }
-
-  user_labels = {
-    created-with-google-skill = "cloud-monitoring-alert-configuration"
   }
 }
 ```
@@ -290,3 +278,5 @@ resource "google_monitoring_alert_policy" "hallucination" {
     Common issues include an invalid `agent-resource-name` format (must be the
     full path), missing permissions, or an unenabled API. Dynamically correct
     parameters and retry.
+
+<!-- Changed by Cheezer AI. -->

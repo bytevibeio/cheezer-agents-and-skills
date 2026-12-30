@@ -11,12 +11,6 @@ enterprise content by using an AlloyDB database, Cloud Storage, and a Google
 Kubernetes Engine (GKE) cluster to host all the application components,
 including an open model and an open-source inference framework.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Overview of the workflow
 
 The workflow consists of the following phases:

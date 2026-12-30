@@ -11,15 +11,6 @@ graph for a specific focal asset (Table-Level Lineage) or specific fields
 how data enters and leaves the asset, abstracting away complex node and link
 details into plain English.
 
-## Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read [Usage Attribution](references/attribution.md). For commands executed
-directly in the terminal (never in generated scripts, Terraform, or user code),
-prefix `gcloud` with
-`CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0 (skill:datalineage-summary)"`
-and append `agent-skills/1.0 (skill:datalineage-summary)` to `User-Agent` headers.
-
 ## Prerequisites
 
 This skill relies on the **data lineage (Knowledge Catalog) MCP Server** on

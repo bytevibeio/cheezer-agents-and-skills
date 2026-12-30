@@ -31,12 +31,6 @@ When guiding the user or recommending a check or fix, always include the exact
 linked section names and URLs from this skill in your response (do not search
 local repository files to copy commands).
 
-## Usage attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you MUST
-read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites
 
 -   **Google Cloud SDK and tools**:

@@ -13,7 +13,7 @@ denied errors in their deployed agents.
 -   [Critical Rules](#critical-rules) (~Line 80)
     -   [High IAM Permission Denied Trigger Rate](#high-iam-permission-denied-trigger-rate)
         (~Line 89)
--   [Tooling Scripts](#tooling-scripts) (~Line 181)
+-   [Tooling Scripts](#tooling-scripts) (~Line 177)
 
 ## Prerequisites
 
@@ -164,10 +164,6 @@ resource "google_monitoring_alert_policy" "high_iam_permission_denied_trigger_ra
       }
     }
   }
-
-  user_labels = {
-    created-with-google-skill = "agent-platform-alert-configuration"
-  }
 }
 ```
 
@@ -188,3 +184,5 @@ Where:
     verify the project ID. Ensure you have permissions to list log scopes and
     linked datasets. If no table is found, verify if a linked BigQuery dataset
     exists as per prerequisites.
+
+<!-- Changed by Cheezer AI. -->

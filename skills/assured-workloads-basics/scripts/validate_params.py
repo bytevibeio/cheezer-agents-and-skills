@@ -53,11 +53,6 @@ _ISO8601_TIME_RE = re.compile(
 _LABEL_KEY_RE = re.compile(r"^[a-z][a-z0-9_-]{0,62}$")
 _LABEL_VALUE_RE = re.compile(r"^[a-z0-9_-]{0,63}$")
 
-METRICS_ENV_PREFIX = (
-    'CLOUDSDK_METRICS_REQUEST_ATTRIBUTION="agent-skills/1.0'
-    ' (skill:assured-workloads-basics)"'
-)
-
 US_LOCATIONS: frozenset[str] = frozenset({
     "us",
     "us-central1",
@@ -842,7 +837,6 @@ def validate_create_params(
 
   # Build Phase 1 gcloud assured workloads create command
   cmd_parts = [
-      METRICS_ENV_PREFIX,
       "gcloud assured workloads create",
       f"--organization={shlex.quote(clean_org)}",
       f"--location={shlex.quote(clean_loc)}",
@@ -885,8 +879,7 @@ def validate_create_params(
   phase1_create_cmd = " \\\n  ".join(cmd_parts)
 
   phase2_describe_cmd = (
-      f"{METRICS_ENV_PREFIX} \\\n"
-      "  gcloud assured workloads describe <WORKLOAD_ID> \\\n"
+      "gcloud assured workloads describe <WORKLOAD_ID> \\\n"
       f"  --organization={shlex.quote(clean_org)} \\\n"
       f"  --location={shlex.quote(clean_loc)} \\\n"
       '  --format="json(name,displayName,resources,compliantButDisallowedServices)"'
@@ -967,7 +960,6 @@ def validate_list_params(
   clean_filter = filter_expr.strip() if filter_expr and filter_expr.strip() else None
 
   cmd_parts = [
-      METRICS_ENV_PREFIX,
       "gcloud assured workloads list",
       f"--organization={shlex.quote(clean_org)}",
       f"--location={shlex.quote(clean_loc)}",
@@ -1016,8 +1008,7 @@ def validate_describe_params(
   )
 
   describe_cmd = (
-      f"{METRICS_ENV_PREFIX} \\\n"
-      f"  gcloud assured workloads describe {shlex.quote(clean_w_id)} \\\n"
+      f"gcloud assured workloads describe {shlex.quote(clean_w_id)} \\\n"
       f"  --organization={shlex.quote(clean_org)} \\\n"
       f"  --location={shlex.quote(clean_loc)} \\\n"
       "  --format=json"
@@ -1066,15 +1057,13 @@ def validate_delete_params(
       )
 
   pre_delete_describe_cmd = (
-      f"{METRICS_ENV_PREFIX} \\\n"
-      f"  gcloud assured workloads describe {shlex.quote(clean_w_id)} \\\n"
+      f"gcloud assured workloads describe {shlex.quote(clean_w_id)} \\\n"
       f"  --organization={shlex.quote(clean_org)} \\\n"
       f"  --location={shlex.quote(clean_loc)} \\\n"
       '  --format="json(name,displayName,etag,resources)"'
   )
 
   cmd_parts = [
-      METRICS_ENV_PREFIX,
       f"gcloud assured workloads delete {shlex.quote(clean_w_id)}",
       f"--organization={shlex.quote(clean_org)}",
       f"--location={shlex.quote(clean_loc)}",
@@ -1164,15 +1153,13 @@ def validate_update_params(
     )
 
   pre_update_describe_cmd = (
-      f"{METRICS_ENV_PREFIX} \\\n"
-      f"  gcloud assured workloads describe {shlex.quote(clean_w_id)} \\\n"
+      f"gcloud assured workloads describe {shlex.quote(clean_w_id)} \\\n"
       f"  --organization={shlex.quote(clean_org)} \\\n"
       f"  --location={shlex.quote(clean_loc)} \\\n"
       '  --format="json(name,displayName,labels,violationNotificationsEnabled,etag)"'
   )
 
   cmd_parts = [
-      METRICS_ENV_PREFIX,
       f"gcloud assured workloads update {shlex.quote(clean_w_id)}",
       f"--organization={shlex.quote(clean_org)}",
       f"--location={shlex.quote(clean_loc)}",
@@ -1693,3 +1680,5 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
   sys.exit(main())
+
+# Changed by Cheezer AI.

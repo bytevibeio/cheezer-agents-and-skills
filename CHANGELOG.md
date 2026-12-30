@@ -2,6 +2,24 @@
 
 Updates of Cheezer AI's agents, skills and presets, newest first.
 
+## 2026-12-30 · New agents, refreshed skills and 231 task presets
+
+This update adds hundreds of new agents, including Access Reviewer, Backend Engineer, C++ Expert and CFO Advisor, alongside refreshed skills across design, data, security and cloud operations. It also introduces 231 task presets such as SaaS MVP delivery, Test-driven development workflow and Technical debt cleanup.
+
+### Added
+
+- Skills (9,628), by category: Crypto & trading 1406, Data & AI 722, Design & UX 703, Agent building 662, Security & privacy 652, QA & review 630, Cloud & operations 619, Software development 616, Language & framework 557, Marketing & growth 477, Engineering workflows 473, Finance & business 451, and 6 more categories
+- Agents (211), by category: Games & spatial computing 38, Software development 29, Security & privacy 19, Finance & business 17, QA & review 15, Data & AI 13, Product & planning 12, Marketing & growth 11, Research & analysis 11, Agent building 8, Specialized 8, Design & UX 7, and 6 more categories
+
+### Changed
+
+- Skills (236), by category: Cloud & operations 128, Data & AI 33, Agent building 30, Security & privacy 17, Marketing & growth 8, Language & framework 5, Software development 4, QA & review 3, Design & UX 2, Writing & documentation 2, Engineering workflows 1, Product & planning 1, and 2 more categories
+- Agents (1): Neon Migration Specialist (card)
+
+### Presets
+
+- Added: 191 presets
+
 ## 2026-12-27 · Repository update: 720 agents, 742 skills, 18 role packs, 59 presets
 
 The repository now includes 720 agents, 742 skills, 18 role packs, and 59 task presets.

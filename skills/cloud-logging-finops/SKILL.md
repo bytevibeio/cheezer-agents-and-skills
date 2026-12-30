@@ -12,12 +12,6 @@ active gcloud project; use `--billing-mode=search`; cover all five report topics
 needed a user (a disabled API, a missing role, the upgrade advisory) in the
 report instead.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Step 0: Locate the Cloud Billing Export
 
 The audit covers one Google Cloud project, `{project_id}`: the project the user
@@ -71,7 +65,7 @@ Check these prerequisites before Step 2; fix only what is missing:
     Observability APIs are on by default in new projects. Only if the collector
     reports an API as disabled (`SERVICE_DISABLED`, "has not been used in
     project"), name it, ask the user, and on approval run `gcloud services
-    enable {api} --project={project_id}` (tagged as described below):
+    enable {api} --project={project_id}`:
     *   `logging`, `monitoring`: required; without them there is nothing to
         audit.
     *   `bigquery`: invoiced costs from the billing export.
@@ -96,9 +90,6 @@ Role                                                                 | Needed fo
 ```bash
 [ -f /tmp/finops_venv/bin/python ] || (uv venv /tmp/finops_venv && uv pip install -r scripts/requirements.txt --python /tmp/finops_venv/bin/python)
 ```
-
-The bundled scripts tag their Google Cloud API requests. For commands you run
-yourself, follow [Usage Attribution](references/attribution.md).
 
 ## Step 2: Data Collection
 

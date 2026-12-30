@@ -1,6 +1,6 @@
 ---
 name: postgresql-table-design
-description: "Design PostgreSQL tables, data types, indexes, and constraints. Use when PostgreSQL is the target database."
+description: "Design PostgreSQL tables, data types, indexes, and constraints, and change them in production without downtime. Use when PostgreSQL is the target database."
 ---
 
 # PostgreSQL Table Design

@@ -18,12 +18,6 @@ modifying resources or inventing incident data.
 > When a PSH events call fails or the customer's product is not covered by PSH,
 > the verdict is `INCONCLUSIVE`, never `NO_IMPACT_IDENTIFIED`.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ## Prerequisites
 
 *   **Target project:** Pass `{project_id}` explicitly on every call; never run
@@ -118,7 +112,7 @@ event history, since an unfiltered call returns the full historical archive:
 | Recently resolved check (only when asked) | `update_time>="{now_minus_n_hours}"` |
 
 For example, correlating symptoms that started at 2026-10-16T14:05:00Z on
-Compute Engine (attribution prefix from Usage Attribution omitted):
+Compute Engine:
 
 ```bash
 # MCP
@@ -282,7 +276,6 @@ order:
 
 Read each reference only when its condition applies, to keep context small:
 
-*   [Usage Attribution](references/attribution.md): before the first command.
 *   [PSH coverage: supported products and resource-level impacts](references/coverage.md):
     only when the live Supported products and locations page cannot be fetched.
 *   [Errors and resolutions](references/errors.md): only after a call fails.

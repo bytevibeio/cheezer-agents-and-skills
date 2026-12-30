@@ -16,12 +16,6 @@ Regional Managed Instance Group (MIG) distribution shapes, Instance
 Flexibility, Dynamic Workload Scheduler (DWS) Flex-Start, and On-Demand
 Capacity Reservations.
 
-## Usage Attribution
-
-**MUST READ**: Before executing any `gcloud`, REST API, or MCP command, you
-MUST read and follow the instructions in
-[Usage Attribution](references/attribution.md).
-
 ---
 
 ## Prerequisites & Environment Setup
