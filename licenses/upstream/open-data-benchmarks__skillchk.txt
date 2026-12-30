@@ -1,0 +1,7 @@
+https://github.com/open-data-benchmarks/skillchk/blob/97f1441350ecd6fd54ddbbe74759287bf96c6fd5/LICENSE
+
+MIT License
+
+Copyright (c) 2026 Open Data Benchmarks
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software, subject to MIT terms.

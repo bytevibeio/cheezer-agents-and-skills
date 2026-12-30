@@ -1,0 +1,18 @@
+{
+  "counts_by_adapter": {
+    "LegacyClaim": 77,
+    "LegacyMechanism": 32,
+    "LegacyQueueRecord": 1,
+    "LegacyRunState": 1
+  },
+  "record_count": 111,
+  "records_digest": "sha256:86aac9c184d4b674a2a8e8b2393615e0daeed2176ae914275023aedf6e9b1687",
+  "result": "pass",
+  "schema_version": "1.0.0",
+  "source_paths": [
+    "researcher/claims/index.jsonl",
+    "researcher/mechanisms/registry.jsonl",
+    "researcher/runs/20260515-035228-executable-autonomous-research-frameworks/run-state.json",
+    "researcher/runs/20260515-035228-executable-autonomous-research-frameworks/sources/queue.jsonl"
+  ]
+}

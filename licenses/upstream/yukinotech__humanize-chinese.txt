@@ -1,0 +1,5 @@
+https://github.com/yukinotech/humanize-chinese/blob/efdefaa0ead85cfde3fe36450a06cbe995792bda/README.md
+
+## License
+
+MIT — 随便用，不用付钱，不用署名。

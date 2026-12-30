@@ -1,0 +1,5 @@
+https://github.com/vibeforge1111/vibeship-spawner-skills/blob/70b2e1062fc6a38fce854226c27097a87732cb5f/README.md
+
+## License
+
+Apache 2.0

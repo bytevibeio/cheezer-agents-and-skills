@@ -1,0 +1,107 @@
+/**
+ * Full Evaluation Workflow Example
+ * 
+ * Demonstrates a complete evaluation workflow:
+ * 1. Generate rubrics for criteria
+ * 2. Score a response using generated rubrics
+ * 3. Compare with an alternative response
+ * 
+ * Run: npx tsx examples/full-evaluation-workflow.ts
+ */
+
+import 'dotenv/config';
+import { EvaluatorAgent } from '../src/agents/evaluator.js';
+import { validateConfig } from '../src/config/index.js';
+
+async function main() {
+  validateConfig();
+
+  const agent = new EvaluatorAgent();
+  const startTime = Date.now();
+
+  console.log('=== Full Evaluation Workflow ===\n');
+
+  const prompt = 'Explain how vaccines work to prevent disease';
+
+  const response = `
+    Vaccines work by training your immune system to recognize and fight specific pathogens
+    without causing the disease itself.
+    
+    Here's the process:
+    
+    1. **Introduction**: The vaccine introduces a weakened, killed, or partial version of
+       the pathogen (or instructions to make a piece of it, like mRNA vaccines).
+    
+    2. **Immune Response**: Your immune system detects these foreign substances (antigens)
+       and mounts a response. This includes producing antibodies and training T-cells.
+    
+    3. **Memory Formation**: Some immune cells become "memory cells" that remember
+       how to fight this specific pathogen.
+    
+    4. **Future Protection**: If you're exposed to the real pathogen later, your immune
+       system recognizes it immediately and can fight it off before you get sick.
+    
+    This is why vaccines are so effective - they give your immune system a "practice run"
+    without the risks of actual infection.
+  `;
+
+  // The wrapper scores only after every criterion has a complete rubric.
+  console.log('Generating rubrics and scoring the response...\n');
+
+  const criteria = [
+    { name: 'Scientific Accuracy', description: 'Correctness of biological/medical information' },
+    { name: 'Completeness', description: 'Covers the key steps and concepts' },
+    { name: 'Accessibility', description: 'Understandable by general audience' }
+  ];
+
+  const scoreResult = await agent.evaluateWithGeneratedRubric(
+    response,
+    prompt,
+    criteria.map((c, i) => ({ ...c, weight: i === 0 ? 0.4 : 0.3 }))
+  );
+  if (!scoreResult.success) {
+    console.error(scoreResult.summary.assessment);
+    process.exitCode = 1;
+    return;
+  }
+
+  console.log('Scores:');
+  scoreResult.scores.forEach(s => {
+    console.log(`  ${s.criterion}: ${s.score}/${s.maxScore}`);
+  });
+  console.log(`\nOverall: ${scoreResult.overallScore} | Weighted: ${scoreResult.weightedScore}`);
+
+  // Step 3: Compare with an alternative
+  console.log('\nComparing with an alternative response...\n');
+
+  const alternativeResponse = `
+    Vaccines prevent disease by helping your body build immunity. When you get
+    vaccinated, your body learns to fight the germ. Then if you're exposed to
+    the real disease, your body already knows how to protect itself.
+  `;
+
+  const comparisonResult = await agent.compare({
+    responseA: response,
+    responseB: alternativeResponse,
+    prompt,
+    criteria: ['accuracy', 'depth', 'clarity'],
+    swapPositions: true
+  });
+
+  if (comparisonResult.success) {
+    console.log('Comparison verdict', comparisonResult.winner);
+    console.log(`Confidence: ${(comparisonResult.confidence * 100).toFixed(0)}%`);
+    console.log('\nKey differences:');
+    comparisonResult.differentiators.slice(0, 3).forEach(d => console.log(`  - ${d}`));
+  }
+
+  // Summary
+  const totalTime = Date.now() - startTime;
+  console.log('\n=== Workflow Complete ===');
+  console.log(`Total time: ${totalTime}ms`);
+  console.log(`Final score: ${scoreResult.overallScore}`);
+  console.log('Comparison', comparisonResult.success ? comparisonResult.winner : comparisonResult.status);
+}
+
+main().catch(console.error);
+

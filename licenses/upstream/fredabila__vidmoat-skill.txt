@@ -1,0 +1,10 @@
+https://github.com/fredabila/vidmoat-skill/blob/2438a95560e53212df3b9392bdaf3da5e2c971e3/LICENSE
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Buzz Innovations Ltd (Vidmoat)
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit.
+
+Full licence: https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,9 @@
+{
+  "id": "001",
+  "slug": "filesystem-context-offload",
+  "target_skill": "filesystem-context",
+  "irrelevant_skill": "bdi-mental-states",
+  "category": "context-management",
+  "difficulty": "easy",
+  "notes": "Find a configuration line in an existing file without altering the source. The answer alone cannot establish token usage."
+}

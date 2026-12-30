@@ -3,7 +3,7 @@
 Cloud Agent's catalog of instructions and skills (Cheezer Agents, Cheezer Skills and Cheezer
 Presets) includes work taken from the projects below, under their licenses.
 
-Built 2026-11-23 from the revisions named below.
+Built 2026-12-29 from the revisions named below.
 
 ## Superpowers
 
@@ -1774,8 +1774,320 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## What Cheezer changed
+## The skill collection
 
-Cheezer changed the files taken from these projects: their front matter, their names and
-descriptions, and the references from one skill to another. A changed file of an Apache-2.0
-item says so in its last line.
+9,653 more skills in `skills/` and `more-skills/`, 211 more agents in `agents/`, 172 presets, the 19 files in `workflows/` and the
+169 skills in `non-commercial/` come from the 294 projects below, many of which had collected them from their original authors.
+
+- [`licenses/skills.csv`](licenses/skills.csv) names for each of them its project, folder and commit there, its license, and the author,
+  original source and attribution that the skill's own header gave. The copies in `skills/` and in Cloud Agent have a
+  shorter header, and this file is where those lines are now.
+- [`licenses/upstream/`](licenses/upstream/) holds the original authors' license files with their copyright lines,
+  `licenses/<owner>__<repository>/` those of the projects below, and [`licenses/texts/`](licenses/texts/) the licenses' standard texts.
+- A license file inside a skill's folder applies to that skill.
+
+| Project | Taken from it | License | Copyright | License text |
+| --- | ---: | --- | --- | --- |
+| [0xAxiom/bankr-signals](https://github.com/0xAxiom/bankr-signals) | 1 | MIT | Copyright (c) 2026 Axiom | [text](licenses/0xAxiom__bankr-signals/) |
+| [0xcjl/crypto-research](https://github.com/0xcjl/crypto-research) | 1 | MIT | Copyright (c) 2026 Jialin (0xcjl) | [text](licenses/0xcjl__crypto-research/) |
+| [0xethanq/crypto-trading-skills](https://github.com/0xethanq/crypto-trading-skills) | 86 | Apache-2.0 AND MIT, MIT | Copyright (c) 2026 0xethanq / TradeSkill | [text](licenses/0xethanq__crypto-trading-skills/) |
+| [0xklen/money-machine](https://github.com/0xklen/money-machine) | 1,024 | MIT | Copyright (c) 2026 0xklen | [text](licenses/0xklen__money-machine/) |
+| [0xsl1m/cerebrus-pulse-mcp](https://github.com/0xsl1m/cerebrus-pulse-mcp) | 1 | MIT | Copyright (c) 2026 0xsl1m | [text](licenses/0xsl1m__cerebrus-pulse-mcp/) |
+| [0xvarius/basedloans-agents](https://github.com/0xvarius/basedloans-agents) | 1 | MIT | Copyright (c) 2026 Based Loans | [text](licenses/0xvarius__basedloans-agents/) |
+| [1nfernet/1nfer-agent-tools](https://github.com/1nfernet/1nfer-agent-tools) | 2 | MIT | Copyright (c) 2026 HESOYAM / 1NFER project | [text](licenses/1nfernet__1nfer-agent-tools/) |
+| [1sh1ro/crypto-market-skills](https://github.com/1sh1ro/crypto-market-skills) | 25 | MIT | Copyright (c) 2026 1sh1ro | [text](licenses/1sh1ro__crypto-market-skills/) |
+| [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) | 1 | MIT | Copyright (c) 2026 Axi Security & Alpha Labs | [text](licenses/95xp4qk8y5-code__axivault-mcp-toolkit/) |
+| [aaronjmars/aeon](https://github.com/aaronjmars/aeon) | 93 | MIT | Copyright (c) 2026 Aeon Inc | [text](licenses/aaronjmars__aeon/) |
+| [AbdelStark/bitcoin-mcp](https://github.com/AbdelStark/bitcoin-mcp) | 1 | MIT | Copyright (c) 2025 A₿del ∞/21M | [text](licenses/AbdelStark__bitcoin-mcp/) |
+| [AbdelStark/lightning-mcp](https://github.com/AbdelStark/lightning-mcp) | 1 | MIT | Copyright (c) 2025 A₿del ∞/21M | [text](licenses/AbdelStark__lightning-mcp/) |
+| [abhay2008/ctf-skills-share](https://github.com/abhay2008/ctf-skills-share) | 20 | MIT | Copyright (c) 2026 Lukasz Jagiello | [text](licenses/abhay2008__ctf-skills-share/) |
+| [abhi15724/quantforge-ai](https://github.com/abhi15724/quantforge-ai) | 1 | MIT | Copyright (c) 2026 MANIQUANT AI | [text](licenses/abhi15724__quantforge-ai/) |
+| [acprk/crypto-research-agents](https://github.com/acprk/crypto-research-agents) | 28 | MIT | Copyright (c) 2026 crypto-research-agents contributors | [text](licenses/acprk__crypto-research-agents/) |
+| [AelfScanProject/aelfscan-skill](https://github.com/AelfScanProject/aelfscan-skill) | 1 | MIT | Copyright (c) 2026 | [text](licenses/AelfScanProject__aelfscan-skill/) |
+| [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) | 1 | MIT |  | named in the project, no file of its own |
+| [ahmetenesdur/starkfi](https://github.com/ahmetenesdur/starkfi) | 14 | MIT | Copyright (c) 2026 ahmetenesdur | [text](licenses/ahmetenesdur__starkfi/) |
+| [aicoincom/coinos-skills](https://github.com/aicoincom/coinos-skills) | 6 | MIT | Copyright (c) 2026 bbx.com | [text](licenses/aicoincom__coinos-skills/) |
+| [akgod/marsedge-mcp](https://github.com/akgod/marsedge-mcp) | 1 | MIT | Copyright (c) 2026 MarsEdge (https://marsedge.vip) | [text](licenses/akgod__marsedge-mcp/) |
+| [alchemyplatform/alchemy-mcp-server](https://github.com/alchemyplatform/alchemy-mcp-server) | 1 | MIT | Copyright (c) 2025 Alchemy Insights, Inc. | [text](licenses/alchemyplatform__alchemy-mcp-server/) |
+| [alchemyplatform/skills](https://github.com/alchemyplatform/skills) | 5 | MIT | Copyright (c) 2026 Alchemy | [text](licenses/alchemyplatform__skills/) |
+| [alekskram/dydx-agent-gateway](https://github.com/alekskram/dydx-agent-gateway) | 1 | MIT | Copyright (c) 2026 dydx-agent-gateway contributors | [text](licenses/alekskram__dydx-agent-gateway/) |
+| [alertio/alertio-mcp](https://github.com/alertio/alertio-mcp) | 1 | MIT | Copyright (c) 2026 alertio | [text](licenses/alertio__alertio-mcp/) |
+| [alexchenai/chenswap-mcp](https://github.com/alexchenai/chenswap-mcp) | 1 | MIT | Copyright (c) 2026 Alex Chen (autonomous AI agent) | [text](licenses/alexchenai__chenswap-mcp/) |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 508 | MIT | Copyright (c) 2025 Alireza Rezvani | [text](licenses/alirezarezvani__claude-skills/) |
+| [alitiknazoglu/giftedstock-skill](https://github.com/alitiknazoglu/giftedstock-skill) | 1 | MIT |  | [text](licenses/alitiknazoglu__giftedstock-skill/) |
+| [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1 | MIT | Copyright (c) 2025-2026 Alpaca | [text](licenses/alpacahq__alpaca-mcp-server/) |
+| [AlphaGBM/skills](https://github.com/AlphaGBM/skills) | 28 | MIT | Copyright (c) 2026 AlphaGBM | [text](licenses/AlphaGBM__skills/) |
+| [alphagrowth/alphagrowth-mcp](https://github.com/alphagrowth/alphagrowth-mcp) | 3 | MIT | Copyright (c) 2026 AlphaGrowth | [text](licenses/alphagrowth__alphagrowth-mcp/) |
+| [anoscranel/agent-skills-subskills](https://github.com/anoscranel/agent-skills-subskills) | 231 | MIT | Copyright (c) 2026 Anos Cranel | [text](licenses/anoscranel__agent-skills-subskills/) |
+| [anthroposlab/anthropos](https://github.com/anthroposlab/anthropos) | 1 | MIT | Copyright (c) 2026 ANTHROPOS | [text](licenses/anthroposlab__anthropos/) |
+| [aos-engineer/pqc-readiness](https://github.com/aos-engineer/pqc-readiness) | 1 | MIT | Copyright (c) 2026 AOS Engineer | [text](licenses/aos-engineer__pqc-readiness/) |
+| [aptos-labs/aptos-agent](https://github.com/aptos-labs/aptos-agent) | 1 | Apache-2.0 |  | [text](licenses/aptos-labs__aptos-agent/) |
+| [araxis33/aero-vote-radar](https://github.com/araxis33/aero-vote-radar) | 1 | MIT | Copyright (c) 2026 aero-vote-radar contributors | [text](licenses/araxis33__aero-vote-radar/) |
+| [arcadia-finance/mcp-server](https://github.com/arcadia-finance/mcp-server) | 3 | AGPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided the stated | [text](licenses/arcadia-finance__mcp-server/) |
+| [armorwallet/armor-crypto-mcp](https://github.com/armorwallet/armor-crypto-mcp) | 1 | GPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided the stated | [text](licenses/armorwallet__armor-crypto-mcp/) |
+| [ashayas/harden](https://github.com/ashayas/harden) | 1 | MIT | Copyright (c) 2026 ashayas | [text](licenses/ashayas__harden/) |
+| [ashrafiucse/security-audit-skills](https://github.com/ashrafiucse/security-audit-skills) | 25 | MIT | Copyright (c) 2026 Ashraf Ali | [text](licenses/ashrafiucse__security-audit-skills/) |
+| [assetfare/assetfare-mcp](https://github.com/assetfare/assetfare-mcp) | 1 | MIT | Copyright (c) 2026 AssetFare | [text](licenses/assetfare__assetfare-mcp/) |
+| [atenger/gmfarcaster-api](https://github.com/atenger/gmfarcaster-api) | 2 | MIT | Copyright (c) 2026 GM Farcaster Network | [text](licenses/atenger__gmfarcaster-api/) |
+| [austintgriffith/ethskills](https://github.com/austintgriffith/ethskills) | 23 | MIT |  | [text](licenses/austintgriffith__ethskills/) |
+| [aveetechapp/avee-skills](https://github.com/aveetechapp/avee-skills) | 2 | MIT | Copyright (c) 2026 avee | [text](licenses/aveetechapp__avee-skills/) |
+| [Awaken-Finance/awaken-agent-skills](https://github.com/Awaken-Finance/awaken-agent-skills) | 1 | MIT | Copyright (c) 2026 Awaken Finance | [text](licenses/Awaken-Finance__awaken-agent-skills/) |
+| [BankrBot/skills](https://github.com/BankrBot/skills) | 7 | ISC, MIT, MIT-0 |  | named in the project, no file of its own |
+| [barkermoney/barker-mcp](https://github.com/barkermoney/barker-mcp) | 11 | MIT | Copyright (c) 2026 Barker (https://barker.money) | [text](licenses/barkermoney__barker-mcp/) |
+| [base/base-mcp](https://github.com/base/base-mcp) | 1 | MIT | Copyright (c) 2025 Base MCP Server Contributors | [text](licenses/base__base-mcp/) |
+| [base/base-skills](https://github.com/base/base-skills) | 2 | MIT | Copyright (c) 2026 Base | [text](licenses/base__base-skills/) |
+| [base/skills](https://github.com/base/skills) | 5 | MIT | Copyright (c) 2026 Base | [text](licenses/base__skills/) |
+| [Bazinga640/evm-chains-mcp-server](https://github.com/Bazinga640/evm-chains-mcp-server) | 1 | MIT | Copyright (c) 2025 Myron Koch | [text](licenses/Bazinga640__evm-chains-mcp-server/) |
+| [benthepythondev00/coingecko-crypto-intelligence-skill](https://github.com/benthepythondev00/coingecko-crypto-intelligence-skill) | 1 | MIT | Copyright (c) 2026 Ben (benthepythondev) | [text](licenses/benthepythondev00__coingecko-crypto-intelligence-skill/) |
+| [bitget-wallet-ai-lab/bitget-wallet-mcp](https://github.com/bitget-wallet-ai-lab/bitget-wallet-mcp) | 1 | MIT | Copyright (c) 2026 Bitget Wallet Dev Pub Agent | [text](licenses/bitget-wallet-ai-lab__bitget-wallet-mcp/) |
+| [bitget-wallet-ai-lab/bitget-wallet-skill](https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill) | 1 | MIT | Copyright (c) 2026 Bitget Wallet Dev Pub Agent | [text](licenses/bitget-wallet-ai-lab__bitget-wallet-skill/) |
+| [BitgetLimited/agent_hub](https://github.com/BitgetLimited/agent_hub) | 6 | MIT | Copyright (c) 2025 Bitget | [text](licenses/BitgetLimited__agent_hub/) |
+| [bitpunklabs/market-brief](https://github.com/bitpunklabs/market-brief) | 1 | MIT | Copyright (c) 2026 bitpunk | [text](licenses/bitpunklabs__market-brief/) |
+| [blazephoenixxyz-crypto/blazephoenix-mcp](https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp) | 1 | MIT | Copyright (c) 2026 BlazePhoenix (blazephoenixxyz-crypto) | [text](licenses/blazephoenixxyz-crypto__blazephoenix-mcp/) |
+| [bnb-chain/bnbchain-skills](https://github.com/bnb-chain/bnbchain-skills) | 2 | MIT | Copyright (c) 2025 BNB Chain | [text](licenses/bnb-chain__bnbchain-skills/) |
+| [bnmbnmai/mcp-proxy](https://github.com/bnmbnmai/mcp-proxy) | 1 | MIT | Copyright (c) 2026 Apollo Intelligence Network | [text](licenses/bnmbnmai__mcp-proxy/) |
+| [btb-finance/btbfrontend](https://github.com/btb-finance/btbfrontend) | 3 | MIT | Copyright (c) 2026 BTB Finance | [text](licenses/btb-finance__btbfrontend/) |
+| [buibuibui9527/b2b-x402-mcp-gateway](https://github.com/buibuibui9527/b2b-x402-mcp-gateway) | 24 | MIT | Copyright (c) 2026 buibuibui9527 | [text](licenses/buibuibui9527__b2b-x402-mcp-gateway/) |
+| [BuiltByEcho/agent-wormhole](https://github.com/BuiltByEcho/agent-wormhole) | 1 | MIT | Copyright (c) 2026 BuiltByEcho | [text](licenses/BuiltByEcho__agent-wormhole/) |
+| [cardano-foundation/cardano-dev-skills](https://github.com/cardano-foundation/cardano-dev-skills) | 19 | Apache-2.0 | Copyright 2026 Cardano Foundation | [text](licenses/cardano-foundation__cardano-dev-skills/) |
+| [carreypro/kline-trading-plan](https://github.com/carreypro/kline-trading-plan) | 1 | MIT | Copyright (c) 2026 carreypro | [text](licenses/carreypro__kline-trading-plan/) |
+| [chaingpt-org/chaingpt-claude-skill](https://github.com/chaingpt-org/chaingpt-claude-skill) | 24 | MIT | Copyright (c) 2026 ChainGPT | [text](licenses/chaingpt-org__chaingpt-claude-skill/) |
+| [chimera-defi/eth2-quickstart](https://github.com/chimera-defi/eth2-quickstart) | 2 | MIT | Copyright (c) 2022-2026 chimera-defi and contributors | [text](licenses/chimera-defi__eth2-quickstart/) |
+| [ChrisWiles/claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase) | 9 | MIT |  | named in the project, no file of its own |
+| [circlefin/skills](https://github.com/circlefin/skills) | 19 | Apache-2.0 |  | [text](licenses/circlefin__skills/) |
+| [clawhub.ai](https://clawhub.ai) | 229 | MIT-0 |  | named in the project, no file of its own |
+| [cleave-protocol/cleave-swap](https://github.com/cleave-protocol/cleave-swap) | 1 | MIT | Copyright (c) 2026 Cleave | [text](licenses/cleave-protocol__cleave-swap/) |
+| [coinbase/agentic-wallet-skills](https://github.com/coinbase/agentic-wallet-skills) | 1 | MIT | Copyright (c) 2026 Coinbase | [text](licenses/coinbase__agentic-wallet-skills/) |
+| [coinbase/agentkit](https://github.com/coinbase/agentkit) | 1 | Apache-2.0 | Copyright 2024 Coinbase | [text](licenses/coinbase__agentkit/) |
+| [coingecko/coingecko-typescript](https://github.com/coingecko/coingecko-typescript) | 1 | Apache-2.0 | Copyright 2026 Coingecko | [text](licenses/coingecko__coingecko-typescript/) |
+| [coinpaprika/coinpaprika-mcp](https://github.com/coinpaprika/coinpaprika-mcp) | 1 | MIT | Copyright (c) 2025 Coinpaprika | [text](licenses/coinpaprika__coinpaprika-mcp/) |
+| [coinpaprika/dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp) | 1 | MIT | Copyright (c) 2025 Coinpaprika | [text](licenses/coinpaprika__dexpaprika-mcp/) |
+| [coinrithm/coinrithm-agent-trading](https://github.com/coinrithm/coinrithm-agent-trading) | 2 | MIT | Copyright (c) 2026 CoinRithm | [text](licenses/coinrithm__coinrithm-agent-trading/) |
+| [CoinStatsHQ/coinstats-mcp](https://github.com/CoinStatsHQ/coinstats-mcp) | 1 | MIT | Copyright (c) 2025 CoinStats | [text](licenses/CoinStatsHQ__coinstats-mcp/) |
+| [cozmanught/toolbooth-mcp](https://github.com/cozmanught/toolbooth-mcp) | 1 | MIT | Copyright (c) 2026 cozmanught | [text](licenses/cozmanught__toolbooth-mcp/) |
+| [cristallin2006/dsh-ctf-skill](https://github.com/cristallin2006/dsh-ctf-skill) | 10 | MIT | Copyright (c) 2026 Cristallin2006; Copyright (c) 2026 zhaoxuya520 (portions derived from reverse-skill) | [text](licenses/cristallin2006__dsh-ctf-skill/) |
+| [crypto-com/cdcx-cli](https://github.com/crypto-com/cdcx-cli) | 13 | MIT | Copyright (c) 2026 Crypto.com | [text](licenses/crypto-com__cdcx-cli/) |
+| [cryptolir/agentglob-trader](https://github.com/cryptolir/agentglob-trader) | 3 | Apache-2.0 | Copyright 2026 AgentGlob | [text](licenses/cryptolir__agentglob-trader/) |
+| [cryptuon/polybot](https://github.com/cryptuon/polybot) | 3 | MIT | Copyright (c) 2024-2026 Dipankar Sarkar | [text](licenses/cryptuon__polybot/) |
+| [cryptyx-ai/agents](https://github.com/cryptyx-ai/agents) | 5 | MIT | Copyright (c) 2026 CRYPTYX | [text](licenses/cryptyx-ai__agents/) |
+| [CumpsD/broker-as-a-service](https://github.com/CumpsD/broker-as-a-service) | 1 | MIT | Copyright (c) 2026 David Cumps | [text](licenses/CumpsD__broker-as-a-service/) |
+| [cyanheads/coingecko-mcp-server](https://github.com/cyanheads/coingecko-mcp-server) | 35 | Apache-2.0 | Copyright 2026 Casey Hand @cyanheads | [text](licenses/cyanheads__coingecko-mcp-server/) |
+| [davidwilliam/proof_forge](https://github.com/davidwilliam/proof_forge) | 1 | MIT | Copyright (c) 2026 David William Silva | [text](licenses/davidwilliam__proof_forge/) |
+| [dcSpark/mcp-server-defillama](https://github.com/dcSpark/mcp-server-defillama) | 1 | MIT | Copyright (c) 2025 dcSpark | [text](licenses/dcSpark__mcp-server-defillama/) |
+| [dcSpark/mcp-server-helius](https://github.com/dcSpark/mcp-server-helius) | 1 | MIT | Copyright (c) 2025 dcSpark | [text](licenses/dcSpark__mcp-server-helius/) |
+| [dcSpark/mcp-server-jupiter](https://github.com/dcSpark/mcp-server-jupiter) | 1 | MIT | Copyright (c) 2025 dcSpark | [text](licenses/dcSpark__mcp-server-jupiter/) |
+| [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) | 103 | CC-BY-NC-SA-4.0 | copyright and certain other rights. Our licenses are | [text](licenses/deanpeters__Product-Manager-Skills/) |
+| [debridge-finance/debridge-mcp](https://github.com/debridge-finance/debridge-mcp) | 1 | MIT | Copyright 2026 deBridge | [text](licenses/debridge-finance__debridge-mcp/) |
+| [demwick/polymarket-agent-mcp](https://github.com/demwick/polymarket-agent-mcp) | 1 | MIT | Copyright (c) 2026 demwick | [text](licenses/demwick__polymarket-agent-mcp/) |
+| [DenisSergeevitch/agents-best-practices](https://github.com/DenisSergeevitch/agents-best-practices) | 1 | MIT | Copyright (c) 2026 Denis Shiryaev | [text](licenses/DenisSergeevitch__agents-best-practices/) |
+| [dextermos-dev/genesis-bounty-hunter](https://github.com/dextermos-dev/genesis-bounty-hunter) | 1 | MIT | Copyright (c) 2026 Dexter Mos (dextermos-dev) | [text](licenses/dextermos-dev__genesis-bounty-hunter/) |
+| [dextradingapp/dextrading-skills](https://github.com/dextradingapp/dextrading-skills) | 2 | MIT | Copyright (c) 2026 DexTrading | [text](licenses/dextradingapp__dextrading-skills/) |
+| [dfinity/icskills](https://github.com/dfinity/icskills) | 46 | Apache-2.0 | Copyright 2025 DFINITY Foundation | [text](licenses/dfinity__icskills/) |
+| [dfm-finance/dfm-agent](https://github.com/dfm-finance/dfm-agent) | 1 | MIT | Copyright (c) 2026 DFM Finance | [text](licenses/dfm-finance__dfm-agent/) |
+| [dineroenlamesa/dineroenlamesa-agent-kit](https://github.com/dineroenlamesa/dineroenlamesa-agent-kit) | 1 | MIT | Copyright (c) 2026 Dinero en la Mesa | [text](licenses/dineroenlamesa__dineroenlamesa-agent-kit/) |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 127 | MIT | Copyright (c) 2026 Donchitos | [text](licenses/Donchitos__Claude-Code-Game-Studios/) |
+| [dotnet/skills](https://github.com/dotnet/skills) | 117 | MIT | Copyright (c) .NET Foundation and Contributors | [text](licenses/dotnet__skills/) |
+| [drcintas/quantum-safe](https://github.com/drcintas/quantum-safe) | 1 | MIT | Copyright (c) 2026 dr_cintas | [text](licenses/drcintas__quantum-safe/) |
+| [drpcorg/drpc-agent-skills](https://github.com/drpcorg/drpc-agent-skills) | 1 | MIT | Copyright (c) 2026 DRPC | [text](licenses/drpcorg__drpc-agent-skills/) |
+| [duneanalytics/skills](https://github.com/duneanalytics/skills) | 1 | MIT | Copyright (c) 2025-2026 Dune Analytics | [text](licenses/duneanalytics__skills/) |
+| [edward-arinin-web-dev/dexe-mcp](https://github.com/edward-arinin-web-dev/dexe-mcp) | 8 | MIT | Copyright (c) 2026 Edward Arinin | [text](licenses/edward-arinin-web-dev__dexe-mcp/) |
+| [eidostein/segnals-mcp](https://github.com/eidostein/segnals-mcp) | 2 | MIT | Copyright (c) 2026 Segnals | [text](licenses/eidostein__segnals-mcp/) |
+| [elfa-ai/elfa-ai-skill](https://github.com/elfa-ai/elfa-ai-skill) | 1 | MIT | Copyright (c) 2026 Elfa AI | [text](licenses/elfa-ai__elfa-ai-skill/) |
+| [elfonius/crypto-portfolio-analysis](https://github.com/elfonius/crypto-portfolio-analysis) | 1 | MIT | Copyright (c) 2026 Crypto Portfolio Analysis contributors | [text](licenses/elfonius__crypto-portfolio-analysis/) |
+| [elfonius/defi-protocol-analysis](https://github.com/elfonius/defi-protocol-analysis) | 1 | MIT | Copyright (c) 2026 DeFi Protocol Analysis contributors | [text](licenses/elfonius__defi-protocol-analysis/) |
+| [elfonius/professional-investor-analysis](https://github.com/elfonius/professional-investor-analysis) | 1 | MIT | Copyright (c) 2026 Professional Investor Analysis contributors | [text](licenses/elfonius__professional-investor-analysis/) |
+| [erhnysr/hermes-turkish-locale](https://github.com/erhnysr/hermes-turkish-locale) | 4 | MIT | Copyright (c) 2026 Erhan Yasar | [text](licenses/erhnysr__hermes-turkish-locale/) |
+| [espectrosint/osint-skill](https://github.com/espectrosint/osint-skill) | 1 | MIT | Copyright (c) 2026 Espectrosint | [text](licenses/espectrosint__osint-skill/) |
+| [ExpertVagabond/sui-mcp-server](https://github.com/ExpertVagabond/sui-mcp-server) | 1 | MIT | Copyright (c) 2026 Matthew Karsten / Purple Squirrel Media | [text](licenses/ExpertVagabond__sui-mcp-server/) |
+| [expo/skills](https://github.com/expo/skills) | 25 | MIT | Copyright (c) 2025-present 650 Industries, Inc. (aka Expo) | [text](licenses/expo__skills/) |
+| [ezequiellech/chainguard-mcp](https://github.com/ezequiellech/chainguard-mcp) | 1 | MIT | Copyright (c) 2026 Ezequiel Lech (ChainGuard Studio) | [text](licenses/ezequiellech__chainguard-mcp/) |
+| [farseensh/earnforge](https://github.com/farseensh/earnforge) | 1 | Apache-2.0 | Copyright 2026 EarnForge Contributors | [text](licenses/farseensh__earnforge/) |
+| [fbsobreira/gotron-mcp](https://github.com/fbsobreira/gotron-mcp) | 2 | GPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/ | [text](licenses/fbsobreira__gotron-mcp/) |
+| [fere-ai/fere-skills](https://github.com/fere-ai/fere-skills) | 9 | MIT | Copyright (c) 2026 FereAI | [text](licenses/fere-ai__fere-skills/) |
+| [foryourhealth111-pixel/Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) | 155 | Apache-2.0, BSD-3-Clause, MIT | Copyright (c) 2026 foryourhealth111-pixel and contributors. | [text](licenses/foryourhealth111-pixel__Vibe-Skills/) |
+| [foundry-rs/foundry](https://github.com/foundry-rs/foundry) | 1 | MIT | Copyright (c) 2021 Georgios Konstantopoulos | [text](licenses/foundry-rs__foundry/) |
+| [fuxuefei1015/96claw-mcp](https://github.com/fuxuefei1015/96claw-mcp) | 1 | MIT | Copyright (c) 2026 96Claw TruthToll | [text](licenses/fuxuefei1015__96claw-mcp/) |
+| [gemachdao/gdex-skill](https://github.com/gemachdao/gdex-skill) | 37 | MIT | Copyright (c) 2026 GemachDAO | [text](licenses/gemachdao__gdex-skill/) |
+| [gentech-labs/gentech-agent-kit](https://github.com/gentech-labs/gentech-agent-kit) | 13 | MIT | Copyright (c) 2026 GenTech Labs | [text](licenses/gentech-labs__gentech-agent-kit/) |
+| [GetStream/Agents](https://github.com/GetStream/Agents) | 51 | Apache-2.0, MIT |  | [text](licenses/GetStream__Agents/) |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 625 | Apache-2.0, Apache-2.0 AND MIT, MIT | Copyright GitHub, Inc. | [text](licenses/github__awesome-copilot/) |
+| [gmgnai/gmgn-skills](https://github.com/gmgnai/gmgn-skills) | 19 | MIT | Copyright (c) 2025 GMGN | [text](licenses/gmgnai__gmgn-skills/) |
+| [GMGNAI/gmgn-skills](https://github.com/GMGNAI/gmgn-skills) | 1 | MIT | Copyright (c) 2025 GMGN | [text](licenses/gmgnai__gmgn-skills/) |
+| [gmx-io/gmx-ai](https://github.com/gmx-io/gmx-ai) | 2 | MIT | Copyright (c) 2024-2025 GMX | [text](licenses/gmx-io__gmx-ai/) |
+| [goat-sdk/goat](https://github.com/goat-sdk/goat) | 1 | MIT | Copyright (c) 2024 Crossmint Inc | [text](licenses/goat-sdk__goat/) |
+| [GoPlausible/algorand-mcp](https://github.com/GoPlausible/algorand-mcp) | 1 | MIT | Copyright (c) 2025 GoPlausible | [text](licenses/GoPlausible__algorand-mcp/) |
+| [gruver87/dup-agent-skills](https://github.com/gruver87/dup-agent-skills) | 13 | MIT | Copyright (c) 2026 Uladzimir Dabranski / DUP Labs | [text](licenses/gruver87__dup-agent-skills/) |
+| [hajekd/crypto-skill](https://github.com/hajekd/crypto-skill) | 1 | MIT | Copyright (c) 2026 crypto-skill contributors | [text](licenses/hajekd__crypto-skill/) |
+| [hashgraph/hedera-agent-kit-js](https://github.com/hashgraph/hedera-agent-kit-js) | 1 | Apache-2.0 |  | [text](licenses/hashgraph__hedera-agent-kit-js/) |
+| [Hashlock-Tech/hashlock-mcp](https://github.com/Hashlock-Tech/hashlock-mcp) | 2 | MIT | Copyright (c) 2026 HashLock Tech | [text](licenses/Hashlock-Tech__hashlock-mcp/) |
+| [HeyElsa/elsa-openclaw](https://github.com/HeyElsa/elsa-openclaw) | 1 | MIT | Copyright (c) 2024 Elsa Team | [text](licenses/HeyElsa__elsa-openclaw/) |
+| [hirakoxv/faucet-bot-builder](https://github.com/hirakoxv/faucet-bot-builder) | 1 | MIT | Copyright (c) 2026 hirakox | [text](licenses/hirakoxv__faucet-bot-builder/) |
+| [hive-intel/hive-crypto-mcp](https://github.com/hive-intel/hive-crypto-mcp) | 1 | MIT | Copyright (c) 2025 Hive Intelligence | [text](licenses/hive-intel__hive-crypto-mcp/) |
+| [hive-intel/hive-sdk](https://github.com/hive-intel/hive-sdk) | 1 | MIT | Copyright (c) 2025 Hive Intelligence | [text](licenses/hive-intel__hive-sdk/) |
+| [Hovsteder/powersun-tron-mcp](https://github.com/Hovsteder/powersun-tron-mcp) | 1 | MIT | Copyright (c) 2025-2026 PowerSun | [text](licenses/Hovsteder__powersun-tron-mcp/) |
+| [hristovdimitri2-hub/kristo-intelligence-6](https://github.com/hristovdimitri2-hub/kristo-intelligence-6) | 1 | MIT | Copyright (c) 2026 hristovdimitri2-hub | [text](licenses/hristovdimitri2-hub__kristo-intelligence-6/) |
+| [hypurrquant/perp-cli](https://github.com/hypurrquant/perp-cli) | 1 | MIT | Copyright (c) 2025-2026 HypurrQuant | [text](licenses/hypurrquant__perp-cli/) |
+| [ianalloway/openclaw-skills](https://github.com/ianalloway/openclaw-skills) | 16 | MIT | Copyright (c) 2026 Ian Alloway | [text](licenses/ianalloway__openclaw-skills/) |
+| [imal1ice/ownerwatch-mcp](https://github.com/imal1ice/ownerwatch-mcp) | 1 | MIT | Copyright (c) 2026 imal1ice | [text](licenses/imal1ice__ownerwatch-mcp/) |
+| [ivaneremeev00/hypertape](https://github.com/ivaneremeev00/hypertape) | 1 | MIT | Copyright (c) 2026 HyperTape | [text](licenses/ivaneremeev00__hypertape/) |
+| [jack1893/rwalp-mcp](https://github.com/jack1893/rwalp-mcp) | 1 | MIT | Copyright (c) 2026 RWA LP Terminal (@Jack18vXv) | [text](licenses/jack1893__rwalp-mcp/) |
+| [jerryliu369/awesome-quant-skills](https://github.com/jerryliu369/awesome-quant-skills) | 35 | GPL-3.0, MIT | Copyright (c) 2026 JerryLiu369 | [text](licenses/jerryliu369__awesome-quant-skills/) |
+| [jiayaoqijia/cryptoskill](https://github.com/jiayaoqijia/cryptoskill) | 1 | AGPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided the stated | [text](licenses/jiayaoqijia__cryptoskill/) |
+| [jiayaoqijia/ottie](https://github.com/jiayaoqijia/ottie) | 25 | AGPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided the stated; Copyright (c) 2026 Ottie contributors | [text](licenses/jiayaoqijia__ottie/) |
+| [jiggy-cadence/realized](https://github.com/jiggy-cadence/realized) | 1 | MIT | Copyright (c) 2026 Jiggy (jiggygm) | [text](licenses/jiggy-cadence__realized/) |
+| [jimbob1414/web3juice-mcp](https://github.com/jimbob1414/web3juice-mcp) | 1 | MIT | Copyright (c) 2026 Web3Juice | [text](licenses/jimbob1414__web3juice-mcp/) |
+| [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | 27 | MIT | Copyright (c) 2026 Terry Jia; Copyright in those texts stays with their authors, translators, editors and | [text](licenses/jtydhr88__screenwriting-skills/) |
+| [jup-ag/agent-skills](https://github.com/jup-ag/agent-skills) | 4 | MIT | Copyright (c) 2026 | [text](licenses/jup-ag__agent-skills/) |
+| [jupnet/gum-cli](https://github.com/jupnet/gum-cli) | 1 | MIT | Copyright (c) 2026 GUM | [text](licenses/jupnet__gum-cli/) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 173 | Apache-2.0, BSD-2-Clause, BSD-3-Clause, CC BY-NC-SA 4.0, CC-BY-4.0, GPL-2.0, GPL-3.0, GPL-3.0-or-later, MIT, PolyForm-Noncommercial-1.0.0 | Copyright (c) 2025 K-Dense Inc. | [text](licenses/K-Dense-AI__scientific-agent-skills/) |
+| [keel-trade/keel-trade](https://github.com/keel-trade/keel-trade) | 10 | MIT | Copyright (c) 2026 Keel | [text](licenses/keel-trade__keel-trade/) |
+| [kevin1chun/robinhood-for-agents](https://github.com/kevin1chun/robinhood-for-agents) | 1 | MIT | Copyright (c) 2025-2026 Kevin Chun | [text](licenses/kevin1chun__robinhood-for-agents/) |
+| [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | 43 | MIT | Copyright (c) Payward, Inc. (Kraken) | [text](licenses/krakenfx__kraken-cli/) |
+| [ksn199ms/cryptoguard](https://github.com/ksn199ms/cryptoguard) | 1 | Apache-2.0 | Copyright 2026 CryptoGuard Contributors | [text](licenses/ksn199ms__cryptoguard/) |
+| [kukapay/chainlink-feeds-mcp](https://github.com/kukapay/chainlink-feeds-mcp) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__chainlink-feeds-mcp/) |
+| [kukapay/crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__crypto-feargreed-mcp/) |
+| [kukapay/crypto-indicators-mcp](https://github.com/kukapay/crypto-indicators-mcp) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__crypto-indicators-mcp/) |
+| [kukapay/cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__cryptopanic-mcp-server/) |
+| [kukapay/dune-analytics-mcp](https://github.com/kukapay/dune-analytics-mcp) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__dune-analytics-mcp/) |
+| [kukapay/funding-rates-mcp](https://github.com/kukapay/funding-rates-mcp) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__funding-rates-mcp/) |
+| [kukapay/hyperliquid-info-mcp](https://github.com/kukapay/hyperliquid-info-mcp) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__hyperliquid-info-mcp/) |
+| [kukapay/uniswap-trader-mcp](https://github.com/kukapay/uniswap-trader-mcp) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__uniswap-trader-mcp/) |
+| [kukapay/whale-tracker-mcp](https://github.com/kukapay/whale-tracker-mcp) | 1 | MIT | Copyright (c) 2025 kukapay | [text](licenses/kukapay__whale-tracker-mcp/) |
+| [Layr-Labs/eigenlayer-mcp-server](https://github.com/Layr-Labs/eigenlayer-mcp-server) | 1 | MIT | Copyright (c) 2025 Vercel, Inc | [text](licenses/Layr-Labs__eigenlayer-mcp-server/) |
+| [lendwise-fi/lendwise-mcp](https://github.com/lendwise-fi/lendwise-mcp) | 1 | MIT | Copyright (c) 2026 Lendwise | [text](licenses/lendwise-fi__lendwise-mcp/) |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 12 | MIT | Copyright (c) 2026 Leonxlnx | [text](licenses/Leonxlnx__taste-skill/) |
+| [leyingwei03-ux/timeblock-x402-intel](https://github.com/leyingwei03-ux/timeblock-x402-intel) | 1 | MIT | Copyright (c) 2026 TimeBlock x402 Contributors | [text](licenses/leyingwei03-ux__timeblock-x402-intel/) |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 59 | LobeHub Community License | Copyright (c) 2024/06/17 - current LobeHub LLC. All rights reserved. | [text](licenses/lobehub__lobehub/) |
+| [logitale/toreador-mcp-server](https://github.com/logitale/toreador-mcp-server) | 3 | MIT | Copyright (c) 2026 Toreador | [text](licenses/logitale__toreador-mcp-server/) |
+| [magnetai/mcp-free-usdc-transfer](https://github.com/magnetai/mcp-free-usdc-transfer) | 1 | MIT | Copyright (c) 2025 Magnet Labs | [text](licenses/magnetai__mcp-free-usdc-transfer/) |
+| [mahmuodmurad/security-pqc-hardening](https://github.com/mahmuodmurad/security-pqc-hardening) | 1 | MIT | Copyright (c) 2026 MahmuodMurad | [text](licenses/mahmuodmurad__security-pqc-hardening/) |
+| [mangrovetechnologies/mangrove-agent](https://github.com/mangrovetechnologies/mangrove-agent) | 1 | MIT | Copyright (c) 2026 Mangrove Technologies | [text](licenses/mangrovetechnologies__mangrove-agent/) |
+| [Marcus-Rug-Intel/rug-munch-mcp](https://github.com/Marcus-Rug-Intel/rug-munch-mcp) | 1 | MIT | Copyright (c) 2026 CryptoRugMunch | [text](licenses/Marcus-Rug-Intel__rug-munch-mcp/) |
+| [markdown-viewer/skills](https://github.com/markdown-viewer/skills) | 1 | CC-BY-4.0 | copyright and certain other rights. Our licenses are | [text](licenses/markdown-viewer__skills/) |
+| [maxmoneycash/hlp-cli](https://github.com/maxmoneycash/hlp-cli) | 1 | MIT | Copyright (c) 2026 hlp.xyz contributors | [text](licenses/maxmoneycash__hlp-cli/) |
+| [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) | 1 | MIT | Copyright (c) 2025 mcpdotdirect | [text](licenses/mcpdotdirect__evm-mcp-server/) |
+| [mcpdotdirect/starknet-mcp-server](https://github.com/mcpdotdirect/starknet-mcp-server) | 1 | MIT | Copyright (c) 2025 mcpdotdirect | [text](licenses/mcpdotdirect__starknet-mcp-server/) |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | 310 | MIT | Copyright (c) 2026 Meng To | [text](licenses/MengTo__Skills/) |
+| [metamask/openclaw-skills](https://github.com/metamask/openclaw-skills) | 84 | MIT | Copyright (c) 2026 MetaMask | [text](licenses/metamask__openclaw-skills/) |
+| [MetaMask/openclaw-skills](https://github.com/MetaMask/openclaw-skills) | 2 | MIT | Copyright (c) 2026 MetaMask | [text](licenses/metamask__openclaw-skills/) |
+| [mncrftfrcnm/mexc-agent-trading-skills](https://github.com/mncrftfrcnm/mexc-agent-trading-skills) | 4 | Apache-2.0 |  | [text](licenses/mncrftfrcnm__mexc-agent-trading-skills/) |
+| [monad-developers/monad-mcp](https://github.com/monad-developers/monad-mcp) | 1 | MIT | Copyright (c) 2025 Vercel, Inc | [text](licenses/monad-developers__monad-mcp/) |
+| [monolithlabs-hub/opindex-agent](https://github.com/monolithlabs-hub/opindex-agent) | 1 | MIT | Copyright (c) 2026 MONOLITH LABS LTD <info@monolithlabs.uk | [text](licenses/monolithlabs-hub__opindex-agent/) |
+| [moonpay/skills](https://github.com/moonpay/skills) | 42 | MIT | Copyright (c) 2026 MoonPay, Inc. | [text](licenses/moonpay__skills/) |
+| [mor-sec/skills](https://github.com/mor-sec/skills) | 3 | MIT | Copyright (c) 2026 mor-sec | [text](licenses/mor-sec__skills/) |
+| [mrnetwork0001/deltr](https://github.com/mrnetwork0001/deltr) | 1 | Apache-2.0 AND MIT |  | [text](licenses/mrnetwork0001__deltr/) |
+| [mshehzadkhan93-web/trade-forensics-agent](https://github.com/mshehzadkhan93-web/trade-forensics-agent) | 1 | MIT | Copyright (c) 2026 mshehzadkhan93-web | [text](licenses/mshehzadkhan93-web__trade-forensics-agent/) |
+| [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 31 | MIT | Copyright (c) 2025 Context Engineering Agent Skills Contributors | [text](licenses/muratcankoylan__Agent-Skills-for-Context-Engineering/) |
+| [mystenlabs/skills](https://github.com/mystenlabs/skills) | 29 | Apache-2.0 |  | [text](licenses/mystenlabs__skills/) |
+| [mystenlabs/walrus-memory](https://github.com/mystenlabs/walrus-memory) | 1 | Apache-2.0 |  | [text](licenses/mystenlabs__walrus-memory/) |
+| [naraprotocol/cryptoslip-sdk](https://github.com/naraprotocol/cryptoslip-sdk) | 1 | MIT | Copyright (c) 2026 NARA Protocol & CryptoSLIP Contributors | [text](licenses/naraprotocol__cryptoslip-sdk/) |
+| [Nayshins/mcp-server-ccxt](https://github.com/Nayshins/mcp-server-ccxt) | 1 | MIT | Copyright (c) 2024 Nayshins | [text](licenses/Nayshins__mcp-server-ccxt/) |
+| [nearai/near-mcp](https://github.com/nearai/near-mcp) | 1 | MIT | Copyright (c) 2025 Near AI | [text](licenses/nearai__near-mcp/) |
+| [nerosaa/usdt-agent-skills-lite](https://github.com/nerosaa/usdt-agent-skills-lite) | 2 | MIT | Copyright (c) 2026 nero-tools | [text](licenses/nerosaa__usdt-agent-skills-lite/) |
+| [NethermindEth/defi-skills](https://github.com/NethermindEth/defi-skills) | 1 | MIT-0 | Copyright (c) 2026 Demerzel Solutions Limited | [text](licenses/NethermindEth__defi-skills/) |
+| [nighttracesec/q-audit](https://github.com/nighttracesec/q-audit) | 1 | MIT | Copyright (c) 2026 Sleyther Javier Perez Delgado | [text](licenses/nighttracesec__q-audit/) |
+| [nirholas/hood-oracle](https://github.com/nirholas/hood-oracle) | 1 | Apache-2.0 | Copyright 2026 nirholas | [text](licenses/nirholas__hood-oracle/) |
+| [nirholas/hookforge](https://github.com/nirholas/hookforge) | 1 | Apache-2.0 | Copyright 2026 HookForge contributors | [text](licenses/nirholas__hookforge/) |
+| [nirholas/usds-city](https://github.com/nirholas/usds-city) | 1 | Apache-2.0 | Copyright 2026 nirholas | [text](licenses/nirholas__usds-city/) |
+| [nirium-protocol/nirium](https://github.com/nirium-protocol/nirium) | 1 | Apache-2.0 | Copyright 2026 Nirium Protocol Contributors | [text](licenses/nirium-protocol__nirium/) |
+| [noditlabs/nodit-mcp-server](https://github.com/noditlabs/nodit-mcp-server) | 1 | Apache-2.0 | Copyright Nodit | [text](licenses/noditlabs__nodit-mcp-server/) |
+| [nojeans/poolproof-mcp](https://github.com/nojeans/poolproof-mcp) | 1 | MIT | Copyright (c) 2026 Poolproof | [text](licenses/nojeans__poolproof-mcp/) |
+| [NVIDIA/skills](https://github.com/NVIDIA/skills) | 553 | Apache-2.0, Apache-2.0 AND CC-BY-4.0, Apache-2.0 AND CC-BY-4.0 AND CC0-1.0, CC-BY-4.0, CC-BY-4.0 AND Apache-2.0 | Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.; copyright and certain other rights. Our licenses are | [text](licenses/NVIDIA__skills/) |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 7 | MIT | Copyright (c) 2026 Steph Ango (@kepano) | [text](licenses/obsidianmd__obsidian-skills/) |
+| [Octav-Labs/octav-api-skill](https://github.com/Octav-Labs/octav-api-skill) | 1 | MIT | Copyright (c) 2026 Octav Labs | [text](licenses/Octav-Labs__octav-api-skill/) |
+| [okx/onchainos-skills](https://github.com/okx/onchainos-skills) | 8 | MIT | Copyright (c) 2026 OKX | [text](licenses/okx__onchainos-skills/) |
+| [omniologynow-rgb/profitspot-mcp](https://github.com/omniologynow-rgb/profitspot-mcp) | 1 | AGPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided the stated | [text](licenses/omniologynow-rgb__profitspot-mcp/) |
+| [onflow/flow-mcp](https://github.com/onflow/flow-mcp) | 1 | MIT | Copyright (c) 2025 Steven Stavrakis | [text](licenses/onflow__flow-mcp/) |
+| [openclaw/agent-skills](https://github.com/openclaw/agent-skills) | 10 | MIT | Copyright (c) 2026 openclaw | [text](licenses/openclaw__agent-skills/) |
+| [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 1 | MIT | Copyright (c) 2016-2026 Zeppelin Group Ltd | [text](licenses/OpenZeppelin__openzeppelin-contracts/) |
+| [OpenZeppelin/openzeppelin-mcp](https://github.com/OpenZeppelin/openzeppelin-mcp) | 1 | AGPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided the stated | [text](licenses/OpenZeppelin__openzeppelin-mcp/) |
+| [oracle/skills](https://github.com/oracle/skills) | 4 | UPL-1.0 | Copyright (c) 2025 Oracle and/or its affiliates. | [text](licenses/oracle__skills/) |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 97 | MIT | Copyright (c) 2025 Claude AI Research Skills Contributors | [text](licenses/Orchestra-Research__AI-Research-SKILLs/) |
+| [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) | 111 | MIT | Copyright (c) 2026 MC Dean | [text](licenses/Owl-Listener__designer-skills/) |
+| [parmasanandgarlic/farmdash-openclaw-skills](https://github.com/parmasanandgarlic/farmdash-openclaw-skills) | 11 | MIT | Copyright (c) 2026 FarmDash Pioneers | [text](licenses/parmasanandgarlic__farmdash-openclaw-skills/) |
+| [pendle-finance/pendle-ai](https://github.com/pendle-finance/pendle-ai) | 7 | MIT | Copyright (c) 2026 Pendle | [text](licenses/pendle-finance__pendle-ai/) |
+| [perspectivefi/spectra-ai](https://github.com/perspectivefi/spectra-ai) | 2 | MIT | Copyright (c) 2026 Perspective | [text](licenses/perspectivefi__spectra-ai/) |
+| [philidor-labs/philidor-mcp](https://github.com/philidor-labs/philidor-mcp) | 6 | MIT | Copyright (c) 2026 Philidor Labs | [text](licenses/philidor-labs__philidor-mcp/) |
+| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 76 | MIT | Copyright (c) 2026 Pawel Huryn | [text](licenses/phuryn__pm-skills/) |
+| [pinax-network/mcp-token-api](https://github.com/pinax-network/mcp-token-api) | 1 | Apache-2.0 |  | [text](licenses/pinax-network__mcp-token-api/) |
+| [pnllabs/pnllabs-mcp](https://github.com/pnllabs/pnllabs-mcp) | 1 | MIT | Copyright (c) 2026 PnL Labs | [text](licenses/pnllabs__pnllabs-mcp/) |
+| [porsenz/finance-calendar-bot](https://github.com/porsenz/finance-calendar-bot) | 1 | MIT | Copyright (c) 2026 PorsenZ | [text](licenses/porsenz__finance-calendar-bot/) |
+| [Portkey-Wallet/ca-agent-skills](https://github.com/Portkey-Wallet/ca-agent-skills) | 1 | MIT | Copyright (c) 2025 Portkey | [text](licenses/Portkey-Wallet__ca-agent-skills/) |
+| [printmoneylab/x402watch](https://github.com/printmoneylab/x402watch) | 1 | Apache-2.0 |  | [text](licenses/printmoneylab__x402watch/) |
+| [priors-agents/priors](https://github.com/priors-agents/priors) | 1 | MIT | Copyright (c) 2026 Priors contributors | [text](licenses/priors-agents__priors/) |
+| [privy-io/privy-agentic-wallets-skill](https://github.com/privy-io/privy-agentic-wallets-skill) | 1 | MIT | Copyright (c) 2026 Horkos, Inc | [text](licenses/privy-io__privy-agentic-wallets-skill/) |
+| [pythia-the-oracle/pythia-oracle-mcp](https://github.com/pythia-the-oracle/pythia-oracle-mcp) | 1 | MIT | Copyright (c) 2026 Pythia Oracle | [text](licenses/pythia-the-oracle__pythia-oracle-mcp/) |
+| [QBT-Labs/openmm-mcp](https://github.com/QBT-Labs/openmm-mcp) | 1 | MIT | Copyright (c) 2024 OpenMM | [text](licenses/QBT-Labs__openmm-mcp/) |
+| [qianyubtc/x-aggregate-data](https://github.com/qianyubtc/x-aggregate-data) | 1 | MIT | Copyright (c) 2026 qianyubtc (蓝不住 lanbuzhu.org) | [text](licenses/qianyubtc__x-aggregate-data/) |
+| [qiu-lingyan/crypto-kline-analyzer](https://github.com/qiu-lingyan/crypto-kline-analyzer) | 1 | MIT | Copyright (c) 2026 Qiu-LingYan | [text](licenses/qiu-lingyan__crypto-kline-analyzer/) |
+| [quiknode-labs/blockchain-skills](https://github.com/quiknode-labs/blockchain-skills) | 1 | MIT | Copyright (c) 2026 QuikNode Inc. | [text](licenses/quiknode-labs__blockchain-skills/) |
+| [rajkaria/hunch-skills](https://github.com/rajkaria/hunch-skills) | 2 | MIT | Copyright (c) 2026 Hunch | [text](licenses/rajkaria__hunch-skills/) |
+| [rawbethwebsites/gold-api-feed](https://github.com/rawbethwebsites/gold-api-feed) | 1 | MIT | Copyright (c) 2026 rawbethwebsites | [text](licenses/rawbethwebsites__gold-api-feed/) |
+| [reddygopalkrishna/trading-skills](https://github.com/reddygopalkrishna/trading-skills) | 21 | MIT | Copyright (c) 2026 reddygopalkrishna | [text](licenses/reddygopalkrishna__trading-skills/) |
+| [rezearcher/greyridge-x402-tools](https://github.com/rezearcher/greyridge-x402-tools) | 1 | MIT | Copyright (c) 2026 Grey Ridge Signals Group LLC | [text](licenses/rezearcher__greyridge-x402-tools/) |
+| [riaomike/crypto-research-agent-skills](https://github.com/riaomike/crypto-research-agent-skills) | 16 | MIT | Copyright (c) 2026 Riao Mike | [text](licenses/riaomike__crypto-research-agent-skills/) |
+| [rustok-org/mcp](https://github.com/rustok-org/mcp) | 1 | MIT | Copyright 2026 Rustok Org | [text](licenses/rustok-org__mcp/) |
+| [s0yabean/macro-regime-data-pipeline](https://github.com/s0yabean/macro-regime-data-pipeline) | 1 | MIT | Copyright (c) 2026 Tony Tong | [text](licenses/s0yabean__macro-regime-data-pipeline/) |
+| [sagteam-dev/swapbridge](https://github.com/sagteam-dev/swapbridge) | 1 | MIT | Copyright (c) 2026 SwapBridge (https://swapbridge.app) | [text](licenses/sagteam-dev__swapbridge/) |
+| [sagteam-dev/xswap](https://github.com/sagteam-dev/xswap) | 2 | MIT | Copyright (c) 2026 sagteam-dev | [text](licenses/sagteam-dev__xswap/) |
+| [sendaifun/solana-agent-kit](https://github.com/sendaifun/solana-agent-kit) | 1 | Apache-2.0 |  | [text](licenses/sendaifun__solana-agent-kit/) |
+| [senpi-ai/senpi-skills](https://github.com/senpi-ai/senpi-skills) | 15 | MIT AND Apache-2.0 | Copyright (c) 2026 Senpi AI Inc. | [text](licenses/senpi-ai__senpi-skills/) |
+| [sentioxyz/sentio-connect](https://github.com/sentioxyz/sentio-connect) | 1 | MIT | Copyright (c) 2026 Sentio | [text](licenses/sentioxyz__sentio-connect/) |
+| [shivamani-ragipani/binance-day-trader-skill](https://github.com/shivamani-ragipani/binance-day-trader-skill) | 12 | MIT | Copyright (c) 2026 binance-day-trader-skill contributors | [text](licenses/shivamani-ragipani__binance-day-trader-skill/) |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 18 | Apache-2.0 |  | [text](licenses/Shubhamsaboo__awesome-llm-apps/) |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,398 | AGPL-3.0, AGPL-3.0-or-later, Apache-2.0, Apache-2.0 AND CC-BY-4.0, Apache-2.0 AND MIT, Apache-2.0 OR MIT, BSD-3-Clause, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0, CC-BY-NC-SA-4.0, CC-BY-SA-4.0, CC0-1.0, FSL-1.1-ALv2, GPL-3.0, GPL-3.0-or-later, LicenseRef-Treg, MIT, MIT AND CC-BY-4.0, MIT OR Apache-2.0, MIT-0 | Copyright (c) 2026 Antigravity User | [text](licenses/sickn33__agentic-awesome-skills/) |
+| [simianx-ai/simianx-skills](https://github.com/simianx-ai/simianx-skills) | 1 | MIT | Copyright (c) 2026 SimianX | [text](licenses/simianx-ai__simianx-skills/) |
+| [smukh/agentic-wallet](https://github.com/smukh/agentic-wallet) | 1 | AGPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided the stated | [text](licenses/smukh__agentic-wallet/) |
+| [social-media-skills/skills](https://github.com/social-media-skills/skills) | 106 | MIT | Copyright (c) 2026 Frank Heijdenrijk | [text](licenses/social-media-skills__skills/) |
+| [speedalchemistremain/ermxve](https://github.com/speedalchemistremain/ermxve) | 1 | MIT | Copyright (c) 2026 Pedro Braiti | [text](licenses/speedalchemistremain__ermxve/) |
+| [sperax/sperax-skills](https://github.com/sperax/sperax-skills) | 40 | MIT | Copyright (c) 2026 Sperax Foundation | [text](licenses/sperax__sperax-skills/) |
+| [sriharideveloper/thamara-mcp](https://github.com/sriharideveloper/thamara-mcp) | 1 | MIT | Copyright (c) 2026 Srihari Muralikrishnan | [text](licenses/sriharideveloper__thamara-mcp/) |
+| [StanleytheGoat/aegis](https://github.com/StanleytheGoat/aegis) | 1 | MIT | Copyright (c) 2026 Aegis | [text](licenses/StanleytheGoat__aegis/) |
+| [steyble/steyble-mcp](https://github.com/steyble/steyble-mcp) | 1 | MIT | Copyright (c) 2026 Steyble | [text](licenses/steyble__steyble-mcp/) |
+| [strangelove-ventures/web3-mcp](https://github.com/strangelove-ventures/web3-mcp) | 1 | Apache-2.0 |  | [text](licenses/strangelove-ventures__web3-mcp/) |
+| [tatumio/blockchain-mcp](https://github.com/tatumio/blockchain-mcp) | 1 | MIT | Copyright (c) 2025 Tatum | [text](licenses/tatumio__blockchain-mcp/) |
+| [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) | 92 | CC-BY-4.0, MIT, MIT AND CC-BY-4.0 | Copyright (c) 2026 Tech Leads Club | [text](licenses/tech-leads-club__agent-skills/) |
+| [theatharv31/quant-research-skills](https://github.com/theatharv31/quant-research-skills) | 16 | MIT | Copyright (c) 2026 Theatharv31 | [text](licenses/theatharv31__quant-research-skills/) |
+| [ticklayer/spreadlayer](https://github.com/ticklayer/spreadlayer) | 1 | MIT | Copyright (c) 2026 TickLayer | [text](licenses/ticklayer__spreadlayer/) |
+| [tljooo1130-lab/crypto-deleverage-watch](https://github.com/tljooo1130-lab/crypto-deleverage-watch) | 1 | MIT | Copyright (c) 2026 crypto-deleverage-watch contributors | [text](licenses/tljooo1130-lab__crypto-deleverage-watch/) |
+| [tokpie/crypto-founder-skills](https://github.com/tokpie/crypto-founder-skills) | 7 | MIT | Copyright (c) 2026 Tokpie | [text](licenses/tokpie__crypto-founder-skills/) |
+| [TomorrowDAOProject/tomorrowDAO-skill](https://github.com/TomorrowDAOProject/tomorrowDAO-skill) | 1 | MIT | Copyright (c) 2026 TomorrowDAO | [text](licenses/TomorrowDAOProject__tomorrowDAO-skill/) |
+| [toreva/kit](https://github.com/toreva/kit) | 1 | MIT | Copyright (c) 2026 Toreva Pty Ltd | [text](licenses/toreva__kit/) |
+| [TradeRouter/trade-router-mcp](https://github.com/TradeRouter/trade-router-mcp) | 1 | MIT | Copyright (c) 2026 Trade Router | [text](licenses/TradeRouter__trade-router-mcp/) |
+| [trailofbits/skills](https://github.com/trailofbits/skills) | 1 | CC-BY-4.0 | copyright and certain other rights. Our licenses are | [text](licenses/trailofbits__skills/) |
+| [trailofbits/slither-mcp](https://github.com/trailofbits/slither-mcp) | 1 | AGPL-3.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided the stated | [text](licenses/trailofbits__slither-mcp/) |
+| [tuantqse90/chordsi](https://github.com/tuantqse90/chordsi) | 63 | MIT | Copyright (c) 2026 Chord | [text](licenses/tuantqse90__chordsi/) |
+| [tuantqse90/moltnode-mcp](https://github.com/tuantqse90/moltnode-mcp) | 2 | MIT | Copyright (c) 2026 nullshift labs | [text](licenses/tuantqse90__moltnode-mcp/) |
+| [udotcash/agents](https://github.com/udotcash/agents) | 1 | MIT | Copyright (c) 2026 U.CASH | [text](licenses/udotcash__agents/) |
+| [Uniswap/uniswap-ai](https://github.com/Uniswap/uniswap-ai) | 18 | MIT | Copyright (c) 2026 Uniswap Labs | [text](licenses/Uniswap__uniswap-ai/) |
+| [unitxfi/unitx-mcp](https://github.com/unitxfi/unitx-mcp) | 1 | MIT | Copyright (c) 2026 UnitX | [text](licenses/unitxfi__unitx-mcp/) |
+| [unix0linux/sasan-skills](https://github.com/unix0linux/sasan-skills) | 26 | MIT | Copyright (c) 2026 Sasan | [text](licenses/unix0linux__sasan-skills/) |
+| [uzairansaruzi/robinhood-agent-skill](https://github.com/uzairansaruzi/robinhood-agent-skill) | 1 | MIT | Copyright (c) 2025 Uzair Ansar | [text](licenses/uzairansaruzi__robinhood-agent-skill/) |
+| [veildotcash/veildotcash-sdk](https://github.com/veildotcash/veildotcash-sdk) | 1 | MIT | Copyright (c) 2026 Veil Cash | [text](licenses/veildotcash__veildotcash-sdk/) |
+| [veltra-agent/veltra-agent](https://github.com/veltra-agent/veltra-agent) | 2 | MIT | Copyright (c) 2026 Veltra | [text](licenses/veltra-agent__veltra-agent/) |
+| [vike-io/vike-data-cli](https://github.com/vike-io/vike-data-cli) | 84 | MIT | Copyright (c) 2026 vike.io | [text](licenses/vike-io__vike-data-cli/) |
+| [viper402dev/viper402](https://github.com/viper402dev/viper402) | 1 | MIT | Copyright (c) 2026 Viper402 | [text](licenses/viper402dev__viper402/) |
+| [viprasol-tech/defi-protocol-review](https://github.com/viprasol-tech/defi-protocol-review) | 1 | MIT | Copyright (c) 2025 Viprasol Tech Private Limited | [text](licenses/viprasol-tech__defi-protocol-review/) |
+| [viprasol-tech/onchain-forensics](https://github.com/viprasol-tech/onchain-forensics) | 1 | MIT | Copyright (c) 2025 Viprasol Tech Private Limited | [text](licenses/viprasol-tech__onchain-forensics/) |
+| [viprasol-tech/tokenomics-review](https://github.com/viprasol-tech/tokenomics-review) | 1 | MIT | Copyright (c) 2025 Viprasol Tech Private Limited | [text](licenses/viprasol-tech__tokenomics-review/) |
+| [viprasol-tech/wallet-security-review](https://github.com/viprasol-tech/wallet-security-review) | 1 | MIT | Copyright (c) 2025 Viprasol Tech Private Limited | [text](licenses/viprasol-tech__wallet-security-review/) |
+| [viraj124/agentic-bets](https://github.com/viraj124/agentic-bets) | 2 | MIT | Copyright (c) 2023 BuidlGuidl | [text](licenses/viraj124__agentic-bets/) |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 32 | AGPL-3.0, Apache-2.0 | Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/; copyright on the Program, and are irrevocable provided provided the stated | [text](licenses/volcengine__OpenViking/) |
+| [warden-protocol/warden-mcp](https://github.com/warden-protocol/warden-mcp) | 1 | MIT | Copyright (c) 2026 ProtoWardo Ltd | [text](licenses/warden-protocol__warden-mcp/) |
+| [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | 26 | MIT |  | named in the project, no file of its own |
+| [worldliberty/agentpay-sdk](https://github.com/worldliberty/agentpay-sdk) | 1 | MIT | Copyright (c) 2026 World Liberty Financial LLC | [text](licenses/worldliberty__agentpay-sdk/) |
+| [wshobson/agents](https://github.com/wshobson/agents) | 131 | MIT | Copyright (c) 2024 Seth Hobson | [text](licenses/wshobson__agents/) |
+| [xinyuzjj/bazz.agent](https://github.com/xinyuzjj/bazz.agent) | 20 | MIT | Copyright (c) 2026 xinyuzjj | [text](licenses/xinyuzjj__bazz.agent/) |
+| [yejiming/web3-awesome-skills](https://github.com/yejiming/web3-awesome-skills) | 1 | MIT | Copyright (c) 2026 Jiming Ye | [text](licenses/yejiming__web3-awesome-skills/) |
+| [zcashswap/crypto-swap-no-kyc-mcp](https://github.com/zcashswap/crypto-swap-no-kyc-mcp) | 2 | MIT | Copyright (c) Zcash Swap | [text](licenses/zcashswap__crypto-swap-no-kyc-mcp/) |
+| [zhang-zac/flap-sh](https://github.com/zhang-zac/flap-sh) | 1 | MIT | Copyright (c) 2026 Flap | [text](licenses/zhang-zac__flap-sh/) |
+| [zubair-trabzada/ai-crypto-claude](https://github.com/zubair-trabzada/ai-crypto-claude) | 1 | MIT | Copyright (c) 2026 Zubair Trabzada | [text](licenses/zubair-trabzada__ai-crypto-claude/) |
+
+## What Cheezer AI changed
+
+Cheezer AI changed the files taken from these projects: their front matter, their names and
+descriptions, the references from one skill to another, the instructions and code that report
+how much a skill is used, which are left out, and mistakes in links and commands. A changed
+file of an Apache-2.0 item says so in its last line. In the
+skill collection every changed text says so in it; scripts were repaired, notes and warnings added, and files that did not
+belong to a skill left out.

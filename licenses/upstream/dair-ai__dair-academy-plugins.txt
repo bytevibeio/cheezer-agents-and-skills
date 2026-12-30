@@ -1,0 +1,5 @@
+https://github.com/dair-ai/dair-academy-plugins/blob/main/README.md#license
+
+## License
+
+Licensed under the [MIT License](./LICENSE). The root `LICENSE` covers the entire marketplace, and each plugin also includes its own `LICENSE` file.

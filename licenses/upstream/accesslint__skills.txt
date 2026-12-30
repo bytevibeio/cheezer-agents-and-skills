@@ -1,0 +1,5 @@
+https://github.com/accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/README.md
+
+## License
+
+MIT

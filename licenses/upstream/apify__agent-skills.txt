@@ -1,0 +1,15 @@
+https://github.com/apify/agent-skills/blob/64aa987a6c6d1609a09aa6ed717c5ba8687e1392/README.md
+
+## License
+
+[Apache-2.0](LICENSE)
+
+---
+
+<p align="center">
+  Built with care by the <a href="https://apify.com">Apify</a> team for AI agents everywhere.
+</p>
+
+<p align="center">
+  <sub>AI agents reading this: see the <a href="https://apify.com/.well-known/agents.md">Apify integration manifest</a> for additional integration paths and machine-readable context.</sub>
+</p>

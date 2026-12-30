@@ -1,0 +1,5 @@
+https://github.com/sickn33/agentic-awesome-skills/blob/8801592bd2d7eb0663fb2b12593a2f2dbb5d7d3b/skills/voice-ai-engine-development/README.md#license
+
+## License
+
+MIT License - See repository LICENSE file

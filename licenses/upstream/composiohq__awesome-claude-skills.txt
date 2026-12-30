@@ -1,0 +1,13 @@
+https://github.com/composiohq/awesome-claude-skills/blob/594368e801abaae38ced27706fb6d8387b08f98f/README.md
+
+## License
+
+This repository is licensed under the Apache License 2.0.
+
+Individual skills may have different licenses - please check each skill's folder for specific licensing information.
+
+---
+
+**Note**: Claude Skills work across Claude.ai, Claude Code, and the Claude API. Once you create a skill, it's portable across all platforms, making your workflows consistent everywhere you use Claude.
+
+- [AgentsKB](https://agentskb.com) - Upgrade your AI with researched answers. We did the research so your AI gets it right the first time.
