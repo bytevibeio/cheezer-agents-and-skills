@@ -243,4 +243,4 @@ Read these references only after canonical launch or when maintaining the repo:
 - Updated: 2026-11-04
 - Primary contract metadata: `core/skill-contracts/v1/vibe.json`
 
-<!-- Changed by Cheezer AI, 2026-12-29: small code repairs; name of another skill corrected -->
+<!-- Changed by Cheezer AI, 2026-12-31: small code repairs; name of another skill corrected; names of renamed skills updated -->

@@ -200,7 +200,7 @@
         "setup-style or unrelated utility skills leak into the shortlist"
       ],
       "known_bad_shortlist_examples": [
-        "setup-matt-pocock-skills"
+        "setup-engineering-skills"
       ],
       "missing_module_contract": {
         "coverage_source": "selected_or_public_shortlist",
