@@ -1,6 +1,6 @@
 # QA & review
 
-665 skills. [All categories](../skills/README.md)
+663 skills. [All categories](../skills/README.md)
 
 | Skill | What it does | License |
 | --- | --- | --- |
@@ -216,7 +216,6 @@
 | [Dump Collect](../skills/dump-collect/SKILL.md) | Configures and collects crash dumps for modern .NET apps on Linux, macOS, Windows and containers. | MIT |
 | [Dynamo Frontend Benchmark](../skills/dynamo-frontend-benchmark/SKILL.md) | Benchmarks and profiles the local Dynamo frontend against mock workers using aiperf load and saved profiling artifacts. | Apache-2.0 |
 | [E2E](../skills/e2e/SKILL.md) | Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with exact assertions, replaying cached agent steps without model calls. _Needs: key:Vercel AI Gateway._ | Apache-2.0 |
-| [E2E Flakiness Patterns](../skills/e2e-flakiness-patterns/SKILL.md) | Deprecated. Use testing/extension-testing instead — E2E flakiness catalog via references/e2e/flakiness.md (enter through references/e2e.md → maintain.md). Kept as a redirect stub for older installs and --include paths. | MIT |
 | [E2E Testing](../skills/e2e-testing/SKILL.md) | End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser testing, and CI/CD integration. | MIT |
 | [Effect Antipattern Scan](../skills/effect-antipattern-scan/SKILL.md) | Reviews pull request diffs for React useEffect anti-patterns, including timers, fetches and event listeners. | MIT |
 | [Effect Smol Test Development](../skills/effect-smol-test-development/SKILL.md) | Add focused Vitest and Tstyche coverage for Effect runtime behavior and public type inference. | MIT |
@@ -345,7 +344,6 @@
 | [Memory Leak](../skills/memory-leak/SKILL.md) | Finds or disproves a memory leak in JavaScript or TypeScript code. | MIT |
 | [Message Link Rendering](../skills/message-link-rendering/SKILL.md) | Diagnose why a hostname stays plain text or becomes an HTTP link in a message. Compare saved Markdown or HTML samples and renderer settings offline. | MIT AND CC-BY-4.0 |
 | [Messageformat2 Variable Contract Testing](../skills/messageformat2-variable-contract-testing/SKILL.md) | Use a pinned MessageFormat 2 formatter to verify caller variables, built-in plural selection, rendered text and diagnostics offline. | CC-BY-4.0 |
-| [MetaMask Official E2E Testing](../skills/metamask-official-e2e-testing/SKILL.md) | Deprecated. Use testing/extension-testing instead — Selenium E2E via references/e2e.md. Kept as a redirect stub for older installs and --include paths. For MetaMask Mobile, use testing/mobile-testing. | MIT |
 | [Microbenchmarking](../skills/microbenchmarking/SKILL.md) | Guides authoring, configuring, running, and reviewing BenchmarkDotNet microbenchmarks for .NET code. | MIT |
 | [Migrate](../skills/migrate/SKILL.md) | Use when moving tests from Cypress or Selenium to Playwright ('migrate tests', 'convert tests', 'replace selenium'). _Needs: subagents._ | MIT |
 | [Migrate MSTest V1v2 to V3](../skills/migrate-mstest-v1v2-to-v3/SKILL.md) | Guides migration of an MSTest v1/v2 project to MSTest v3 while preserving VSTest and MTP. | MIT |

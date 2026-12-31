@@ -1,6 +1,6 @@
 # Engineering workflows
 
-484 skills. [All categories](../skills/README.md)
+482 skills. [All categories](../skills/README.md)
 
 | Skill | What it does | License |
 | --- | --- | --- |
@@ -60,7 +60,6 @@
 | [Capture a Lesson as a Minimal Repro](../skills/capture-a-lesson-as-a-minimal-repro/SKILL.md) | Use when a surprising bug or outage should be remembered. Reduces the incident to a committed 5-line reproducer plus the one-line rule, so the lesson is teachable and replayable instead of a story in chat. | MIT |
 | [Capture PR Offer](../skills/capture-pr-offer/SKILL.md) | Assesses whether a pull request has user-visible UI changes and decides whether to capture, offer, or skip a visual demo. | Apache-2.0 |
 | [Capture Share](../skills/capture-share/SKILL.md) | Uploads approved demo videos or screenshots and formats single-item or Before/After Markdown for GitHub pull requests and GitLab merge requests. _Needs: key:GitHub, key:GitLab._ | Apache-2.0 |
-| [Changelog](../skills/changelog/SKILL.md) | Old name of /write-changelog. Prints one line, then runs /write-changelog. | MIT |
 | [Changelog Entry](../skills/changelog-entry/SKILL.md) | Generate a properly formatted CHANGELOG.md entry in Keep a Changelog format from a commit range or PR. Groups changes into Added/Changed/Deprecated/Removed/Fixed/Security categories and outputs a ready-to-paste block. | CC-BY-4.0 |
 | [Changelog Generator](../skills/changelog-generator/SKILL.md) | Write release notes and CHANGELOG.md from commits and pick the next semver version. | MIT |
 | [Changeset](../skills/changeset/SKILL.md) | Create a changeset entry to document a version bump and changelog for the current changes | MIT |
@@ -385,7 +384,6 @@
 | [Sentry Style Commits](../skills/sentry-style-commits/SKILL.md) | Prepare or create commits using Sentry-style message conventions when the repository requests them; inspect staged scope and honor its protected branch workflow. | Apache-2.0 |
 | [Sequence Plan Around Risky Assumptions](../skills/sequence-plan-around-risky-assumptions/SKILL.md) | Use when a plan has both risky unknowns and safe known work and you must choose an order. Starts the highest-uncertainty and longest-lead items first so failures surface while there is still time to react. | MIT |
 | [Set Up the Engineering Skills](../skills/setup-engineering-skills/SKILL.md) | Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills. | MIT |
-| [Settings](../skills/settings/SKILL.md) | Old name of /project-settings. Prints one line, then runs /project-settings. | MIT |
 | [Setup](../skills/setup/SKILL.md) | Use for /autoresearch-agent:setup, or to start a new autoresearch experiment: target, eval command, metric, direction, evaluator. | MIT |
 | [Sharp Coder](../skills/sharp-coder/SKILL.md) | Two-layer performance skill combining disciplined THINK layer (surgical edits, simplicity) and terse SPEAK layer (caveman compression). Triggers on requests for brevity, token efficiency, or disciplined coding. | CC-BY-4.0 |
 | [Shift Brief](../skills/shift-brief/SKILL.md) | Packages a local subtask into a self-contained, sanitized handoff bundle for another person's agent. _Needs: subagents._ | Apache-2.0 |

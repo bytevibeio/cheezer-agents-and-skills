@@ -2,6 +2,14 @@
 
 Updates of Cheezer AI's agents, skills and presets, newest first.
 
+## 2026-12-31 · 25 skills removed from the repository
+
+This update removes 25 skills, mostly in Crypto & trading, along with Changelog, Help, Settings, E2E Flakiness Patterns, and MetaMask Official E2E Testing. The repository now holds 931 agents, 10,346 skills, 37 role packs, and 231 task presets.
+
+### Removed
+
+- Skills (25): AI Crypto Claude, Alertio MCP, Bitget Wallet MCP, Bybit Trading (Deprecated), Cerebrus Pulse MCP, Changelog, E2E Flakiness Patterns, EVM Chains MCP Server, Help, Hive SDK, Hyperliquid Perps, Kit, MCP Server MCP Server, MetaMask Official E2E Testing, OpenMM MCP, Polymarket Agent MCP, Powersun TRON MCP, Profitspot MCP, Pythia Oracle MCP, Rug Munch MCP, Settings, Sui MCP Server, Trade Router MCP, Web3 Awesome Skills, X402watch
+
 ## 2026-12-31 · Refreshed text and cards for 110+ skills
 
 This update refreshes the text and cards for more than 100 skills, including Code Review, Prompt Engineer, Ads, Brainstorming, and Deep Research Framework. The repository now holds 931 agents, 10,371 skills, 37 role packs, and 231 task presets.

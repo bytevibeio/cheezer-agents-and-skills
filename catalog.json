@@ -3,7 +3,7 @@
   "homepage": "https://cheezer.ai",
   "counts": {
     "agents": 931,
-    "skills": 10371,
+    "skills": 10346,
     "packs": 37,
     "tasks": 231
   },
@@ -62479,21 +62479,6 @@
       ]
     },
     {
-      "slug": "ai-crypto-claude",
-      "name": "AI Crypto Claude",
-      "description": "AI crypto research engine for Claude Code. Analyze tokens across on-chain, tokenomics, sentiment, technical & fundamental dimensions. DeFi analysis, narrative tracking, token screening, PDF reports. 1",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/ai-crypto-claude",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "ai-debt-detector",
       "name": "AI Debt Detector",
       "description": "Audits AI-generated code for hidden debt such as missing error handling and orphaned resources.",
@@ -64358,23 +64343,6 @@
       "files": [
         "SKILL.md",
         "references/details.md"
-      ]
-    },
-    {
-      "slug": "alertio-mcp",
-      "name": "Alertio MCP",
-      "description": "DeFi lending risk MCP server — scan any Ethereum wallet across Aave V3/V4, Spark, Morpho Blue, and Euler V2. Health factors, liquidation risk, and collateral drop simulation. No API key required.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:alertio"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/alertio-mcp",
-      "files": [
-        "SKILL.md"
       ]
     },
     {
@@ -80007,23 +79975,6 @@
       ]
     },
     {
-      "slug": "bitget-wallet-mcp",
-      "name": "Bitget Wallet MCP",
-      "description": "MCP server for Bitget Wallet DEX aggregator — token info, swap quotes, calldata generation, and transaction submission across 10+ chains.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:bitget-wallet"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/bitget-wallet-mcp",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "bittensor-sdk",
       "name": "Bittensor SDK",
       "description": "Complete Bittensor Python SDK reference covering wallets, staking, subnets, metagraph queries, and related operations.",
@@ -87010,22 +86961,6 @@
       ]
     },
     {
-      "slug": "bybit-trading-deprecated",
-      "name": "Bybit Trading (Deprecated)",
-      "description": "Bybit AI Trading Skill — deprecated",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [],
-      "license": "MIT-0",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/bybit-trading-deprecated",
-      "files": [
-        "SKILL.md",
-        "skill-card.md"
-      ]
-    },
-    {
       "slug": "c-level-agents",
       "name": "C Level Agents",
       "description": "Use when the founder wants a virtual executive team or a /c-level-agents command. Lists the 13 C-suite agents and 21 commands and routes multi-role decisions.",
@@ -89438,23 +89373,6 @@
       ]
     },
     {
-      "slug": "cerebrus-pulse-mcp",
-      "name": "Cerebrus Pulse MCP",
-      "description": "MCP server for real-time crypto intelligence — 15 tools for technical analysis, liquidation heatmaps, market stress, funding rates across 50+ Hyperliquid perpetuals. CLI + MCP. x402 micropayments.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:cerebrus-pulse"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/cerebrus-pulse-mcp",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "certified-variables",
       "name": "Certified Variables",
       "description": "Explains how to serve cryptographically verified query responses using Merkle trees and subnet BLS signatures.",
@@ -89921,21 +89839,6 @@
       "files": [
         "SKILL.md",
         "references/change-playbook.md"
-      ]
-    },
-    {
-      "slug": "changelog",
-      "name": "Changelog",
-      "description": "Old name of /write-changelog. Prints one line, then runs /write-changelog.",
-      "category": "engineering-workflows",
-      "tags": [],
-      "needs": [],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/changelog",
-      "files": [
-        "SKILL.md"
       ]
     },
     {
@@ -120136,27 +120039,6 @@
       ]
     },
     {
-      "slug": "e2e-flakiness-patterns",
-      "name": "E2E Flakiness Patterns",
-      "description": "Deprecated. Use testing/extension-testing instead — E2E flakiness catalog via references/e2e/flakiness.md (enter through references/e2e.md → maintain.md). Kept as a redirect stub for older installs and --include paths.",
-      "category": "qa-review",
-      "tags": [],
-      "needs": [],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/e2e-flakiness-patterns",
-      "files": [
-        "LICENSE",
-        "SKILL.md",
-        "references/e2e.md",
-        "references/e2e/flakiness.md",
-        "references/e2e/maintain.md",
-        "references/e2e/pom-antipatterns.md",
-        "repos/metamask-extension.md"
-      ]
-    },
-    {
       "slug": "e2e-testing",
       "name": "E2E Testing",
       "description": "End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser testing, and CI/CD integration.",
@@ -124203,23 +124085,6 @@
       "files": [
         "SKILL.md",
         "references/conflicts.md"
-      ]
-    },
-    {
-      "slug": "evm-chains-mcp-server",
-      "name": "EVM Chains MCP Server",
-      "description": "🚀 Explore the EVM Chains MCP Server, offering 111 tools across 7 EVM networks for a complete DeFi experience.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:evm-chains"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/evm-chains-mcp-server",
-      "files": [
-        "SKILL.md"
       ]
     },
     {
@@ -142481,21 +142346,6 @@
       ]
     },
     {
-      "slug": "help",
-      "name": "Help",
-      "description": "Old name of /next-step. Prints one line, then runs /next-step.",
-      "category": "agent-building",
-      "tags": [],
-      "needs": [],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/help",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "helpdesk-automation",
       "name": "Helpdesk Automation",
       "description": "Automate HelpDesk tasks via Rube MCP (Composio): list tickets, manage views, use canned responses, and configure custom fields. Always search tools first for current schemas.",
@@ -143028,23 +142878,6 @@
       "featured": false,
       "whenToUse": "",
       "path": "skills/hive-mind-advanced",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "slug": "hive-sdk",
-      "name": "Hive SDK",
-      "description": "Institutional-grade crypto market infrastructure for AI agents — 376+ tools, 10 categories, 9 providers (CoinGecko, DefiLlama, Moralis, GoldRush, Codex, GoPlus, Helius, Tenderly, CCXT). MCP server + C",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:hive-sdk"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/hive-sdk",
       "files": [
         "SKILL.md"
       ]
@@ -146345,24 +146178,6 @@
         "ATTRIBUTION.md",
         "LICENSE",
         "SKILL.md"
-      ]
-    },
-    {
-      "slug": "hyperliquid-perps",
-      "name": "Hyperliquid Perps",
-      "description": "Paper and live perpetual futures trading on Hyperliquid. Smart leverage (1x/3x/5x based on signal strength), OBV divergence, auto-stop-loss.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "key:Hyperliquid"
-      ],
-      "license": "MIT-0",
-      "featured": false,
-      "whenToUse": "Use for Hyperliquid trading, perp automation, or leverage management.",
-      "path": "skills/hyperliquid-perps",
-      "files": [
-        "SKILL.md",
-        "skill-card.md"
       ]
     },
     {
@@ -154883,21 +154698,6 @@
         "apps.md",
         "core.md",
         "evals/evals.json"
-      ]
-    },
-    {
-      "slug": "kit",
-      "name": "Kit",
-      "description": "Non-custodial execution primitives for DeFi. SDK, CLI, MCP server, and skills for agents and developers. Best-execution routing across venues. Starting with Solana perps — extending to options, predic",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/kit",
-      "files": [
-        "SKILL.md"
       ]
     },
     {
@@ -165582,23 +165382,6 @@
       ]
     },
     {
-      "slug": "mcp-server-mcp-server",
-      "name": "MCP Server MCP Server",
-      "description": "MCP server for Arcadia Finance. Manage concentrated liquidity positions with built-in leverage, automated rebalancing, and yield optimization on Base, Optimism, and Unichain.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:arcadia-finance"
-      ],
-      "license": "AGPL-3.0",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/mcp-server-mcp-server",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "mcp-server-security",
       "name": "MCP Server Security",
       "description": "Secure Model Context Protocol (MCP) servers with transport encryption, tool authorization, input validation, and audit logging for safe AI agent integrations.",
@@ -167081,25 +166864,6 @@
         "LICENSE",
         "SKILL.md",
         "repos/metamask-mobile.md"
-      ]
-    },
-    {
-      "slug": "metamask-official-e2e-testing",
-      "name": "MetaMask Official E2E Testing",
-      "description": "Deprecated. Use testing/extension-testing instead — Selenium E2E via references/e2e.md. Kept as a redirect stub for older installs and --include paths. For MetaMask Mobile, use testing/mobile-testing.",
-      "category": "qa-review",
-      "tags": [],
-      "needs": [],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/metamask-official-e2e-testing",
-      "files": [
-        "LICENSE",
-        "SKILL.md",
-        "references/appium-e2e.md",
-        "references/e2e.md",
-        "repos/metamask-extension.md"
       ]
     },
     {
@@ -182453,24 +182217,6 @@
       ]
     },
     {
-      "slug": "openmm-mcp",
-      "name": "OpenMM MCP",
-      "description": "MCP server giving AI agents real crypto trading capabilities. 13+ tools for market data, order execution, grid strategies, and portfolio management across 4 exchanges",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:openmm",
-        "key:Crypto exchange"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/openmm-mcp",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "openpiv",
       "name": "Openpiv",
       "description": "Analyzes fluid flow from PIV image pairs, extracting velocity fields and turbulence statistics.",
@@ -190143,23 +189889,6 @@
       ]
     },
     {
-      "slug": "polymarket-agent-mcp",
-      "name": "Polymarket Agent MCP",
-      "description": "The most comprehensive MCP server for Polymarket — 48 tools spanning direct trading, market discovery, smart money tracking, copy trading, backtesting, risk management, and portfolio optimization. Wor",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:polymarket-agent"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/polymarket-agent-mcp",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "polymarket-api",
       "name": "Polymarket API",
       "description": "Query Polymarket prediction markets.",
@@ -191570,23 +191299,6 @@
       "path": "skills/powershell-windows",
       "files": [
         "LICENSE",
-        "SKILL.md"
-      ]
-    },
-    {
-      "slug": "powersun-tron-mcp",
-      "name": "Powersun TRON MCP",
-      "description": "TRON Energy & Bandwidth MCP Server + DEX Swap Aggregator for AI agents. 27 tools: self-service onboarding, buy/sell TRON resources, swap tokens on SunSwap DEX via MCP, REST API, or HTTP 402. Only 10%",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:powersun-tron"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/powersun-tron-mcp",
-      "files": [
         "SKILL.md"
       ]
     },
@@ -193906,23 +193618,6 @@
         "LICENSE",
         "SKILL.md",
         "references/evidence-schema.md"
-      ]
-    },
-    {
-      "slug": "profitspot-mcp",
-      "name": "Profitspot MCP",
-      "description": "Cross-chain DeFi intelligence MCP server — Bloomberg Terminal for AI agents. 86 chains, 6500+ pools, risk scoring, Monte Carlo sims, whale tracking.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:profitspot"
-      ],
-      "license": "AGPL-3.0",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/profitspot-mcp",
-      "files": [
-        "SKILL.md"
       ]
     },
     {
@@ -196748,23 +196443,6 @@
       "files": [
         "SKILL.md",
         "reference/playbook.md"
-      ]
-    },
-    {
-      "slug": "pythia-oracle-mcp",
-      "name": "Pythia Oracle MCP",
-      "description": "Every smart contract deserves intelligence, not just data. MCP server for on-chain calculated indicators (EMA, RSI, VWAP, Bollinger, volatility) via Chainlink.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:pythia-oracle"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/pythia-oracle-mcp",
-      "files": [
-        "SKILL.md"
       ]
     },
     {
@@ -207786,23 +207464,6 @@
       ]
     },
     {
-      "slug": "rug-munch-mcp",
-      "name": "Rug Munch MCP",
-      "description": "MCP server for Marcus Rug Intel — 19 tools for crypto token risk analysis, rug pull detection, and AI forensics. Works with Claude Desktop, Cursor, Windsurf.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:rug-munch"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/rug-munch-mcp",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "run-a-blameless-postmortem",
       "name": "Run a Blameless Postmortem",
       "description": "Use when an incident has ended and a write-up is required — produces a postmortem with contributing factors and action items that each carry an owner, a date and a measurable outcome.",
@@ -216149,21 +215810,6 @@
       "path": "skills/setsuzei-japan-tax-savings",
       "files": [
         "LICENSE",
-        "SKILL.md"
-      ]
-    },
-    {
-      "slug": "settings",
-      "name": "Settings",
-      "description": "Old name of /project-settings. Prints one line, then runs /project-settings.",
-      "category": "engineering-workflows",
-      "tags": [],
-      "needs": [],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/settings",
-      "files": [
         "SKILL.md"
       ]
     },
@@ -224977,23 +224623,6 @@
         "references/usage-patterns.md",
         "scripts/validate.sh",
         "skill-card.md"
-      ]
-    },
-    {
-      "slug": "sui-mcp-server",
-      "name": "Sui MCP Server",
-      "description": "53-tool MCP server for Sui blockchain — wallets, DeFi, Move contracts, staking, SuiNS, analytics. Built on @mysten/sui SDK.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:sui"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/sui-mcp-server",
-      "files": [
-        "SKILL.md"
       ]
     },
     {
@@ -236264,23 +235893,6 @@
         "LICENSE",
         "SKILL.md",
         "scripts/cli.mjs"
-      ]
-    },
-    {
-      "slug": "trade-router-mcp",
-      "name": "Trade Router MCP",
-      "description": "Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools (swap, limit, trailing, TWAP, DCA, combo orders) across Raydium, PumpSwap, Orca, Meteora. Jito MEV-protected. Ed25519 server-",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [
-        "mcp:trade-router"
-      ],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/trade-router-mcp",
-      "files": [
-        "SKILL.md"
       ]
     },
     {
@@ -250388,21 +250000,6 @@
       ]
     },
     {
-      "slug": "web3-awesome-skills",
-      "name": "Web3 Awesome Skills",
-      "description": "A curated registry of Web3 and AI-native skills, covering exchanges, DeFi, analytics, wallets, MCP tooling, and agent workflows in one repository.",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [],
-      "license": "MIT",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/web3-awesome-skills",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "slug": "web3-glossary",
       "name": "Web3 Glossary",
       "description": "Comprehensive Web3 and DeFi glossary — definitions for 150+ terms covering blockchain, DeFi, NFTs, DAOs, L2s, and crypto culture.",
@@ -253707,21 +253304,6 @@
       "path": "skills/x402-wire-watch",
       "files": [
         "LICENSE",
-        "SKILL.md"
-      ]
-    },
-    {
-      "slug": "x402watch",
-      "name": "X402watch",
-      "description": "Wash-filtered intelligence layer for the x402 ecosystem. Real-time service catalog, category price benchmarks, wash trading detection, and time-series analytics across Base, Solana, Polygon, and Arbit",
-      "category": "crypto-trading",
-      "tags": [],
-      "needs": [],
-      "license": "Apache-2.0",
-      "featured": false,
-      "whenToUse": "",
-      "path": "skills/x402watch",
-      "files": [
         "SKILL.md"
       ]
     },

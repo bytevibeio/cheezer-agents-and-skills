@@ -1,26 +1,10 @@
 # Crypto & trading (2 of 2)
 
-1,406 skills. [All categories](../skills/README.md)
+1,386 skills. [All categories](../skills/README.md)
 
 | Skill | What it does | License |
 | --- | --- | --- |
-| [Review a Signing Request Before Signing](../skills/review-a-signing-request-before-signing/SKILL.md) | Use when asked to approve a transaction or message. Decodes calldata, resolves addresses to labels, checks amount, spender, chain, and contract verification, and refuses to sign anything unreadable. | MIT |
-| [Review Marketplace Listing Signature](../skills/review-marketplace-listing-signature/SKILL.md) | Use when accepting an NFT listing signature from a marketplace order. Decodes price, fees, expiry and domain chain, and confirms the signer actually owns the token. | MIT |
-| [Revoke Token Approvals](../skills/revoke-token-approvals/SKILL.md) | Use when cleaning up token allowances after activity. Enumerates Approval events for an owner, identifies live spenders, and resets each to zero with a verified transaction. _Needs: key:Wallet, key:Archive RPC._ | MIT |
-| [Rewind Indexer on Deep Reorg](../skills/rewind-indexer-on-deep-reorg/SKILL.md) | Use when a reorg deeper than one block invalidates indexed rows. Uses stored block hashes to find the common ancestor, then deletes and reprocesses exactly the orphaned range. | MIT |
-| [Risk Adjusted Yield](../skills/risk-adjusted-yield/SKILL.md) | Use this when the user wants a risk-adjusted yield comparison across DeFi vaults: APR next to Philidor score, tier, TVL, and whether deposits are open. Cite only identifiers and figures the Philidor tools return. _Needs: mcp:philidor._ | MIT |
-| [Robinhood Big Trades](../skills/robinhood-big-trades/SKILL.md) | Shows the newest large trades of Robinhood Chain's busiest tokens, grouped by token and size. _Needs: key:Chord._ | MIT |
-| [Robinhood Chain](../skills/robinhood-chain/SKILL.md) | Build AI agents that trade tokenized stocks and use x402 payments on Robinhood Chain. Covers USDG settlement, stock price APIs, and Naven Network facilitator integration. | MIT |
-| [Robinhood Early Buyers](../skills/robinhood-early-buyers/SKILL.md) | Reads a Robinhood Chain token's first buyers from Chord's tape, showing what each bought, sold, still holds, and made. _Needs: key:Chord._ | MIT |
-| [Robinhood Movers](../skills/robinhood-movers/SKILL.md) | Screens Robinhood Chain top movers for scam red flags using Chord safety reports on sellability, taxes, owner powers and liquidity. _Needs: key:Chord._ | MIT |
-| [Robinhood Pulse](../skills/robinhood-pulse/SKILL.md) | Gives a one-answer daily brief on Robinhood Chain trading activity, venues, stock tokens and top movers from Chord's index. _Needs: key:Chord._ | MIT |
-| [Robinhood Smart Buys](../skills/robinhood-smart-buys/SKILL.md) | Shows what Robinhood Chain's top 100 profitable wallets net bought and sold in recent hours, with scam screens. _Needs: key:Chord._ | MIT |
-| [Robinhood Token PnL](../skills/robinhood-token-pnl/SKILL.md) | Shows which side is in profit on one Robinhood Chain token, with wallet counts, gains, losses and a verdict. _Needs: key:Chord._ | MIT |
-| [Robinhood Top Traders](../skills/robinhood-top-traders/SKILL.md) | Lists the most profitable wallets on Robinhood Chain in the last 24 hours, ranked by realized profit, total profit or ROI. _Needs: key:Chord._ | MIT |
-| [Robinhood Trader Score](../skills/robinhood-trader-score/SKILL.md) | Scores a Robinhood Chain wallet's trading using its swaps, realized and paper profit, win rate and scam checks. _Needs: key:Chord._ | MIT |
-| [Robinhood Winning Tokens](../skills/robinhood-winning-tokens/SKILL.md) | Shows which Robinhood Chain tokens made or lost the most money for traders in the last 24 hours. _Needs: key:Chord._ | MIT |
 | [Rotate a Multisig Signer in Place](../skills/rotate-a-multisig-signer-in-place/SKILL.md) | Use when a multisig owner must be replaced without redeploying the Safe. Swaps the owner with swapOwner, watches the threshold, and verifies the new signer controls the address before the old one is trusted to be gone. _Needs: key:Safe._ | MIT |
-| [Rug Munch MCP](../skills/rug-munch-mcp/SKILL.md) | MCP server for Marcus Rug Intel — 19 tools for crypto token risk analysis, rug pull detection, and AI forensics. Works with Claude Desktop, Cursor, Windsurf. _Needs: mcp:rug-munch._ | MIT |
 | [Run a Mainnet Deploy Checklist](../skills/run-a-mainnet-deploy-checklist/SKILL.md) | Use when broadcasting a contract deploy or upgrade to mainnet and you want a gated, ordered checklist that prevents wrong-chain, nonce-race and uninitialised-proxy mistakes. | MIT |
 | [Rustok Wallet TUI](../skills/rustok-wallet-tui/SKILL.md) | Self-custody Ethereum wallet in a local container that reads balances and positions, previews transactions, and gates sends outside chat. _Needs: app:Docker, mcp:rustok-wallet-tui._ | MIT |
 | [RWA LP Terminal](../skills/rwa-lp-terminal/SKILL.md) | Query live on-chain RWA liquidity pools (tokenized US stocks & ETFs) across Ethereum, Solana, Base, BSC, and Robinhood Chain, filter by AMM mechanism, and compare passive Net LP fee yields vs MM-tight dilution vs Oracle AMM markout. | MIT |
@@ -132,7 +116,6 @@
 | [Sui Client](../skills/sui-client/SKILL.md) | Configures the Sui CLI client, manages addresses and networks, gets faucet tokens, and looks up transactions on explorers. | Apache-2.0 |
 | [Sui Install](../skills/sui-install/SKILL.md) | Installs, updates and switches Sui CLI versions with suiup, including extra toolchain components. | Apache-2.0 |
 | [Sui Jsonrpc Skill](../skills/sui-jsonrpc-skill/SKILL.md) | Operate Sui public JSON-RPC through UXC with OpenRPC-driven discovery, mainnet fullnode defaults, and read-only query plus pubsub subscription guardrails. | MIT-0 |
-| [Sui MCP Server](../skills/sui-mcp-server/SKILL.md) | 53-tool MCP server for Sui blockchain — wallets, DeFi, Move contracts, staking, SuiNS, analytics. Built on @mysten/sui SDK. _Needs: mcp:sui._ | MIT |
 | [Sui Move](../skills/sui-move/SKILL.md) | Writes, reviews, and debugs Sui Move smart contracts, covering objects, events, coins, and package upgrades. | Apache-2.0 |
 | [Sui Move Docs](../skills/sui-move-docs/SKILL.md) | Sui blockchain and Move smart contract development. | MIT-0 |
 | [Sui Networks Gas](../skills/sui-networks-gas/SKILL.md) | Explains Sui networks and gas economics, including computation and storage costs, rebates, budgets, gas prices and epochs. | Apache-2.0 |
@@ -181,7 +164,6 @@
 | [Trade Forensics](../skills/trade-forensics/SKILL.md) | Analyze a crypto trade before or after execution to identify risk, leverage, sizing, liquidity, volatility, timing, and execution problems using Binance market data. | MIT |
 | [Trade Ledger Profile](../skills/trade-ledger-profile/SKILL.md) | Profiles a closed-trade ledger for holding periods, overlapping positions, peak concurrency, slot limits, exit reasons and outlier dependence. | MIT |
 | [Trade Risk Guard](../skills/trade-risk-guard/SKILL.md) | Calculates fixed-risk position sizing and checks current CEX exposure before placing an order. _Needs: key:Crypto exchange._ | MIT |
-| [Trade Router MCP](../skills/trade-router-mcp/SKILL.md) | Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools (swap, limit, trailing, TWAP, DCA, combo orders) across Raydium, PumpSwap, Orca, Meteora. Jito MEV-protected. Ed25519 server- _Needs: mcp:trade-router._ | MIT |
 | [Trader Alerts](../skills/trader-alerts/SKILL.md) | Price-level and funding-extreme alerts checked on candle closes, not ticks. | MIT |
 | [Trader Analyst](../skills/trader-analyst/SKILL.md) | Multi-timeframe technical analysis on Binance klines: EMA 20/50/200, RSI, MACD, ATR, VWAP, market structure, bias with numbers. | MIT |
 | [Trader Broker](../skills/trader-broker/SKILL.md) | Binance API integration: HMAC-signed requests, testnet by default, mainnet only behind typed CONFIRM, spot orderList OCO and futures reduce-only algoOrder SL/TP (Algo Service, triggerPrice — conditional orders left /fapi/v1/order in Dec 2025, error -4120). _Needs: key:Binance._ | MIT |
@@ -370,7 +352,6 @@
 | [Walrus Sites Publishing](../skills/walrus-sites-publishing/SKILL.md) | Deploys, updates, and manages static websites on Walrus Sites using the site-builder CLI. _Needs: key:Wallet._ | Apache-2.0 |
 | [Warden](../skills/warden/SKILL.md) | Find tokens, read price charts and quote swaps on Base, BNB Chain, Robinhood Chain, Arc and Solana through Warden's MCP tools, with no sign-in. Prepare or run swaps once the wallet owner connects. _Needs: mcp:warden._ | MIT |
 | [Web3 API Orchestrator](../skills/web3-api-orchestrator/SKILL.md) | Use when tasks must orchestrate crypto data and Web3 AI APIs across free/demo/paid providers with capability probes, fallback routing, and report-safe data_gaps handling. | MIT |
-| [Web3 Awesome Skills](../skills/web3-awesome-skills/SKILL.md) | A curated registry of Web3 and AI-native skills, covering exchanges, DeFi, analytics, wallets, MCP tooling, and agent workflows in one repository. | MIT |
 | [Web3 Glossary](../skills/web3-glossary/SKILL.md) | Comprehensive Web3 and DeFi glossary — definitions for 150+ terms covering blockchain, DeFi, NFTs, DAOs, L2s, and crypto culture. | MIT |
 | [Web3 MCP](../skills/web3-mcp/SKILL.md) | MCP server for interacting with multiple blockchains including Solana, Ethereum, THORChain, XRP Ledger, TON, Cardano, and UTXO chains with support for balances, transfers, swaps, and staking. _Needs: mcp:web3._ | Apache-2.0 |
 | [Web3 Rate Limiting Circuit Breaker](../skills/web3-rate-limiting-circuit-breaker/SKILL.md) | On-chain and relayer rate-limiting circuit breaker register: throughput thresholds, emergency pause triggers, and multi-sig recovery. | CC-BY-4.0 |
@@ -393,7 +374,6 @@
 | [x402 Payments](../skills/x402-payments/SKILL.md) | How to build x402 payment-gated APIs for AI agents. Covers facilitators (GoPlausible, Naven, CDP), settlement flows, session management, and multi-chain payment rails. | MIT |
 | [x402 Private Search](../skills/x402-private-search/SKILL.md) | Before you use this: Pays from your wallet without asking, up to $1 of test money per request. Make paid API requests using the x402 HTTP payment protocol (USDC on Base Sepolia). _Needs: key:Base Sepolia._ | MIT-0 |
 | [x402 USDC Payments](../skills/x402-usdc-payments/SKILL.md) | Before you use this: Pays from your wallet without asking, up to $1 per payment unless a higher limit is given. Pay for web resources with the x402 protocol (HTTP 402) in USDC on Base, without an account. _Needs: key:Wallet._ | MIT-0 |
-| [X402watch](../skills/x402watch/SKILL.md) | Wash-filtered intelligence layer for the x402 ecosystem. Real-time service catalog, category price benchmarks, wash trading detection, and time-series analytics across Base, Solana, Polygon, and Arbit | Apache-2.0 |
 | [XRP](../skills/xrp/SKILL.md) | Assist with XRP transactions, destination tags, reserves, and XRPL features. | MIT-0 |
 | [XRPL TX Builder](../skills/xrpl-tx-builder/SKILL.md) | Build and sign XRP Ledger transactions. | MIT-0 |
 | [Xswap](../skills/xswap/SKILL.md) | Swap one cryptocurrency for another through xswap.to: find currency ids, get floating-rate quotes, create a swap once the user confirms it, follow its status, and make payment links. Works with the xswap.to MCP tools or its REST API. No account or API key needed. | MIT |

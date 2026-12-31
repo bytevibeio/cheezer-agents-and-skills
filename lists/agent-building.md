@@ -1,6 +1,6 @@
 # Agent building
 
-699 skills. [All categories](../skills/README.md)
+698 skills. [All categories](../skills/README.md)
 
 | Skill | What it does | License |
 | --- | --- | --- |
@@ -355,7 +355,6 @@
 | [Harness Engineering](../skills/harness-engineering/SKILL.md) | Design the controller for an autonomous research or experiment loop. Specify what workers may edit, how trials are judged and recorded, and who can approve, stop or roll back a change. | MIT |
 | [Harness Eval](../skills/harness-eval/SKILL.md) | Evaluates a repo agent harness for broken paths, redundant instructions, and usefulness using a dual-judge protocol. _Needs: subagents._ | CC-BY-4.0 |
 | [Hedera Official Agent Kit JS](../skills/hedera-official-agent-kit-js/SKILL.md) | Build Hedera-powered AI agents in under a minute. | Apache-2.0 |
-| [Help](../skills/help/SKILL.md) | Old name of /next-step. Prints one line, then runs /next-step. | MIT |
 | [Hermes Blind](../skills/hermes-blind/SKILL.md) | Recover the original user request from a selected local Claude Code or Codex session log using Hermes Blind. | Apache-2.0 |
 | [Hierarchical Agent Memory](../skills/hierarchical-agent-memory/SKILL.md) | Scoped CLAUDE.md memory system that reduces context token spend. Creates directory-level context files, tracks savings via dashboard, and routes agents to the right sub-context. | MIT |
 | [Hive Mind Advanced](../skills/hive-mind-advanced/SKILL.md) | Advanced Hive Mind collective intelligence system for queen-led multi-agent coordination with consensus mechanisms and persistent memory _Needs: mcp:claude-flow, subagents._ | Apache-2.0 |

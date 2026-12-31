@@ -5,7 +5,7 @@
 <h1 align="center">Cheezer Skill Hub</h1>
 
 <p align="center">
-  10,371 skills and 931 agents, a folder or a file each.<br>
+  10,346 skills and 931 agents, a folder or a file each.<br>
   <a href="https://cheezer.ai/skill-hub/">Open the hub</a> ·
   <a href="#use-them">Use a skill</a> ·
   <a href="skills/README.md">All categories</a> ·
@@ -13,16 +13,16 @@
 </p>
 
 <p align="center">
-  <a href="skills/README.md"><img src="https://img.shields.io/badge/skills-10%2C371-ffdc57?labelColor=15151c" alt="skills: 10,371"></a>
+  <a href="skills/README.md"><img src="https://img.shields.io/badge/skills-10%2C346-ffdc57?labelColor=15151c" alt="skills: 10,346"></a>
   <a href="agents/README.md"><img src="https://img.shields.io/badge/agents-931-ffdc57?labelColor=15151c" alt="agents: 931"></a>
   <a href="https://github.com/NVIDIA/SkillEvaluator"><img src="https://img.shields.io/badge/scanned%20with-NVIDIA%20SkillEvaluator-76b900?labelColor=15151c" alt="scanned with: NVIDIA SkillEvaluator"></a>
   <a href="#scanned-and-repaired"><img src="https://img.shields.io/badge/repaired-2%2C772%20skills-2ea44f?labelColor=15151c" alt="repaired: 2,772 skills"></a>
 </p>
 
-The agents, skills and presets of [Cheezer AI](https://cheezer.ai)'s Cloud Agent, as plain files any AI agent
+The agents, skills and presets of [Cheezer AI](https://cheezer.ai)'s Agent Sandbox, as plain files any AI agent
 that reads `SKILL.md` skills can use: Claude Code, Codex, OpenCode and others.
 
-- **10,371 skills** in [`skills/`](skills/README.md): a folder each, with its `SKILL.md` and the files it reads.
+- **10,346 skills** in [`skills/`](skills/README.md): a folder each, with its `SKILL.md` and the files it reads.
 - **931 agents** in [`agents/`](agents/README.md): role instructions, a Markdown file each, with a name and a description in front matter.
 - **37 role packs and 231 task presets** in [`catalog.json`](catalog.json): an agent with the skills that fit its role or a task.
 
@@ -55,13 +55,13 @@ strict and still warns about many skills, often for words such as `.env` or "acc
   ```
 
 - One agent: copy its file from `agents/` into your agent's agents folder (Claude Code: `.claude/agents/`).
-- In Cheezer AI's Cloud Agent they are built in: find them by search or category at <https://cheezer.ai/skill-hub/>, or take what it suggests.
+- In Cheezer AI's Agent Sandbox they are built in: find them by search or category at <https://cheezer.ai/skill-hub/>, or take what it suggests.
 
 ## What is where
 
 - [`skills/README.md`](skills/README.md) and [`agents/README.md`](agents/README.md) lead to everything by category. GitHub
   shows only the first 1,000 folders of `skills/`; the lists hold all of them.
-- [`more-skills/`](more-skills/README.md) holds skills too big for Cloud Agent, [`non-commercial/`](non-commercial/README.md)
+- [`more-skills/`](more-skills/README.md) holds skills too big for Agent Sandbox, [`non-commercial/`](non-commercial/README.md)
   skills that may not be used in a paid product, [`workflows/`](workflows/README.md) agentic workflows for GitHub Actions.
   None of them is in `catalog.json`.
 - [`catalog.json`](catalog.json) holds every item's name, description, category, tags, license and files, the skills
