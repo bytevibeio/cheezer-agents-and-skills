@@ -109,7 +109,7 @@ Each sub-agent:
 ### Phase 4: Verify
 Fresh sub-agent per target, reads the full `git diff` cold. Two passes in one sub-agent:
 
-1. **Code-simplify** — read `cyanheads-code-simplifier`, review the full diff through that lens, apply cleanup if warranted. Skip if changes are minimal — don't run as ceremony.
+1. **Code-simplify** — read `code-cleanup-pass`, review the full diff through that lens, apply cleanup if warranted. Skip if changes are minimal — don't run as ceremony.
 2. **Re-field-test** — spin up the server, run the repro steps from each fixed issue, include actual tool call output in the summary.
 
 Exit gate: `bun run devcheck && bun run rebuild && bun run test`.

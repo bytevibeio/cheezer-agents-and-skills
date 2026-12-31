@@ -10,6 +10,8 @@ compatibility: Requires explicit written authorization for a target scope plus t
 report_count: 0
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -86,4 +88,4 @@ Propose exact Origin allowlisting where appropriate, session/token checks, per-r
 
 No browser, target, provider, tool or historical case has been tested here. Verify current protocol and vendor documentation for the pinned versions. External reporting, hosting a PoC, installing tools and target changes require actual user authority. Optional companion skill names are not bundled runtime dependencies or evidence.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: warning at the top -->

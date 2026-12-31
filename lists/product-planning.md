@@ -11,8 +11,8 @@
 | [Analyze Feature Requests](../skills/analyze-feature-requests/SKILL.md) | Analyze and prioritize a list of feature requests by theme, strategic alignment, impact, effort, and risk. | MIT |
 | [Andreessen](../skills/andreessen/SKILL.md) | Blunt market-first verdict on an idea, venture or career bet, leading with the strongest counterargument, or a 3x5-card daily plan. | MIT |
 | [API Onboarding](../skills/api-onboarding/SKILL.md) | Reduce time-to-first-API-call (TTFAC) by optimizing every step of the developer onboarding journey. This skill covers authentication simplification, sandbox environments, interactive documentation, and identifying and eliminating common failure points. | MIT |
-| [App Lifecycle](../skills/app-lifecycle/SKILL.md) | Planning a SaaS stage, ''what''s next'', ''where are we'', calling a stage done: the detailed path from an idea to production, each stage with its done-when. | MIT |
-| [Apply Three Point Pert Estimates](../skills/apply-three-point-pert-estimates/SKILL.md) | Use when you have optimistic, most-likely and pessimistic values for a task and need a defensible single number plus a variance. Uses the PERT weighted average and combines variances across a chain. | MIT |
+| [App Lifecycle](../skills/app-lifecycle/SKILL.md) | Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to production, each stage with its done-when. | MIT |
+| [Apply Three Point PERT Estimates](../skills/apply-three-point-pert-estimates/SKILL.md) | Use when you have optimistic, most-likely and pessimistic values for a task and need a defensible single number plus a variance. Uses the PERT weighted average and combines variances across a chain. | MIT |
 | [Arquiteto De Empresa](../skills/arquiteto-de-empresa/SKILL.md) | Use when a founder wants to document or design a whole company as version-controlled markdown (company as code, a company wiki agents can read, an OKF bundle). Runs a 12-phase interview, scaffolds with scaffold_bundle.py and checks it with okf_linter.py. | MIT |
 | [Beachhead Segment](../skills/beachhead-segment/SKILL.md) | Identify the first beachhead market segment for a product launch. Evaluates segments against burning pain, willingness to pay, winnable market share, and referral potential. | MIT |
 | [Before You Build](../skills/before-you-build/SKILL.md) | Runs a compact pre-mortem to find the highest-risk assumption and smallest validation step before building. | MIT |
@@ -47,7 +47,7 @@
 | [Create Epics](../skills/create-epics/SKILL.md) | Turns the GDDs and architecture into epics, one per architectural module. | MIT |
 | [Create PRD](../skills/create-prd/SKILL.md) | Creates a lean, decision-ready Product Requirements Document with an eight-section template. | MIT |
 | [Create Stories](../skills/create-stories/SKILL.md) | Breaks one epic into implementable stories with acceptance criteria. | MIT |
-| [Crossframe Org](../skills/crossframe-org/SKILL.md) | Use when CrossFrame Suite routes explicit Chinese analysis of teams, projects, organizations, responsibility chains, feedback write-back, repair, or retrospectives. | MIT |
+| [CrossFrame Org](../skills/crossframe-org/SKILL.md) | Use when CrossFrame Suite routes explicit Chinese analysis of teams, projects, organizations, responsibility chains, feedback write-back, repair, or retrospectives. | MIT |
 | [Customer Interview Prep](../skills/customer-interview-prep/SKILL.md) | Creates a customer interview script before research or turns a transcript into a structured insight summary. | MIT |
 | [Customer Research](../skills/customer-research/SKILL.md) | When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude. | MIT |
 | [Cut the Smallest Shippable Slice](../skills/cut-the-smallest-shippable-slice/SKILL.md) | Use when a feature is scoped as one big release. Cuts it to the smallest slice a real user can use end-to-end this week, with the rest explicitly deferred. | MIT |
@@ -100,7 +100,7 @@
 | [It Manager Pro](../skills/it-manager-pro/SKILL.md) | Elite IT Management Advisor specializing in data-driven strategy, executive communication, and human-centric leadership for the 2026 digital era. | CC-BY-4.0 |
 | [Job Stories](../skills/job-stories/SKILL.md) | Create job stories using the 'When [situation], I want to [motivation], so I can [outcome]' format with detailed acceptance criteria. | MIT |
 | [Jobs to Be Done Analyst](../skills/jobs-to-be-done-analyst/SKILL.md) | Uncover the functional, emotional and social jobs a customer hires a product to do: progress state, hiring trigger, alternatives, success criteria, JTBD map. | CC-BY-4.0 |
-| [Jtbd Interview Script](../skills/jtbd-interview-script/SKILL.md) | Creates a structured customer interview script with warm-up, JTBD probing questions, core exploration, and wrap-up sections. | MIT |
+| [JTBD Interview Script](../skills/jtbd-interview-script/SKILL.md) | Creates a structured customer interview script with warm-up, JTBD probing questions, core exploration, and wrap-up sections. | MIT |
 | [Launch Checklist](../skills/launch-checklist/SKILL.md) | Launch readiness across every department: code, content, store, marketing, community, infrastructure, legal, go/no-go sign-offs. | MIT |
 | [Lean Canvas](../skills/lean-canvas/SKILL.md) | Generate a Lean Canvas with problem, solution, metrics, cost structure, UVP, unfair advantage, channels, segments, and revenue. | MIT |
 | [Map Systems](../skills/map-systems/SKILL.md) | Decompose a concept into individual systems, map dependencies, prioritize design order, create the systems index. | MIT |
@@ -123,7 +123,7 @@
 | [Parallel Concepts](../skills/parallel-concepts/SKILL.md) | Build several genuinely different solutions to the same problem at once, spread across what the user does rather than how it looks. | MIT |
 | [Perps Breakdown Tickets](../skills/perps-breakdown-tickets/SKILL.md) | Breaks a perps bug or feature into split, dispatch-ready technical tickets routed to the right layer. | MIT |
 | [Perps Write Ticket](../skills/perps-write-ticket/SKILL.md) | Turns a raw observation, feature idea or strategic goal into one clean product ticket for engineering. | MIT |
-| [Pestle Analysis](../skills/pestle-analysis/SKILL.md) | Perform a PESTLE analysis covering Political, Economic, Social, Technological, Legal, and Environmental factors. | MIT |
+| [PESTLE Analysis](../skills/pestle-analysis/SKILL.md) | Perform a PESTLE analysis covering Political, Economic, Social, Technological, Legal, and Environmental factors. | MIT |
 | [Place Buffer on the Critical Chain](../skills/place-buffer-on-the-critical-chain/SKILL.md) | Use when padding every task has bloated a schedule without making it safer. Moves slack out of the individual tasks and into one visible reserve at the end that protects the delivery date. | MIT |
 | [Plan OKRs](../skills/plan-okrs/SKILL.md) | Creates three team OKR sets linked to company goals, checks their quality, and presents alignment, scoring, and check-ins. | MIT |
 | [Plan Session](../skills/plan-session/SKILL.md) | Agree on a product backlog, a Definition of Done and a sequence of testable increments with the project owner. | MIT |
@@ -146,7 +146,7 @@
 | [Product Design Harness](../skills/product-design-harness/SKILL.md) | Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or scale decision needs judgment before execution or the next iteration. _Needs: subagents._ | MIT |
 | [Product Discovery](../skills/product-discovery/SKILL.md) | Validate product ideas: map assumptions, plan discovery sprints, test problem-solution fit. | MIT |
 | [Product Discovery Cycle](../skills/product-discovery-cycle/SKILL.md) | Runs a product discovery cycle from brainstorming ideas through assumptions, prioritization, and experiments. | MIT |
-| [Product Engineering Propose](../skills/product-engineering-propose/SKILL.md) | I have an idea'', ''is this worth building'', ''what next'': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs. | MIT |
+| [Product Engineering Propose](../skills/product-engineering-propose/SKILL.md) | 'I have an idea', 'is this worth building', 'what next': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs. | MIT |
 | [Product Engineering Start Here](../skills/product-engineering-start-here/SKILL.md) | Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. Started by name only: /product:start-here in Claude Code, $product:start-here in Codex. | MIT |
 | [Product Inventor](../skills/product-inventor/SKILL.md) | Product Inventor e Design Alchemist de nivel maximo — combina Product Thinking, Design Systems, UI Engineering, Psicologia Cognitiva, Storytelling e execucao impecavel nivel Jobs/Apple. | MIT |
 | [Product Manager Toolkit](../skills/product-manager-toolkit/SKILL.md) | PM toolkit: RICE prioritization, customer interview synthesis, PRDs and go-to-market. | MIT |
@@ -165,7 +165,7 @@
 | [Renegotiate a Deadline Extension Early](../skills/renegotiate-a-deadline-extension-early/SKILL.md) | Use when progress shows the date will slip. Raise it the moment the trend is visible, with the cause, a new date range, and what the extra time buys, not on the day it is missed. | MIT |
 | [Rex](../skills/rex/SKILL.md) | Translates user intent into a precise, unambiguous specification and requirements. | CC-BY-4.0 |
 | [Roast](../skills/roast/SKILL.md) | Convenes five reviewers to attack an idea, then a judge gives GO, RESHAPE or KILL and the cheapest test. _Needs: subagents._ | MIT |
-| [SaaS Mvp Launcher](../skills/saas-mvp-launcher/SKILL.md) | Use when planning or building a SaaS MVP from scratch. Provides a structured roadmap covering tech stack, architecture, auth, payments, and launch checklist. | MIT |
+| [SaaS MVP Launcher](../skills/saas-mvp-launcher/SKILL.md) | Use when planning or building a SaaS MVP from scratch. Provides a structured roadmap covering tech stack, architecture, auth, payments, and launch checklist. | MIT |
 | [Scenario War Room](../skills/scenario-war-room/SKILL.md) | Use for compound what-if questions ('what if X and Y both happen?') with major downside across functions. Models cascading scenarios with scenario_modeler.py. | MIT |
 | [Scope Check](../skills/scope-check/SKILL.md) | Scope creep check — current scope versus the original plan. Flags additions, quantifies bloat, recommends cuts. 'Any scope creep?' Finishing a game from its brief is /cut's. | MIT |
 | [Senior PM](../skills/senior-pm/SKILL.md) | Project and portfolio management for multi-workstream programs: plans, status reports, risk registers, capacity, executive reporting. | MIT |
@@ -187,11 +187,11 @@
 | [Strategy Builder](../skills/strategy-builder/SKILL.md) | Draft STRATEGY.md from a goal - read the operator's brief (goal, repo, links) plus the repo README and memory, then write a tight north-star/priorities/audience/constraints strategy. | MIT |
 | [Strategy Red Team](../skills/strategy-red-team/SKILL.md) | Red-teams a PRD, roadmap, or strategy by attacking load-bearing assumptions and returning evidence, kill criteria, and tests. | MIT |
 | [Stress Test](../skills/stress-test/SKILL.md) | Stress-test a plan built on untested assumptions. | MIT |
-| [Swot with Actions](../skills/swot-with-actions/SKILL.md) | Perform a detailed SWOT analysis — strengths, weaknesses, opportunities, and threats with actionable recommendations. | MIT |
+| [SWOT with Actions](../skills/swot-with-actions/SKILL.md) | Perform a detailed SWOT analysis — strengths, weaknesses, opportunities, and threats with actionable recommendations. | MIT |
 | [Team Live Ops](../skills/team-live-ops/SKILL.md) | Orchestrate the live-ops team — live-ops-designer, economy-designer, analytics-engineer, community-manager, writer — for a season or live event. _Needs: subagents._ | MIT |
 | [The Fool](../skills/the-fool/SKILL.md) | Stress-tests ideas, plans and decisions through structured critique, pre-mortems, red teaming and evidence audits. | CC-BY-4.0 |
-| [Tlc Discover](../skills/tlc-discover/SKILL.md) | Turns a vague or large project idea into a design doc with a clear product problem, verdict, and costed technical options. | CC-BY-4.0 |
-| [Tlc PRD](../skills/tlc-prd/SKILL.md) | Interviews an idea and writes a PRD file covering situation, problem, success, boundary and journey states. | CC-BY-4.0 |
+| [TLC Discover](../skills/tlc-discover/SKILL.md) | Turns a vague or large project idea into a design doc with a clear product problem, verdict, and costed technical options. | CC-BY-4.0 |
+| [TLC PRD](../skills/tlc-prd/SKILL.md) | Interviews an idea and writes a PRD file covering situation, problem, success, boundary and journey states. | CC-BY-4.0 |
 | [To PRD](../skills/to-prd/SKILL.md) | Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed. | MIT |
 | [Trace a Feature Request to Its Need](../skills/trace-a-feature-request-to-its-need/SKILL.md) | Use when a specific feature is requested and the motive behind it is unstated. Asks why down the causal chain to the root job, then checks the feature is the cheapest way to do it. | MIT |
 | [Trade Scope Quality Time](../skills/trade-scope-quality-time/SKILL.md) | Use when a fixed deadline meets a fixed scope and something must give. Present the three-way tradeoff as concrete cuts with their cost, and let the decider choose. | MIT |
@@ -200,7 +200,7 @@
 | [User Personas](../skills/user-personas/SKILL.md) | Create refined user personas from research data — 3 personas with JTBD, pains, gains, and unexpected insights. | MIT |
 | [User Segmentation](../skills/user-segmentation/SKILL.md) | Segment users from feedback data based on behavior, JTBD, and needs. Identifies at least 3 distinct user segments. | MIT |
 | [User Stories](../skills/user-stories/SKILL.md) | Create user stories following the 3 C's (Card, Conversation, Confirmation) and INVEST criteria with descriptions, design links, and acceptance criteria. | MIT |
-| [Value Curve](../skills/value-curve/SKILL.md) | Comparing a product with competitors or choosing what to be best at: a value curve on one segment''s top needs, plus price. | MIT |
+| [Value Curve](../skills/value-curve/SKILL.md) | Comparing a product with competitors or choosing what to be best at: a value curve on one segment's top needs, plus price. | MIT |
 | [Value Proposition](../skills/value-proposition/SKILL.md) | Design a detailed value proposition using a 6-part JTBD template — Who, Why, What before, How, What after, Alternatives. | MIT |
 | [Vibe Game Publishing](../skills/vibe-game-publishing/SKILL.md) | Plan a game launch across web, mobile and PC stores. Check regional requirements, publishing order and review feedback against current platform rules. | MIT |
 | [Wrike Automation](../skills/wrike-automation/SKILL.md) | Automate Wrike project management via Rube MCP (Composio): create tasks/folders, manage projects, assign work, and track progress. Always search tools first for current schemas. _Needs: mcp:rube, key:Wrike._ | Apache-2.0 |

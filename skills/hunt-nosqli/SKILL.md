@@ -9,6 +9,9 @@ compatibility: Requires explicit written authorization for a target scope plus t
   not bundled.
 report_count: 14
 ---
+
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -205,4 +208,4 @@ cat scope.txt  # target list from the authorized engagement brief
 
 Use only approved test accounts and synthetic records. Stop at the minimum proof; do not dump user collections, run credential stuffing, alter Redis configuration or install a shell. Broad timing loops can exhaust database CPU and require a separately bounded lab plan. Parser behavior, server-side JavaScript support and injection context vary by version; framework fingerprints alone do not establish vulnerability.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: warning at the top -->

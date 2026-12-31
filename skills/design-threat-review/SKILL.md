@@ -7,7 +7,7 @@ license: MIT
 # Design Threat Review
 
 Security decisions are cheapest before code exists. This skill runs at design
-time and produces the ONE artifact that `../ashrafiucse-security-audit/SKILL.md` Phase 0/2
+time and produces the ONE artifact that `../security-audit-report/SKILL.md` Phase 0/2
 consumes at audit time — a shared actor×surface matrix plus acceptance
 criteria. Design → implementation → audit: one artifact, no seams.
 
@@ -100,7 +100,7 @@ abuse? Defaults that must not be argued away:
    e() before any formatting in EVERY staff view — list AND detail — or is
    stored purified" — never "input is handled safely".
 3. The pre-seeded actor×surface coverage matrix, all cells ⬜ — the exact
-   artifact `../ashrafiucse-security-audit/SKILL.md` Phase 0 loads and Phase 2 (gate v2)
+   artifact `../security-audit-report/SKILL.md` Phase 0 loads and Phase 2 (gate v2)
    forces to disposition.
 4. Handoff notes: acceptance criteria are the implementation's security
    requirements; the first audit reads THREAT-MODEL.md, runs the detector

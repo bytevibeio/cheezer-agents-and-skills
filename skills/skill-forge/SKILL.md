@@ -63,7 +63,7 @@ Creates `skills/<name>/SKILL.md` (frontmatter passes validate.py),
 
 ## 5 — Wire it in
 
-- `ashrafiucse-security-audit` Phase 1 dispatch table row (what repo signal loads it)
+- `security-audit-report` Phase 1 dispatch table row (what repo signal loads it)
 - README skill table + COVERAGE row (honest rating)
 - MISSES.md row recording why the skill exists
 - If it introduces report sections: update the Phase 3 template mention

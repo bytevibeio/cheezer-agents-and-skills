@@ -151,7 +151,7 @@ For transactional apps, do this pass BEFORE route-level grepping: walking
 the flow as an attacker tells you which endpoints deserve deep reading and
 raises route-level severities (a weak input check on `/orders` is Critical
 if it feeds the invoice total). Re-run the chain rules of
-`../ashrafiucse-security-audit/SKILL.md` Phase 2.5 with flow findings —
+`../security-audit-report/SKILL.md` Phase 2.5 with flow findings —
 F2+F6 chains into money theft; F5+F3 chains into cross-user invoicing.
 
 ## 5 — Reporting

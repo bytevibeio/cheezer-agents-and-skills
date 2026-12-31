@@ -9,6 +9,9 @@ compatibility: Requires explicit written authorization for a target scope plus t
   not bundled.
 report_count: 0
 ---
+
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -251,4 +254,4 @@ cat scope.txt  # target list from the authorized engagement brief
 
 Severity labels above are triage hypotheses, not automatic CVSS outcomes. Generic LDAP userPassword values are readable only with suitable ACLs; AD unicodePwd is not returned by ordinary search, but that does not justify a blanket claim that no AD attribute can ever contain a secret. Do not imply a PortSwigger LDAP academy/lab exists without a verified direct reference. Missing report_count evidence is not a confirmed engagement history.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: warning at the top -->

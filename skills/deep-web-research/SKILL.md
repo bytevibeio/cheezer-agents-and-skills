@@ -21,7 +21,7 @@ Search engines see only the front door. Find the database that holds the answer,
 
 | Need | Where |
 |---|---|
-| Books, manuscripts, library holdings | the sasan-world-libraries skill (WorldCat, Library of Congress, Internet Archive, HathiTrust, Gallica, National Library of Iran) |
+| Books, manuscripts, library holdings | the world-libraries-search skill (WorldCat, Library of Congress, Internet Archive, HathiTrust, Gallica, National Library of Iran) |
 | Scholarly papers, theses | OpenAlex, Crossref, Semantic Scholar, CORE, BASE (base-search.net), OATD and ProQuest for theses, arXiv, PubMed |
 | Old or deleted web pages | Wayback Machine (`web.archive.org/web/*/URL`), archive.today, Common Crawl index |
 | Patents and inventions | Google Patents, Espacenet (EPO), WIPO Patentscope, USPTO |
@@ -53,4 +53,4 @@ For each finding: what it is, source name, direct link, date, whether primary or
 ## Verified tooling
 **Runnable:** `python3 tools/srcsearch.py "query"` queries OpenAlex, Crossref, PubMed, ClinicalTrials.gov, Open Library and Semantic Scholar in parallel. **7/7 properties verified against the live endpoints**: at least three independent families answered, unreachable sources are reported rather than hidden, every record carries an identifier or title, and a nonsense query returns nothing rather than inventing records. **An empty result from a reachable source means it found nothing for that phrasing, not that nothing exists.**
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: names of renamed skills updated -->

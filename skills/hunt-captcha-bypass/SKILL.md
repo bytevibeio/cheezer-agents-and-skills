@@ -10,6 +10,8 @@ compatibility: Requires explicit written authorization for a target scope plus t
 report_count: 6
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 # Hunt Captcha Bypass
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -134,4 +136,4 @@ cat scope.txt  # target list from the authorized engagement brief
 
 A 200 response, missing token or absent challenge is not proof of bypass: adaptive risk policies can legitimately skip challenges, and the protected business action may still fail. Compare authorized controls and verify the actual state-changing postcondition on synthetic accounts. Concurrent attempts can exhaust quotas/send messages; use a separately approved bounded rate and stop condition. Severity depends on the demonstrated downstream abuse, not token acceptance alone.
 
-<!-- Changed by Cheezer AI, 2026-12-28: main title added -->
+<!-- Changed by Cheezer AI, 2026-12-31: main title added; warning at the top -->

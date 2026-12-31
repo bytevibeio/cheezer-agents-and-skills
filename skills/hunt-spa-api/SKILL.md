@@ -11,6 +11,8 @@ compatibility: Requires explicit written authorization for a target scope plus t
 report_count: 1
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 # Hunt Spa API
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -161,4 +163,4 @@ cat scope.txt  # target list from the authorized engagement brief
 
 > Adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
 
-<!-- Changed by Cheezer AI, 2026-12-28: main title added -->
+<!-- Changed by Cheezer AI, 2026-12-31: main title added; warning at the top -->

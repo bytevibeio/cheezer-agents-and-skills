@@ -15,7 +15,7 @@
 | 可复现故障、运行或验收失败 | diagnosing-bugs | 一旦发生就进入完整诊断循环，不能用短排错段落替代 |
 | 实施票与候选版本审查 | code-review | 提供真实比较基线与规格，执行两个独立审查维度 |
 | 真实端到端验收 | 受控浏览器工具；首选 Playwright MCP | 必须加载实际插件并操作原生入口；不支持时必须询问安装/启用或替代选择 |
-| 复杂项目配置及工单 | setup-matt-pocock-skills、to-spec、to-tickets、implement | 主代理自行判定复杂后强制，完整顺序见 complex-workflow.md |
+| 复杂项目配置及工单 | setup-engineering-skills、to-spec、to-tickets、implement | 主代理自行判定复杂后强制，完整顺序见 complex-workflow.md |
 | 工程链的条件依赖 | tdd、triage、domain-modeling 等 | 按实际子技能触发条件执行；triage 不加在每张新就绪票前 |
 
 product-designer 在上表节点必需执行，具体见 [产品使用闭环](product-loop.md)；ui-designer 在界面节点按需调用，有动效再用 motion-designer、有新图像再用 imagegen。它们不替代上述必需技能。现代 Web API 等确实需要 modern-web-guidance 时按相关技能引用补齐，不一次安装无关技能。
@@ -63,3 +63,5 @@ Playwright MCP 当前没有通用的“安装任意扩展”工具，不得捏�
 - 软件版本按所选脚手架和官方文档核实；安装 extension-create 不代表其 Node/包管理器或项目构建已可运行。在实际执行 shell、工作目录和项目缓存下跑最小正式构建，并早测所需原生入口及特殊能力，按 [高效交付](efficient-delivery.md) 记录可复用环境结果。
 - 固定来源失效先保留已有成果，再核实维护者的新修订。未知来源不能替代清单，已知定制不静默覆盖。
 - 用户取消工作时按范围停止，保留未验收状态；不能因必需节点存在就继续运行用户已停止的例子。
+
+<!-- Changed by Cheezer AI, 2026-12-31: names of renamed skills updated -->

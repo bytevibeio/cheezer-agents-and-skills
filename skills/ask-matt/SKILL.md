@@ -78,7 +78,7 @@ Named slash commands are upstream workflow references, not commands bundled by t
 
 ## Precondition
 
-**`/setup-matt-pocock-skills`** — run before your first engineering flow to configure the issue tracker, triage labels, and doc layout the other skills assume. Custom issue trackers also work.
+**`/setup-engineering-skills`** — run before your first engineering flow to configure the issue tracker, triage labels, and doc layout the other skills assume. Custom issue trackers also work.
 
 ## Example
 
@@ -92,4 +92,4 @@ Named slash commands are upstream workflow references, not commands bundled by t
 - Does not authorize destructive, production, paid, or external-message actions without explicit user approval.
 - Validate generated artifacts or recommendations against the user's real sources before treating them as final.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: names of renamed skills updated -->

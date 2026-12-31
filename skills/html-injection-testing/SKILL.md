@@ -5,6 +5,8 @@ risk: offensive
 license: MIT
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -64,4 +66,4 @@ Read [the detailed guide](references/detailed-guide.md) before executing this sk
 ## When to Use
 This skill is applicable to execute the workflow or actions described in the overview.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: warning at the top -->

@@ -4,6 +4,9 @@ description: "Reverse JavaScript-based custom DSL/VM interpreters and risk-contr
 risk: critical
 license: "MIT"
 ---
+
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 # 🔄 DSL 自定义虚拟机逆向（DSL VM Reverse Engineering）
 ## When to Use
 
@@ -365,4 +368,4 @@ DSL VM 逆向路径:
 
 > Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: warning at the top -->

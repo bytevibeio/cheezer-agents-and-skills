@@ -1,6 +1,6 @@
 ---
 name: tdd-tests-first
-description: "Runs a test-first cycle: define interfaces, write failing tests, implement minimal code, refactor and check coverage. Use when building features, fixing bugs or refactoring and tests should come before the implementation. Add TDD Workflow and TDD Guide and E2e too: this skill uses its files."
+description: "Runs a test-first cycle: define interfaces, write failing tests, implement minimal code, refactor and check coverage. Use when building features, fixing bugs or refactoring and tests should come before the implementation. Add TDD Workflow and TDD Guide and E2E too: this skill uses its files."
 ---
 
 # TDD Command

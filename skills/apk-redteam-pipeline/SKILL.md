@@ -10,6 +10,8 @@ compatibility: Requires explicit written authorization for a target scope plus t
 report_count: 1
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 # Apk Redteam Pipeline
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -436,4 +438,4 @@ cat scope.txt  # target list from the authorized engagement brief
 
 Mirror scraping, historical command flags and certificate/manifest grep are discovery hints only; Android exported defaults depend on component type, SDK and permissions. No tool installation, archive extraction, APK execution or finding validation is evidenced here.
 
-<!-- Changed by Cheezer AI, 2026-12-28: main title added -->
+<!-- Changed by Cheezer AI, 2026-12-31: main title added; warning at the top -->

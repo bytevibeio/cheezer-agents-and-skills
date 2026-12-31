@@ -22,7 +22,7 @@ Use when this workflow matches the user request: Turn the current conversation i
 
 _Source: [mattpocock/skills](https://github.com/mattpocock/skills) (MIT)._This skill takes the current conversation context and codebase understanding and produces a PRD. Do NOT interview the user — just synthesize what you already know.
 
-The issue tracker and triage label vocabulary should have been provided to you — run `/setup-matt-pocock-skills` if not.
+The issue tracker and triage label vocabulary should have been provided to you — run `/setup-engineering-skills` if not.
 
 ## Process
 
@@ -102,4 +102,4 @@ Any further notes about the feature.
 - Does not authorize destructive, production, paid, or external-message actions without explicit user approval.
 - Validate generated artifacts or recommendations against the user's real sources before treating them as final.
 
-<!-- Changed by Cheezer AI, 2026-12-28: main title added -->
+<!-- Changed by Cheezer AI, 2026-12-31: main title added; names of renamed skills updated -->

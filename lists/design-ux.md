@@ -24,7 +24,7 @@
 | [Add Mouse Driven Orbit](../skills/add-mouse-driven-orbit/SKILL.md) | Adds damped mouse-driven orbit and parallax depth to a Three.js hero without OrbitControls. | MIT |
 | [Add Resource Hints](../skills/add-resource-hints/SKILL.md) | Use when discovered-late resources delay LCP. Adds preconnect, preload, fetchpriority and prefetch hints to the right URLs and no others. | MIT |
 | [Add Shader Cursor Trail](../skills/add-shader-cursor-trail/SKILL.md) | Adds a WebGPU halftone cursor-trail shader effect with chromatic ripples and film grain as progressive enhancement. | MIT |
-| [Aeon Remotion](../skills/aeon-remotion/SKILL.md) | Render a short (~10s) video on any topic with Remotion - the agent writes a storyboard JSON, a bundled React/Remotion project renders it to an MP4, and the clip is committed to the repo and delivered by URL. No editor, no external generative API. | MIT |
+| [AEON Remotion](../skills/aeon-remotion/SKILL.md) | Render a short (~10s) video on any topic with Remotion - the agent writes a storyboard JSON, a bundled React/Remotion project renders it to an MP4, and the clip is committed to the repo and delivered by URL. No editor, no external generative API. | MIT |
 | [Aesthetic Usability](../skills/aesthetic-usability/SKILL.md) | Apply the Aesthetic-Usability Effect — polished, consistent interfaces are perceived as more usable and forgive minor friction. | MIT |
 | [Affectui](../skills/affectui/SKILL.md) | Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states. | CC-BY-4.0 |
 | [Agency Grid Layout Minimal](../skills/agency-grid-layout-minimal/SKILL.md) | Create a minimal agency design system with a disciplined editorial grid, oversized typography, quiet uppercase utility labels, restrained image blocks, and subtle structural detail. | MIT |
@@ -60,11 +60,11 @@
 | [Antigravity Design Expert](../skills/antigravity-design-expert/SKILL.md) | Core UI/UX engineering skill for building highly interactive, spatial, weightless, and glassmorphism-based web interfaces using GSAP and 3D CSS. | MIT |
 | [API Design Principles](../skills/api-design-principles/SKILL.md) | Define API resources, contracts, pagination, and error behavior. | MIT |
 | [Apple Design](../skills/apple-design/SKILL.md) | Apply Apple-inspired interface and motion principles to gestures, typography, depth, feedback, and accessibility on the web. | MIT |
-| [Apple Hig Expert](../skills/apple-hig-expert/SKILL.md) | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, including Liquid Glass, contrast and tap targets. Checks it with hig_checker.py. | MIT |
-| [Apple Level Product Design Pt](../skills/apple-level-product-design-pt/SKILL.md) | Design de produto nivel Apple — sistemas visuais, UX flows, acessibilidade, linguagem visual proprietaria, design tokens, prototipagem e handoff. Cobre Figma, design systems, tipografia, cor, espacamento, motion design e principios de design cognitivo. | MIT |
+| [Apple HIG Expert](../skills/apple-hig-expert/SKILL.md) | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, including Liquid Glass, contrast and tap targets. Checks it with hig_checker.py. | MIT |
+| [Apple Level Product Design PT](../skills/apple-level-product-design-pt/SKILL.md) | Design de produto nivel Apple — sistemas visuais, UX flows, acessibilidade, linguagem visual proprietaria, design tokens, prototipagem e handoff. Cobre Figma, design systems, tipografia, cor, espacamento, motion design e principios de design cognitivo. | MIT |
 | [Article Illustrations](../skills/article-illustrations/SKILL.md) | Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visual metaphors. | MIT |
 | [Artifact Renderer](../skills/artifact-renderer/SKILL.md) | Build a shareable dashboard or static HTML report artifact from a declarative JSON spec, validated at build time into one self-contained file. | MIT |
-| [Ascii Animation](../skills/ascii-animation/SKILL.md) | Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or loader”. | MIT |
+| [ASCII Animation](../skills/ascii-animation/SKILL.md) | Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or loader”. | MIT |
 | [Atelier UI](../skills/atelier-ui/SKILL.md) | Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual QA. | MIT |
 | [Atlas Cloud Media](../skills/atlas-cloud-media/SKILL.md) | Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and credential-safe polling. _Needs: key:Atlas Cloud._ | MIT |
 | [Atmosphere Background](../skills/atmosphere-background/SKILL.md) | Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated luminous corner or lower-edge bloom. | MIT |
@@ -134,7 +134,7 @@
 | [Clean Minimal Beige Light Mode](../skills/clean-minimal-beige-light-mode/SKILL.md) | Create a clean minimal beige light-mode design system with warm neutral shells, quiet process grids, restrained accent color, and elegant low-contrast structure. | MIT |
 | [Click Test Plan](../skills/click-test-plan/SKILL.md) | Design first-click and click tests for findability and navigation. | MIT |
 | [Client Revisions](../skills/client-revisions/SKILL.md) | Use for client revisions requests such as “stop scope creep”, “limit revision rounds”. | MIT |
-| [Codex Gpt Image 2 5 Flare](../skills/codex-gpt-image-2-5-flare/SKILL.md) | Generates or edits artwork such as transparent PNG ornaments, game sprites, emblems, and UI graphics using built-in image generation. _Needs: app:Codex._ | MIT |
+| [Codex GPT Image 2 5 Flare](../skills/codex-gpt-image-2-5-flare/SKILL.md) | Generates or edits artwork such as transparent PNG ornaments, game sprites, emblems, and UI graphics using built-in image generation. _Needs: app:Codex._ | MIT |
 | [Color Blocking](../skills/color-blocking/SKILL.md) | Web and App implementation guide for Color Blocking. | CC-BY-4.0 |
 | [Color Motion](../skills/color-motion/SKILL.md) | Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”. | MIT |
 | [Color System](../skills/color-system/SKILL.md) | Builds a product colour system with tonal scales, semantic roles and contrast compliance. | MIT |
@@ -155,7 +155,7 @@
 | [Cover Empty Loading and Error States](../skills/cover-empty-loading-and-error-states/SKILL.md) | Use when shipping a list or data view. Designs the empty, loading, error and partial states before the happy path, so a blank screen is never the fallback. | MIT |
 | [Create Canvas](../skills/create-canvas/SKILL.md) | Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas. | MIT |
 | [Create Component Guided](../skills/create-component-guided/SKILL.md) | Guided workflow that asks component specs, then generates UI component code, styles, and tests. | MIT |
-| [Create Design Md](../skills/create-design-md/SKILL.md) | Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance in observed evidence. | MIT |
+| [Create DESIGN.md](../skills/create-design-md/SKILL.md) | Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance in observed evidence. | MIT |
 | [Create Photo Grid Ripples](../skills/create-photo-grid-ripples/SKILL.md) | Give a flat photograph a 3D appearance using a depth-warped triangular grid, hover highlights and a click or tap that scatters dots and refracts the photograph. | MIT |
 | [Creative Brief](../skills/creative-brief/SKILL.md) | Use for creative brief requests such as “write a creative brief”, “build a motion brief”. | MIT |
 | [Critique Affordance](../skills/critique-affordance/SKILL.md) | Critique a rendered screen's affordances — what looks clickable, state visibility, CTA clarity, and action discoverability. | MIT |
@@ -169,7 +169,7 @@
 | [CSS Border Gradient](../skills/css-border-gradient/SKILL.md) | Apply subtle gradient-border treatments for premium web surfaces. | MIT |
 | [Curlshot](../skills/curlshot/SKILL.md) | Capture web page screenshots, PDFs and scrolling videos, or render HTML/Markdown to images, with the hosted CurlShot API. _Needs: key:CurlShot._ | MIT |
 | [Cursor Rig](../skills/cursor-rig/SKILL.md) | Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous painting that moves, without a 3D model or face tracking. _Needs: key:image-editing model, key:image-to-video model._ | MIT |
-| [Cyber Y2k](../skills/cyber-y2k/SKILL.md) | Web and App implementation guide for Cyber Y2K. | CC-BY-4.0 |
+| [Cyber Y2K](../skills/cyber-y2k/SKILL.md) | Web and App implementation guide for Cyber Y2K. | CC-BY-4.0 |
 | [Cyberpunk UI](../skills/cyberpunk-ui/SKILL.md) | Web and App implementation guide for Cyberpunk UI. | CC-BY-4.0 |
 | [Daily UI Inspiration Capture](../skills/daily-ui-inspiration-capture/SKILL.md) | Creates an article-ready daily bundle of UI inspiration with screenshots, videos, and AI-builder prompts. | MIT |
 | [Dark Blue Contrasting Clean](../skills/dark-blue-contrasting-clean/SKILL.md) | Create a dark-blue clean design system with strong contrast, cobalt gradient feature blocks, crisp framed structure, and restrained premium glow. | MIT |
@@ -197,7 +197,6 @@
 | [Design How UI Review](../skills/design-how-ui-review/SKILL.md) | Review a rendered screen or flow and rank reproducible usability, accessibility and responsive defects with evidence. | MIT |
 | [Design Impact Reporting](../skills/design-impact-reporting/SKILL.md) | Communicate design's contribution to business and user outcomes in stakeholder language. | MIT |
 | [Design It](../skills/design-it/SKILL.md) | Routes frontend design tasks to 48 specific UI styles. Triggers for websites, app screens, or UI components requesting a specific aesthetic. | CC-BY-4.0 |
-| [Design Md](../skills/design-md/SKILL.md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files _Needs: mcp:stitch._ | Apache-2.0 |
 | [Design Negotiation](../skills/design-negotiation/SKILL.md) | Advocate for design quality, scope, and timeline with partners and leadership using evidence and shared goals. Use in the conversation itself. For the commercial vocabulary behind it, use `business-design` (ux-strategy). | MIT |
 | [Design Neoclassical Pages](../skills/design-neoclassical-pages/SKILL.md) | Translate painted and engraved references into responsive neoclassical landing pages with paper surfaces, editorial type and working HTML controls. | MIT |
 | [Design Perceived Speed](../skills/design-perceived-speed/SKILL.md) | Use when a page is fast enough on paper but feels slow to users. Applies skeletons, optimistic UI and immediate feedback instead of spinners. | MIT |
@@ -222,8 +221,9 @@
 | [Design Token Audit](../skills/design-token-audit/SKILL.md) | Audit token usage across a product for coverage, drift, and hard-coded values. | MIT |
 | [Design Token Contrast](../skills/design-token-contrast/SKILL.md) | Checks WCAG 2.2 contrast between color tokens across light and dark themes and evaluates candidate replacements for explicit pairs. | MIT |
 | [Design Token Invariants](../skills/design-token-invariants/SKILL.md) | Mechanical implementation invariants for frontend design: token architecture, typography hierarchy, loading order, FOUT prevention, chrome stability, motion timing, color semantics. Use with design when building components, pages, or design systems. | MIT |
-| [Design UX](../skills/design-ux/SKILL.md) | UX / usability audit — heuristic evaluation of INTERACTIVE UIs (not just visual polish). Load with design when a UI \\"feels off\\", \\"sucks to use\\", is hard to learn, needs an instruction wall, or before shipping an interactive tool/editor/app. | MIT |
+| [Design UX](../skills/design-ux/SKILL.md) | UX / usability audit — heuristic evaluation of INTERACTIVE UIs (not just visual polish). Load with design when a UI "feels off", "sucks to use", is hard to learn, needs an instruction wall, or before shipping an interactive tool/editor/app. | MIT |
 | [Design Visible Focus Rings](../skills/design-visible-focus-rings/SKILL.md) | Use when keyboard users lose track of where they are. Replaces outline:none with a visible :focus-visible ring that meets 3:1 and clears the element's own border. | MIT |
+| [DESIGN.md](../skills/design-md/SKILL.md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files _Needs: mcp:stitch._ | Apache-2.0 |
 | [Deterministic Design](../skills/deterministic-design/SKILL.md) | Measure rendered UI layout with reproducible spatial metrics and a separately assessed usability review; distinguish measurements from subjective judgments and user tests. | MIT |
 | [Developer Signup Flow](../skills/developer-signup-flow/SKILL.md) | Design frictionless signup experiences for developers including GitHub OAuth, API key generation, and onboarding personalization. | MIT |
 | [Device Frames](../skills/device-frames/SKILL.md) | Frame screenshots, recordings, webpages, or live UI in dimensionally plausible phone, tablet, laptop, and monitor hardware. | MIT |
@@ -231,7 +231,7 @@
 | [Diagram Generator](../skills/diagram-generator/SKILL.md) | Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or existing diagram sources: flowcharts, swimlanes, attack-path graphs, data-flow diagrams, architecture, and state machines. | MIT |
 | [Digital Twin](../skills/digital-twin/SKILL.md) | Builds a digital twin of you with photoreal stills, talking clips, and lines in your cloned voice. _Needs: key:Fil, key:ElevenLabs, app:macOS._ | MIT |
 | [Distinctive Interface Builder](../skills/distinctive-interface-builder/SKILL.md) | Creates distinctive, production-grade frontend interfaces and avoids generic AI aesthetics. | MIT AND CC-BY-4.0 |
-| [Dither Ascii Ink Hover](../skills/dither-ascii-ink-hover/SKILL.md) | Reveal warm dither dots and ASCII marks beneath the pointer on an illustration using intersecting CSS masks. | MIT |
+| [Dither ASCII Ink Hover](../skills/dither-ascii-ink-hover/SKILL.md) | Reveal warm dither dots and ASCII marks beneath the pointer on an illustration using intersecting CSS masks. | MIT |
 | [Dither Background](../skills/dither-background/SKILL.md) | Creates a dark monochrome procedural background with enlarged square pixels, visible ordered dithering and gray-white highlights. | MIT |
 | [Dither Laser Dark Mode](../skills/dither-laser-dark-mode/SKILL.md) | Create a dark premium design system that combines near-black surfaces, subtle ordered-dither texture, and a thin accent-colored laser atmosphere. | MIT |
 | [Diypets Creator](../skills/diypets-creator/SKILL.md) | Create, rig and animate SVG desktop mascots through the DIYPets MCP server; use when a user wants a custom desktop pet. _Needs: mcp:diypets._ | MIT |
@@ -268,7 +268,7 @@
 | [Falling Leaves](../skills/falling-leaves/SKILL.md) | Builds falling leaves that tumble on their own axis, with a 2D canvas build and an instanced 3D variant. | MIT |
 | [Favicon](../skills/favicon/SKILL.md) | Generate favicons from a source image | MIT |
 | [Feedback Patterns](../skills/feedback-patterns/SKILL.md) | Design confirmations, status updates, and notifications that tell users an action registered. | MIT |
-| [Ffmpeg Screen Recording Zoom Polish](../skills/ffmpeg-screen-recording-zoom-polish/SKILL.md) | Polish raw OBS or QuickTime screen recordings locally with FFmpeg: slate framing, timed 1.35x UI zoom punch-ins, silence detection, -14 LUFS audio, 16:9 and 9:16 exports, and -n writes. | MIT |
+| [FFmpeg Screen Recording Zoom Polish](../skills/ffmpeg-screen-recording-zoom-polish/SKILL.md) | Polish raw OBS or QuickTime screen recordings locally with FFmpeg: slate framing, timed 1.35x UI zoom punch-ins, silence detection, -14 LUFS audio, 16:9 and 9:16 exports, and -n writes. | MIT |
 | [Figma](../skills/figma/SKILL.md) | Fetches Figma design context, screenshots, variables, and assets via the Figma MCP server and translates nodes into code. _Needs: mcp:figma._ | MIT AND CC-BY-4.0 |
 | [Figma Automation](../skills/figma-automation/SKILL.md) | Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. Always search tools first for current schemas. _Needs: mcp:rube, key:Figma._ | Apache-2.0 |
 | [Figma Designer](../skills/figma-designer/SKILL.md) | Create structured Figma screens and libraries with ELAYA spacing, radius, semantic color variables, text styles, auto layout, and component states. _Needs: key:Figma._ | MIT |
@@ -279,7 +279,7 @@
 | [Fire Paper Loader](../skills/fire-paper-loader/SKILL.md) | Builds a burning-paper ring page loader with a GLSL flame drawn in a Worker so it keeps moving on a busy main thread. | MIT |
 | [Fitts Law](../skills/fitts-law/SKILL.md) | Apply Fitts's Law — target acquisition time depends on size and distance. | MIT |
 | [Fix Cumulative Layout Shift](../skills/fix-cumulative-layout-shift/SKILL.md) | Use when content jumps while the page loads and CLS is over 0.1. Reserves space for images, fonts, ads and embeds, and verifies with layout-shift observers. | MIT |
-| [Fix Text Contrast to Wcag Aa](../skills/fix-text-contrast-to-wcag-aa/SKILL.md) | Use when text or icons may fail contrast. Computes the WCAG ratio, picks the target 4.5:1 or 3:1 threshold by text size, and darkens the failing colour until it passes. | MIT |
+| [Fix Text Contrast to WCAG AA](../skills/fix-text-contrast-to-wcag-aa/SKILL.md) | Use when text or icons may fail contrast. Computes the WCAG ratio, picks the target 4.5:1 or 3:1 threshold by text size, and darkens the failing colour until it passes. | MIT |
 | [Fixing Accessibility](../skills/fixing-accessibility/SKILL.md) | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. | MIT |
 | [Fixing Motion Performance](../skills/fixing-motion-performance/SKILL.md) | Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. | MIT |
 | [Flat Design](../skills/flat-design/SKILL.md) | Web and App implementation guide for the Flat Design style. | CC-BY-4.0 |
@@ -306,8 +306,8 @@
 | [Full Page Screenshot](../skills/full-page-screenshot/SKILL.md) | Use when asked for a full-page or long screenshot of a web page. Captures SPA scroll containers, lazy images and very tall pages through Chrome DevTools Protocol with no extra dependencies. | MIT |
 | [Funky Purple Container Tech](../skills/funky-purple-container-tech/SKILL.md) | Create a dark container-led technical design system with fuchsia-purple accents, layered rounded shells, crisp frame lines, and playful futuristic focal objects. | MIT |
 | [Gate Motion Behind Prefers Reduced Motion](../skills/gate-motion-behind-prefers-reduced-motion/SKILL.md) | Use when a UI animates and some users have vestibular disorders. Wraps decorative motion in a prefers-reduced-motion media query while keeping essential state changes visible. | MIT |
-| [Gdex UI Page Layouts](../skills/gdex-ui-page-layouts/SKILL.md) | Full page layout compositions for GDEX — trading page, portfolio page, copy trading page, and bridge page with responsive grid patterns | MIT |
-| [Gdex UI Theming](../skills/gdex-ui-theming/SKILL.md) | CSS theming system for GDEX trading UIs — dark/light modes, trading colors, responsive breakpoints, and Tailwind CSS configuration | MIT |
+| [GDEX UI Page Layouts](../skills/gdex-ui-page-layouts/SKILL.md) | Full page layout compositions for GDEX — trading page, portfolio page, copy trading page, and bridge page with responsive grid patterns | MIT |
+| [GDEX UI Theming](../skills/gdex-ui-theming/SKILL.md) | CSS theming system for GDEX trading UIs — dark/light modes, trading colors, responsive breakpoints, and Tailwind CSS configuration | MIT |
 | [Generate Image](../skills/generate-image/SKILL.md) | Generates or edits images with AI models through the OpenRouter Image API. _Needs: key:OpenRouter._ | MIT |
 | [Generate Ledger Logo Register](../skills/generate-ledger-logo-register/SKILL.md) | Generate a family of original fictional wordmarks on a Seedream contact sheet, extract transparent assets, and present them as a partner or studio logo register. _Needs: key:Seedream._ | MIT |
 | [Generate Nanobanana](../skills/generate-nanobanana/SKILL.md) | Generate and edit images/video with Google's Gemini media models (Nano Banana 2/Pro, Gemini Omni Flash), with cost-approval gates, reference-image support, and a prompt/output log per call. _Needs: key:Google Gemini._ | MIT |
@@ -322,7 +322,7 @@
 | [Globe Particles](../skills/globe-particles/SKILL.md) | Creates a globe-like 3D particle visualization with a luminous spherical core and a thinner orbital ring or flattened disc. | MIT |
 | [Globestudio](../skills/globestudio/SKILL.md) | Creates dotted world maps and animated 3D globes as web embeds, exports and shareable designs. | MIT |
 | [Gooey Blob System](../skills/gooey-blob-system/SKILL.md) | Builds a gooey blob system with SVG filters so overlapping shapes merge into one fluid, organic form. | MIT |
-| [Gpt Taste](../skills/gpt-taste/SKILL.md) | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography, and gapless bento grids. | MIT |
+| [GPT Taste](../skills/gpt-taste/SKILL.md) | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography, and gapless bento grids. | MIT |
 | [Gradient Border Flashlight](../skills/gradient-border-flashlight/SKILL.md) | Add a pointer-driven flashlight across card groups that lights both the surface and the nearest segment of each gradient border, including adjacent cards across gutters. | MIT |
 | [Gradient Design](../skills/gradient-design/SKILL.md) | Web and App implementation guide for Gradient Design. | CC-BY-4.0 |
 | [GSAP](../skills/gsap/SKILL.md) | Use when you need to add or debug professional web animations with GSAP (timelines, ScrollTrigger, stagger, transforms) in HTML/CSS/JS/React. Includes patterns for smooth motion, performance, and common pitfalls. | MIT |
@@ -334,7 +334,7 @@
 | [Heuristic Evaluation](../skills/heuristic-evaluation/SKILL.md) | Run an expert review against Nielsen's heuristics and domain criteria, with severity ratings. | MIT |
 | [Heuristic Mobile UX Audit](../skills/heuristic-mobile-ux-audit/SKILL.md) | Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best practices | MIT |
 | [Hicks Law](../skills/hicks-law/SKILL.md) | Apply Hick's Law — decision time grows with the number of simultaneous choices. | MIT |
-| [Hig Project Context](../skills/hig-project-context/SKILL.md) | Create or update a shared Apple design context document that other HIG skills use to tailor guidance. | MIT |
+| [HIG Project Context](../skills/hig-project-context/SKILL.md) | Create or update a shared Apple design context document that other HIG skills use to tailor guidance. | MIT |
 | [Higgsfield](../skills/higgsfield/SKILL.md) | Generate images and video through the Higgsfield MCP - text-to-image, text-to-video, and image-to-video with motion control across 100+ models. Generation draws real credits from the connected Higgsfield account; OAuth Connect via the dashboard MCP panel. _Needs: mcp:higgsfield._ | MIT |
 | [High Agency Interface Taste](../skills/high-agency-interface-taste/SKILL.md) | Use when building high-agency frontend interfaces with strict design taste, calibrated color, responsive layout, and motion rules. | MIT |
 | [High Contrast](../skills/high-contrast/SKILL.md) | Web and App implementation guide for High Contrast Design. | CC-BY-4.0 |
@@ -347,11 +347,11 @@
 | [HTML CSS Style Color Guide](../skills/html-css-style-color-guide/SKILL.md) | Guidelines for accessible HTML/CSS color use, including the 60-30-10 rule, backgrounds, text, and gradients. | MIT |
 | [HTML Demo](../skills/html-demo/SKILL.md) | Builds an interactive HTML demo that plays an app's UI step by step instead of recording it. | MIT |
 | [HTML Explainer Video](../skills/html-explainer-video/SKILL.md) | Turns a product, feature or idea into a finished one-minute explainer video with script, voice, HTML scenes and captions. _Needs: mcp:fil._ | MIT |
-| [HTML Posters to Pptx](../skills/html-posters-to-pptx/SKILL.md) | Creates research posters with HTML/CSS that can be exported to PDF or converted to PowerPoint. | MIT |
+| [HTML Posters to PPTX](../skills/html-posters-to-pptx/SKILL.md) | Creates research posters with HTML/CSS that can be exported to PDF or converted to PowerPoint. | MIT |
 | [HTML to Interaction Prompts](../skills/html-to-interaction-prompts/SKILL.md) | Turn an HTML reference into an article-ready pack of reusable interaction prompts with screenshots. | MIT |
-| [Hyperframes](../skills/hyperframes/SKILL.md) | Create and review editable HTML-to-video projects with the HyperFrames timeline, composition and rendering contract. | Apache-2.0 |
-| [Hyperframes CLI](../skills/hyperframes-cli/SKILL.md) | Scaffold, inspect, preview and render HyperFrames projects; use local or explicitly authorized hosted workflows. | Apache-2.0 |
-| [Hyperframes Registry](../skills/hyperframes-registry/SKILL.md) | Find and integrate editable HyperFrames blocks and components for video scenes, transitions and effects. | Apache-2.0 |
+| [HyperFrames](../skills/hyperframes/SKILL.md) | Create and review editable HTML-to-video projects with the HyperFrames timeline, composition and rendering contract. | Apache-2.0 |
+| [HyperFrames CLI](../skills/hyperframes-cli/SKILL.md) | Scaffold, inspect, preview and render HyperFrames projects; use local or explicitly authorized hosted workflows. | Apache-2.0 |
+| [HyperFrames Registry](../skills/hyperframes-registry/SKILL.md) | Find and integrate editable HyperFrames blocks and components for video scenes, transitions and effects. | Apache-2.0 |
 | [Icon System](../skills/icon-system/SKILL.md) | Specify an icon system — grid, sizing, stroke weight, naming, categories, and implementation. | MIT |
 | [Iconsax Library](../skills/iconsax-library/SKILL.md) | Extensive icon library and AI-driven icon generation skill for premium UI/UX design. | MIT |
 | [ICP Brand Design](../skills/icp-brand-design/SKILL.md) | Covers the ICP/DFINITY visual design system: tokens, color, typography, layout, components, and accessibility. | Apache-2.0 |
@@ -469,7 +469,7 @@
 | [Mobile Animation Skia](../skills/mobile-animation-skia/SKILL.md) | React Native Skia GPU-accelerated 2D graphics - Canvas, declarative drawing, shaders, image filters, Paragraph text, Atlas batch rendering, Reanimated animations. | MIT |
 | [Mobile Design](../skills/mobile-design/SKILL.md) | Design and review iOS, Android, React Native or Flutter interfaces for touch, accessibility, navigation, offline behavior and measured performance. | MIT |
 | [Mobile Native](../skills/mobile-native/SKILL.md) | Improve mobile web behavior for touch, viewport sizing, safe areas, inputs, scrolling, and native-feeling interaction. | MIT |
-| [Mobile Styling Nativewind](../skills/mobile-styling-nativewind/SKILL.md) | NativeWind v4+ - Tailwind CSS utility classes for React Native, className prop, CSS variables, dark mode, platform prefixes, animations, theming. | MIT |
+| [Mobile Styling NativeWind](../skills/mobile-styling-nativewind/SKILL.md) | NativeWind v4+ - Tailwind CSS utility classes for React Native, className prop, CSS variables, dark mode, platform prefixes, animations, theming. | MIT |
 | [Mobile Styling Unistyles](../skills/mobile-styling-unistyles/SKILL.md) | Unistyles 3.0 styling - C++ powered StyleSheet superset with zero re-renders, theming, breakpoints, variants, dynamic functions, runtime values. | MIT |
 | [Monochromatic UI](../skills/monochromatic-ui/SKILL.md) | Web and App implementation guide for Monochromatic UI. | CC-BY-4.0 |
 | [Moss Glass Controls](../skills/moss-glass-controls/SKILL.md) | Build Sylva-style dark glass action pills and woodland cards with an inset rim, pale icon well and a gradient that travels around the edge on hover. | MIT |
@@ -493,15 +493,15 @@
 | [Neumorphism](../skills/neumorphism/SKILL.md) | Web and App implementation guide for Neumorphism (Soft UI). | CC-BY-4.0 |
 | [Never Encode Meaning in Color Alone](../skills/never-encode-meaning-in-color-alone/SKILL.md) | Use when status, errors or chart series are distinguished only by hue. Adds a second channel — icon, label, pattern or shape — so colour-blind users still read the signal. | MIT |
 | [No AI Design Slop](../skills/no-ai-design-slop/SKILL.md) | Acts as a passive design quality gate that catches generic AI design defaults and UI defects without forcing a neutral redesign. | MIT |
-| [Nsfw AI Spicyapi](../skills/nsfw-ai-spicyapi/SKILL.md) | Before you use this: Generates adult content through a paid service and uploads the user's images to it. Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adults-only / consent rules. _Needs: key:SpicyAPI._ | MIT |
+| [NSFW AI Spicyapi](../skills/nsfw-ai-spicyapi/SKILL.md) | Before you use this: Generates adult content through a paid service and uploads the user's images to it. Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adults-only / consent rules. _Needs: key:SpicyAPI._ | MIT |
 | [Number Details](../skills/number-details/SKILL.md) | Add decorative 01, 02, 03 numeric detail markers. | MIT |
 | [Onboarding Design](../skills/onboarding-design/SKILL.md) | Design the first-run experience — activation path, progressive disclosure, and time to first value. | MIT |
 | [Onboarding Psychologist](../skills/onboarding-psychologist/SKILL.md) | Design first-use and onboarding experiences that bring an early win, cut setup friction, build ownership and form habits through stable cues. | CC-BY-4.0 |
-| [Opentype Avar Segment Map Validation](../skills/opentype-avar-segment-map-validation/SKILL.md) | Verify OpenType avar 1.0 axis count, normalization anchors and non-retrograde mapping order. | CC-BY-4.0 |
-| [Opentype Fvar Axis Instance Validation](../skills/opentype-fvar-axis-instance-validation/SKILL.md) | Check variable font axis ranges and named-instance coordinates before shipping an editable font. | CC-BY-4.0 |
-| [Opentype Hmtx Metric Coverage Audit](../skills/opentype-hmtx-metric-coverage-audit/SKILL.md) | Verify actual horizontal metric encoding and reused advance widths against selected glyph expectations. | CC-BY-4.0 |
-| [Opentype Name Platform Record Audit](../skills/opentype-name-platform-record-audit/SKILL.md) | Verify exported UTF-16BE name records for a declared Windows language and naming contract. | CC-BY-4.0 |
-| [Opentype Stat Axis Label Coverage](../skills/opentype-stat-axis-label-coverage/SKILL.md) | Check STAT design-axis coverage and look up the name IDs referenced by captured AxisValue records. | CC-BY-4.0 |
+| [OpenType Avar Segment Map Validation](../skills/opentype-avar-segment-map-validation/SKILL.md) | Verify OpenType avar 1.0 axis count, normalization anchors and non-retrograde mapping order. | CC-BY-4.0 |
+| [OpenType Fvar Axis Instance Validation](../skills/opentype-fvar-axis-instance-validation/SKILL.md) | Check variable font axis ranges and named-instance coordinates before shipping an editable font. | CC-BY-4.0 |
+| [OpenType Hmtx Metric Coverage Audit](../skills/opentype-hmtx-metric-coverage-audit/SKILL.md) | Verify actual horizontal metric encoding and reused advance widths against selected glyph expectations. | CC-BY-4.0 |
+| [OpenType Name Platform Record Audit](../skills/opentype-name-platform-record-audit/SKILL.md) | Verify exported UTF-16BE name records for a declared Windows language and naming contract. | CC-BY-4.0 |
+| [OpenType Stat Axis Label Coverage](../skills/opentype-stat-axis-label-coverage/SKILL.md) | Check STAT design-axis coverage and look up the name IDs referenced by captured AxisValue records. | CC-BY-4.0 |
 | [Operational Enterprise AI](../skills/operational-enterprise-ai/SKILL.md) | Designs enterprise AI product pages that explain system boundaries, approvals, auditability and rollback. | MIT |
 | [Optimize Web Animations](../skills/optimize-web-animations/SKILL.md) | Profiles, audits and optimizes frontend animation performance, memory leaks, long-session slowdowns, CSS, canvas and WebGL loops. | MIT |
 | [Optimize Web Font Loading](../skills/optimize-web-font-loading/SKILL.md) | Use when text is invisible during load or fonts cause a swap jump. Applies font-display, subsetting, preload and metric overrides. | MIT |
@@ -528,7 +528,7 @@
 | [Power BI Model Review](../skills/power-bi-model-review/SKILL.md) | Review semantic models, relationships, and DAX design choices. | MIT |
 | [Power BI Report Design](../skills/power-bi-report-design/SKILL.md) | Improve Power BI report structure and visual decisions. | MIT |
 | [Power BI Report Design Best Practices](../skills/power-bi-report-design-best-practices/SKILL.md) | Provides Power BI report and dashboard design practices for layout, charts, accessibility, and performance. | MIT |
-| [Pptx Reference Deck Analysis](../skills/pptx-reference-deck-analysis/SKILL.md) | Use when analyzing a reference PPTX for read-only structure, theme, typography, layout rhythm, diagnostics, derived template catalogs, or safe OOXML package inspection. | MIT |
+| [PPTX Reference Deck Analysis](../skills/pptx-reference-deck-analysis/SKILL.md) | Use when analyzing a reference PPTX for read-only structure, theme, typography, layout rhythm, diagnostics, derived template catalogs, or safe OOXML package inspection. | MIT |
 | [Preload Web Fonts to Avoid Flash](../skills/preload-web-fonts-to-avoid-flash/SKILL.md) | Use when a custom font causes a flash of invisible or unstyled text. Preloads the file, matches fallback metrics, and picks font-display deliberately. | MIT |
 | [Premium 3D Website](../skills/premium-3d-website/SKILL.md) | Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, physics-based interactions, smooth animations, preloaders, and device optimization. | CC-BY-4.0 |
 | [Premium Frontend UI](../skills/premium-frontend-ui/SKILL.md) | A comprehensive guide for GitHub Copilot to craft immersive, high-performance web experiences with advanced motion, typography, and architectural craftsmanship. | MIT |
@@ -564,7 +564,7 @@
 | [Remotion](../skills/remotion/SKILL.md) | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays _Needs: mcp:stitch._ | Apache-2.0 |
 | [Remotion Maps](../skills/remotion-maps/SKILL.md) | Plan a reproducible map animation in Remotion and keep route overlays aligned with the camera. | CC-BY-4.0 |
 | [Remotion Markup](../skills/remotion-markup/SKILL.md) | Review frame-driven React composition markup for deterministic timing, layering and clipping in Remotion. | CC-BY-4.0 |
-| [Remotion to Hyperframes](../skills/remotion-to-hyperframes/SKILL.md) | Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison limits. | Apache-2.0 |
+| [Remotion to HyperFrames](../skills/remotion-to-hyperframes/SKILL.md) | Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison limits. | Apache-2.0 |
 | [Remotion Video](../skills/remotion-video/SKILL.md) | Use for remotion video requests such as “make a video with Remotion”, “create a programmatic/data-driven video in React”. | MIT |
 | [Remove Animations](../skills/remove-animations/SKILL.md) | Remove unnecessary interface motion while preserving final states, focus, layout, and animation-dependent behavior. | MIT |
 | [Render Depth Snow](../skills/render-depth-snow/SKILL.md) | Build small, windblown Three.js snow with optical depth, irregular translucent ice, bokeh and shutter trails. | MIT |
@@ -628,7 +628,7 @@
 | [Stitch Loop](../skills/stitch-loop/SKILL.md) | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern _Needs: mcp:stitch._ | Apache-2.0 |
 | [Stitch UI Design](../skills/stitch-ui-design/SKILL.md) | Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This skill helps create precise, actionable prompts that generate high-quality UI designs for web and mobile applications. | MIT |
 | [Studiorouter](../skills/studiorouter/SKILL.md) | Generate and edit AI videos, images and audio across multiple providers at provider cost, with no subscription or generation markup, through Studio Router via MCP or REST. _Needs: key:StudioRouter._ | MIT |
-| [Styleseed Design Review](../skills/styleseed-design-review/SKILL.md) | Reviews UI/frontend code and tells you exactly why it \\"looks AI-generated\\" — then how to fix it. | MIT |
+| [StyleSeed Design Review](../skills/styleseed-design-review/SKILL.md) | Reviews UI/frontend code and tells you exactly why it "looks AI-generated" — then how to fix it. | MIT |
 | [Suzhe UI](../skills/suzhe-ui/SKILL.md) | Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-tiered motion, and 16 rejected anti-patterns. | Apache-2.0 |
 | [SVG Animation](../skills/svg-animation/SKILL.md) | Use for svg animation requests such as “animate an SVG”, “make a line draw itself on”. | MIT |
 | [Swiss Design](../skills/swiss-design/SKILL.md) | Web and App implementation guide for Swiss Design (International Typographic Style). | CC-BY-4.0 |
@@ -665,7 +665,7 @@
 | [Typography Scale](../skills/typography-scale/SKILL.md) | Create a modular type scale with size, weight, and line-height relationships. | MIT |
 | [UI A11y](../skills/ui-a11y/SKILL.md) | Audit a component or page for accessibility issues and fix them | MIT |
 | [UI Component](../skills/ui-component/SKILL.md) | Generate a new UI component following the StyleSeed design conventions | MIT |
-| [UI Design](../skills/ui-design/SKILL.md) | Mandatory for any product''s screens, a builder''s too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look. | MIT |
+| [UI Design](../skills/ui-design/SKILL.md) | Mandatory for any product's screens, a builder's too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look. | MIT |
 | [UI Design System](../skills/ui-design-system/SKILL.md) | Use when building a design system: tokens, component docs, responsive scales or developer handoff. Generates tokens with design_token_generator.py. | MIT |
 | [UI Development](../skills/ui-development/SKILL.md) | UI component development standards for MetaMask clients: design-system-first hierarchy, availability checks, and design tokens. | MIT |
 | [UI from Screenshot](../skills/ui-from-screenshot/SKILL.md) | Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences. | MIT |
@@ -688,7 +688,7 @@
 | [Unslop UI Audit](../skills/unslop-ui-audit/SKILL.md) | Use the Unslop UI design linter for static frontend diagnostics, contrast checks, and reviewing design presets. _Needs: mcp:unslop._ | MIT |
 | [Unsplash Asset Images](../skills/unsplash-asset-images/SKILL.md) | Selects high-quality Unsplash images for avatars, portraits, backgrounds and wallpapers and gives suitable sizes and aspect ratios. | MIT |
 | [Unsplash Integration](../skills/unsplash-integration/SKILL.md) | Integration skill for searching and fetching high-quality, free-to-use professional photography from Unsplash. _Needs: key:Unsplash._ | MIT |
-| [Url to Motion Design](../skills/url-to-motion-design/SKILL.md) | Turns a launch film or video post into original Fil HTML motion scenes, screenshots, a screening page and MP4s. | MIT |
+| [URL to Motion Design](../skills/url-to-motion-design/SKILL.md) | Turns a launch film or video post into original Fil HTML motion scenes, screenshots, a screening page and MP4s. | MIT |
 | [Usability Test Plan](../skills/usability-test-plan/SKILL.md) | Design a usability study — research questions, methodology, participant criteria, metrics, and facilitation guide. | MIT |
 | [User Flow Diagram](../skills/user-flow-diagram/SKILL.md) | Diagram screen-level paths, decision points, and branch logic. | MIT |
 | [User Persona](../skills/user-persona/SKILL.md) | Build research-grounded personas with goals, frustrations, and behavioural patterns. | MIT |
@@ -700,8 +700,8 @@
 | [UX Researcher Designer](../skills/ux-researcher-designer/SKILL.md) | UX research: personas, journey maps, usability test plans, synthesis. | MIT |
 | [UX Review](../skills/ux-review/SKILL.md) | Validate a UX spec, HUD design or pattern library — accessibility, GDD alignment, readiness. APPROVED / NOT ASSESSED / NEEDS REVISION / MAJOR REVISION NEEDED. | MIT |
 | [UX Writing](../skills/ux-writing/SKILL.md) | Write interface copy — microcopy, error messages, empty states, and CTAs. | MIT |
+| [UX/UI Principles](../skills/uxui-principles/SKILL.md) | Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation. | CC-BY-4.0 |
 | [Uxkin Research](../skills/uxkin-research/SKILL.md) | Research how real products handle a screen, flow or visual style before designing it: search UXKIN's real iOS screens, user journeys and website design systems, compare several and report what they share. _Needs: mcp:uxkin._ | MIT |
-| [Uxui Principles](../skills/uxui-principles/SKILL.md) | Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation. | CC-BY-4.0 |
 | [Vantajs](../skills/vantajs/SKILL.md) | Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, performance, integration in React/Next.js). | MIT |
 | [Vaporwave](../skills/vaporwave/SKILL.md) | Web and App implementation guide for Vaporwave. | CC-BY-4.0 |
 | [Variant](../skills/variant/SKILL.md) | Builds multiple variants of a component you're working on and helps you iterate and pick one. | MIT |
@@ -733,7 +733,7 @@
 | [Web Review](../skills/web-review/SKILL.md) | Review a website or landing page and list what to fix, most important first: message, generic AI look, consistency, copy, mobile, accessibility, speed and missing states. | MIT |
 | [Web Styling Cva](../skills/web-styling-cva/SKILL.md) | Class Variance Authority - type-safe component variant styling with cva(), compound variants, and VariantProps. | MIT |
 | [Web Styling Design Tokens](../skills/web-styling-design-tokens/SKILL.md) | Design token architecture - primitive/semantic/component tiers, naming grammar, CSS custom property delivery, and DTCG build pipelines. | MIT |
-| [Web Styling Scss Modules](../skills/web-styling-scss-modules/SKILL.md) | SCSS Modules - locally scoped component stylesheets, cascade layers, the Sass module system, mixins, and build-time versus runtime values. | MIT |
+| [Web Styling SCSS Modules](../skills/web-styling-scss-modules/SKILL.md) | SCSS Modules - locally scoped component stylesheets, cascade layers, the Sass module system, mixins, and build-time versus runtime values. | MIT |
 | [Web Styling Tailwind](../skills/web-styling-tailwind/SKILL.md) | Tailwind CSS v4 - utility-first CSS framework with CSS-first configuration. | MIT |
 | [Web Styling Theming](../skills/web-styling-theming/SKILL.md) | Runtime theming - applying a theme system to a live app without flash. | MIT |
 | [WebGL 3D Object](../skills/webgl-3d-object/SKILL.md) | Create a real 3D WebGL object with geometric mesh depth, physically based material, directional and ambient lighting, perspective camera, subtle rotation, and floating motion. | MIT |
@@ -745,9 +745,9 @@
 | [Wireframe Spec](../skills/wireframe-spec/SKILL.md) | Specify wireframe layout — content priority, component placement, and annotation. | MIT |
 | [Woodland Chapter Cameras](../skills/woodland-chapter-cameras/SKILL.md) | Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses. | MIT |
 | [Workflow Progress Screenshots](../skills/workflow-progress-screenshots/SKILL.md) | Captures and sends real screenshots of visual work at the start, key moment and result, checking each image first. | MIT |
-| [Write Design Md](../skills/write-design-md/SKILL.md) | Write or update a project's DESIGN.md from the colors, type, spacing and components it really uses, with rules agents follow so new screens match. | MIT |
+| [Write DESIGN.md](../skills/write-design-md/SKILL.md) | Write or update a project's DESIGN.md from the colors, type, spacing and components it really uses, with rules agents follow so new screens match. | MIT |
 | [x402 Agent API Skill](../skills/x402-agent-api-skill/SKILL.md) | Call paid x402 API endpoints to host images and generate QR codes from an AI agent. _Needs: key:Wallet._ | MIT-0 |
-| [Y2k Design](../skills/y2k-design/SKILL.md) | Web and App implementation guide for Y2K Design. | CC-BY-4.0 |
+| [Y2K Design](../skills/y2k-design/SKILL.md) | Web and App implementation guide for Y2K Design. | CC-BY-4.0 |
 | [Yir Media](../skills/yir-media/SKILL.md) | Before you use this: Paid media generation; prompts and reference media go to Yir and its providers. Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote first, submit once with an idempotency key, poll and download. _Needs: key:Yir._ | CC-BY-4.0 |
 | [YouTube Intro Outro](../skills/youtube-intro-outro/SKILL.md) | Use for youtube intro outro requests such as “make a YouTube intro”, “create a channel intro”. | MIT |
 | [Zeigarnik Effect](../skills/zeigarnik-effect/SKILL.md) | Apply the Zeigarnik Effect — incomplete tasks stay mentally active. | MIT |

@@ -1,6 +1,6 @@
 # Skills
 
-10,370 skills by category. Each folder here holds a `SKILL.md`, whose front matter says what the skill is for and when to use it.
+10,371 skills by category. Each folder here holds a `SKILL.md`, whose front matter says what the skill is for and when to use it.
 
 | Category | Skills |
 | --- | ---: |
@@ -15,7 +15,7 @@
 | [Language & framework](../lists/language-framework.md) | 620 |
 | [Marketing & growth](../lists/marketing-growth.md) | 547 |
 | [Product & planning](../lists/product-planning.md) | 205 |
-| [Productivity & office](../lists/productivity-office.md) | 269 |
+| [Productivity & office](../lists/productivity-office.md) | 270 |
 | [QA & review](../lists/qa-review.md) | 665 |
 | [Research & analysis](../lists/research-analysis.md) | 386 |
 | [Sales & customer success](../lists/sales-customer-success.md) | 83 |

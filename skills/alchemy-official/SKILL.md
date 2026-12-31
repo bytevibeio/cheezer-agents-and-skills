@@ -39,8 +39,6 @@ metadata:
     emoji: "⚗️"
     primaryEnv: ALCHEMY_API_KEY
     homepage: https://www.alchemy.com
-    primaryEnv: ALCHEMY_API_KEY
-    homepage: https://www.alchemy.com
 ---
 # AI + Alchemy API Integration Guide
 

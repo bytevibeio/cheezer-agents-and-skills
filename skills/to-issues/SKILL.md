@@ -26,7 +26,7 @@ _Source: [mattpocock/skills](https://github.com/mattpocock/skills) (MIT)._
 
 Break a plan into independently-grabbable issues using vertical slices (tracer bullets).
 
-The issue tracker and triage label vocabulary should have been provided to you — run `/setup-matt-pocock-skills` if not.
+The issue tracker and triage label vocabulary should have been provided to you — run `/setup-engineering-skills` if not.
 
 ## Process
 
@@ -113,4 +113,4 @@ Do NOT close or modify any parent issue.
 - Does not authorize destructive, production, paid, or external-message actions without explicit user approval.
 - Validate generated artifacts or recommendations against the user's real sources before treating them as final.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: names of renamed skills updated -->

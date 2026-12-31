@@ -28,6 +28,6 @@ metadata:
 
 1. 生成后**读一遍报告文件**，把「结论与计划」补充完整再告知用户。
 2. 深入分析可再配合 `market-data` 技能取 4h/1h 细化结构，配合 `query-token-audit` 做合约安全检查。
-3. 研报仅供参考，不构成投资建议 —— 涉及下单前先走 `xinyuzjj-risk-guard`。
+3. 研报仅供参考，不构成投资建议 —— 涉及下单前先走 `trade-risk-guard`。
 
 <!-- Changed by Cheezer AI, 2026-12-28: angle brackets in the description replaced; names of renamed skills updated; version in the form x.y.z -->

@@ -4,6 +4,9 @@ description: "Authorized multi-stage attack-path planning and orchestration span
 risk: offensive
 license: "MIT"
 ---
+
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -176,4 +179,4 @@ For detailed phase methodology, toolchains, and playbooks, refer to:
 
 > Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).
 
-<!-- Changed by Cheezer AI, 2026-12-28: recipes for phishing, hidden persistence and evasion removed; references/evasion-cheatsheet.md deleted -->
+<!-- Changed by Cheezer AI, 2026-12-31: recipes for phishing, hidden persistence and evasion removed; references/evasion-cheatsheet.md deleted; warning at the top -->

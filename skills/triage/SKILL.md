@@ -60,7 +60,7 @@ For a PR, the same states read against the attached code: `ready-for-agent` mean
 
 Every triaged issue should carry exactly one category role and one state role. If state roles conflict, flag it and ask the maintainer before doing anything else.
 
-These are canonical role names — the actual label strings used in the issue tracker may differ. The mapping should have been provided to you - check whether `/setup-matt-pocock-skills` is installed; it is not bundled here. If absent, collect the mapping without installing or changing configuration automatically.
+These are canonical role names — the actual label strings used in the issue tracker may differ. The mapping should have been provided to you - check whether `/setup-engineering-skills` is installed; it is not bundled here. If absent, collect the mapping without installing or changing configuration automatically.
 
 State transitions: an unlabeled issue normally goes to `needs-triage` first; from there it moves to `needs-info`, `ready-for-agent`, `ready-for-human`, or `wontfix`. `needs-info` returns to `needs-triage` once the reporter replies. The maintainer can override at any time — flag transitions that look unusual and ask before proceeding.
 
@@ -138,4 +138,4 @@ If prior triage notes exist on the issue or PR, read them, check whether the rep
 - Does not authorize destructive, production, paid, or external-message actions without explicit user approval.
 - Validate generated artifacts or recommendations against the user's real sources before treating them as final.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: names of renamed skills updated -->

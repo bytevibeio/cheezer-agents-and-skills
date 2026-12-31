@@ -6,6 +6,8 @@ risk: offensive
 license: MIT
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -192,4 +194,4 @@ Use @api-security-best-practices to audit API error handling
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
-<!-- Changed by Cheezer AI, 2026-12-28: names of renamed skills updated -->
+<!-- Changed by Cheezer AI, 2026-12-31: names of renamed skills updated; warning at the top -->

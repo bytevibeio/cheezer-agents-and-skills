@@ -10,6 +10,8 @@ compatibility: Requires explicit written authorization for a target scope plus t
 report_count: 25
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 # Hunt Business Logic
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -259,4 +261,4 @@ cat scope.txt  # target list from the authorized engagement brief
 
 For example, a sandbox order with canonical total 10.00 USD must reject a callback for 0.01 USD or the wrong controlled order even if the provider signature is valid; replay of the same valid event must not credit twice. Verify persisted state with fulfillment disabled, then clean up synthetic fixtures. These are proposed checks, not observed findings.
 
-<!-- Changed by Cheezer AI, 2026-12-28: main title added -->
+<!-- Changed by Cheezer AI, 2026-12-31: main title added; warning at the top -->

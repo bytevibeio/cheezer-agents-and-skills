@@ -85,9 +85,9 @@ Watch for: overconfidence, anchoring, sunk cost, groupthink between agents that 
 |---|---|
 | Run a mission with agent contracts, scheduling, messages | `zal-autogenesis`, `autonomous-agent-swarm`, `agent-company` |
 | Measure whether a change actually improved anything | `aeon-benchmark` |
-| Build or grow skills | `unix0linux-skill-forge` |
+| Build or grow skills | `skill-collection-builder` |
 | Feasibility verdict on an ambition | `dream-engineering` |
-| Research across every source family | `deep-web-research`, `sasan-world-libraries` |
+| Research across every source family | `deep-web-research`, `world-libraries-search` |
 | Biomedical literature and gaps | `zal-bios` |
 | Materials, astronomy data, quantum computing | `computational-discovery-lab` |
 | Spacecraft and mission design | `space-systems-engineering` |

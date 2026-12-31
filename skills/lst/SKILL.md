@@ -53,7 +53,7 @@ npx starkfi@latest lst-claim --simulate --json                  # everything tha
 
 1. Offer both ways, and let the user choose:
     - **Redeem:** the value in `expected`, but later.
-    - **Sell** the xSTRK with the `ahmetenesdur-trade` skill: at once, at the market price. Compare `npx starkfi@latest quote 1 xSTRK STRK --json` with `exchangeRate` in `lst-stats`.
+    - **Sell** the xSTRK with the `starknet-token-swap` skill: at once, at the market price. Compare `npx starkfi@latest quote 1 xSTRK STRK --json` with `exchangeRate` in `lst-stats`.
 2. After a redemption, `lst-withdrawals` shows the request with `claimableBy`, 7 days after it was made. Endur normally pays by itself, and the request then disappears from the list.
 3. Run `lst-claim` only for a request that is still listed with `claimable: true`.
 

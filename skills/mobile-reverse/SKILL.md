@@ -4,6 +4,9 @@ description: "Authorized Android/iOS application reverse engineering and securit
 risk: offensive
 license: "MIT"
 ---
+
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -223,4 +226,4 @@ Use approved app builds and dedicated test devices/accounts; obtaining an APK/IP
 
 The scripts and tool-index/RULES ecosystem named in the guide are not bundled. Frida APIs/Java/ObjC bridges and Objection commands vary by version; verify the installed implementation, target ABI, module/class/method availability and overload before hooking. Several examples remain pseudocode (empty callbacks, missing bytesToHex helper and app-specific symbols). Hardware-backed keys may have getEncoded() return null. dsymutil cannot recreate stripped debug information; demangling does not undo semantic obfuscation. Avoid real key/keychain/cookie dumps and validate with canary material, keeping artifacts private. No app, device, hook, proxy or bypass ran during review.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: warning at the top -->

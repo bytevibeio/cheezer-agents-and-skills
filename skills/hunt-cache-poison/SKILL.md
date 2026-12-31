@@ -10,6 +10,8 @@ compatibility: Requires explicit written authorization for a target scope plus t
 report_count: 8
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 # Hunt Cache Poison
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -384,4 +386,4 @@ Use an owner-provided test cache namespace or disposable lab, two controlled cli
 
 GET and HEAD may take different caching paths. Age/Via/HIT headers suggest infrastructure but do not prove your injected response was stored, its key, worldwide scope or TTL. `max-age` and Age do not capture every CDN override. Deception, reset-link poisoning and shared-response poisoning need distinct evidence; disclosure does not imply account takeover without a usable authentication secret or separate demonstrated path. Treat named-target scenarios and payout claims as historical attribution, not guaranteed impact or authorization.
 
-<!-- Changed by Cheezer AI, 2026-12-28: main title added -->
+<!-- Changed by Cheezer AI, 2026-12-31: main title added; warning at the top -->

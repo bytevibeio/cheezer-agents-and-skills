@@ -3,7 +3,7 @@ name: cmake-vcpkg
 description: "Guides CMake presets, vcpkg manifest dependencies, toolchain settings and cross-compiler C++ configuration. Use when configuring CMake or vcpkg for a cross-platform C++ project."
 ---
 
-# CMake Vcpkg
+# CMake vcpkg
 
 Inspect the project's existing CMake presets and vcpkg configuration before suggesting changes. When `vcpkg.json` is present, maintain dependencies in that manifest and restore them through CMake configuration or `vcpkg install` without package names; do not substitute classic-mode `vcpkg install <library>` commands.
 Prefer shared cache variables and toolchain settings in `CMakePresets.json`. Put machine-specific paths in untracked `CMakeUserPresets.json`, and use a presets schema supported by the project's CMake version. Set `CMAKE_TOOLCHAIN_FILE` before the first `project()` call, preferably through a preset.

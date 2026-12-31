@@ -114,7 +114,7 @@ Procedure:
 
 **Phase B — Project `framework-skills/` → Agent directories**
 
-The `cyanheads-setup` skill instructs consumers to copy `framework-skills/*` into their agent's skill directory at init time. Those copies go stale unless re-synced. Detect which agent directories exist and propagate:
+The `mcp-ts-core-setup` skill instructs consumers to copy `framework-skills/*` into their agent's skill directory at init time. Those copies go stale unless re-synced. Detect which agent directories exist and propagate:
 
 | Agent | Directory |
 |:------|:----------|

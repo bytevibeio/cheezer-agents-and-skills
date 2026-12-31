@@ -4,7 +4,7 @@
 
 | Skill | What it does | License |
 | --- | --- | --- |
-| [.NET Aot Compat](../skills/dotnet-aot-compat/SKILL.md) | Makes .NET projects compatible with Native AOT and trimming by resolving IL trim and AOT analyzer warnings. | MIT |
+| [.NET AOT Compat](../skills/dotnet-aot-compat/SKILL.md) | Makes .NET projects compatible with Native AOT and trimming by resolving IL trim and AOT analyzer warnings. | MIT |
 | [.NET Architecture Instructions](../skills/dotnet-architecture-instructions/SKILL.md) | Apply architecture conventions to .NET project structure. | MIT |
 | [.NET Backend](../skills/dotnet-backend/SKILL.md) | Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patterns. | MIT |
 | [.NET Backend Patterns](../skills/dotnet-backend-patterns/SKILL.md) | Covers C#/.NET backend patterns for APIs, MCP servers, async, DI, EF Core, Dapper, caching and testing. | MIT |
@@ -12,14 +12,15 @@
 | [.NET Breaking Changes](../skills/dotnet-breaking-changes/SKILL.md) | Guides safe changes to .NET and C# public APIs so downstream callers, target frameworks, and friend assemblies do not break. | MIT |
 | [.NET Framework](../skills/dotnet-framework/SKILL.md) | Guides .NET Framework projects with msbuild, legacy project files, and C# 7.3 limits. | MIT |
 | [.NET Framework Upgrade Specialist](../skills/net-framework-upgrade-specialist/SKILL.md) | Guides sequential upgrades of multi-project .NET solutions to newer frameworks with builds, tests, and CI/CD updates. | MIT |
-| [.NET Maui](../skills/dotnet-maui/SKILL.md) | .NET MAUI patterns for views, navigation, data binding, layout, performance, security, and testing. | MIT |
-| [.NET Maui 9 to .NET Maui 10 Upgrade](../skills/dotnet-maui-9-to-dotnet-maui-10-upgrade/SKILL.md) | Guides upgrading .NET MAUI apps from version 9 to 10, covering breaking changes, deprecated APIs, and ListView migration. | MIT |
+| [.NET MAUI](../skills/dotnet-maui/SKILL.md) | .NET MAUI patterns for views, navigation, data binding, layout, performance, security, and testing. | MIT |
+| [.NET MAUI 9 to .NET MAUI 10 Upgrade](../skills/dotnet-maui-9-to-dotnet-maui-10-upgrade/SKILL.md) | Guides upgrading .NET MAUI apps from version 9 to 10, covering breaking changes, deprecated APIs, and ListView migration. | MIT |
 | [.NET Timezone](../skills/dotnet-timezone/SKILL.md) | .NET timezone guidance for C# applications, with snippets for conversions, IDs, and DST handling. | MIT |
 | [.NET Upgrade](../skills/dotnet-upgrade/SKILL.md) | Plan and verify a .NET target framework and dependency upgrade. | MIT |
 | [.NET WPF](../skills/dotnet-wpf/SKILL.md) | Build WPF desktop apps with C#, XAML, MVVM, data binding, dependency injection, and async UI patterns. | MIT |
-| [Accelerated Computing Cudf](../skills/accelerated-computing-cudf/SKILL.md) | Official NVIDIA-authored guidance for NVIDIA cuDF GPU DataFrames, pandas acceleration, dask-cuDF, ETL, joins, groupby, CSV/Parquet I/O, nullable semantics, and multi-GPU DataFrame workloads. _Needs: app:GPU._ | CC-BY-4.0 AND Apache-2.0 |
+| [Accelerated Computing cuDF](../skills/accelerated-computing-cudf/SKILL.md) | Official NVIDIA-authored guidance for NVIDIA cuDF GPU DataFrames, pandas acceleration, dask-cuDF, ETL, joins, groupby, CSV/Parquet I/O, nullable semantics, and multi-GPU DataFrame workloads. _Needs: app:GPU._ | CC-BY-4.0 AND Apache-2.0 |
 | [Add Aspire to Blazor](../skills/add-aspire-to-blazor/SKILL.md) | Adds .NET Aspire integration to an existing Blazor Web App or WebAssembly app, wiring service discovery and telemetry. | MIT |
 | [Ai4m AR SDK Dev](../skills/ai4m-ar-sdk-dev/SKILL.md) | Use when writing or reviewing C or C++ code calling the NVIDIA Augmented Reality (AR) SDK. Not for install (ai4m-ar-sdk-setup), sample runs (ai4m-ar-sdk-run) or errors (ai4m-ar-sdk-troubleshoot). _Needs: app:GPU._ | CC-BY-4.0 AND Apache-2.0 |
+| [AKQuant](../skills/akquant/SKILL.md) | Generates executable akquant quantitative strategy code covering data interfaces, orders, risk rules, and parameter optimization. | MIT |
 | [Android Jetpack Compose Expert](../skills/android-jetpack-compose-expert/SKILL.md) | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3. | MIT |
 | [Angular](../skills/angular/SKILL.md) | Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydration, and reactive patterns. | MIT |
 | [Angular Best Practices](../skills/angular-best-practices/SKILL.md) | Angular performance optimization and best practices guide. | MIT |
@@ -32,7 +33,7 @@
 | [API Errors](../skills/api-errors/SKILL.md) | McpError constructor, JsonRpcErrorCode reference, and error handling patterns for `@cyanheads/mcp-ts-core`. | Apache-2.0 |
 | [API Utils](../skills/api-utils/SKILL.md) | API reference for all utilities exported from `@cyanheads/mcp-ts-core/utils`. | Apache-2.0 |
 | [Ask Sonner](../skills/ask-sonner/SKILL.md) | Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, theming, and placement. | MIT |
-| [ASP.NET Rest APIs](../skills/aspnet-rest-apis/SKILL.md) | Guides building ASP.NET Core REST APIs with controllers or minimal APIs, data access, auth, testing, and deployment. | MIT |
+| [ASP.NET REST APIs](../skills/aspnet-rest-apis/SKILL.md) | Guides building ASP.NET Core REST APIs with controllers or minimal APIs, data access, auth, testing, and deployment. | MIT |
 | [Aspire](../skills/aspire/SKILL.md) | Covers creating, running, debugging and deploying Aspire distributed apps with an AppHost, dashboard and integrations. _Needs: app:Docker._ | MIT |
 | [Astro](../skills/astro/SKILL.md) | Astro content-first framework - islands architecture, content collections, file-based routing, SSR/SSG hybrid rendering, View Transitions, server islands. | MIT |
 | [Astro Coding Rules](../skills/astro-coding-rules/SKILL.md) | Astro 7 standards for content-driven sites: islands architecture, content collections, TypeScript, SEO and images. | MIT |
@@ -42,7 +43,7 @@
 | [Async Rust Patterns](../skills/async-rust-patterns/SKILL.md) | Implement asynchronous Rust tasks, coordination, and cancellation. | MIT |
 | [Author Component](../skills/author-component/SKILL.md) | Guides creating or reviewing Blazor components with correct parameters, EventCallback, lifecycle, async and disposal patterns. | MIT |
 | [Avalonia Layout Zafiro](../skills/avalonia-layout-zafiro/SKILL.md) | Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy. | MIT |
-| [Avalonia Viewmodels Zafiro](../skills/avalonia-viewmodels-zafiro/SKILL.md) | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. | MIT |
+| [Avalonia ViewModels Zafiro](../skills/avalonia-viewmodels-zafiro/SKILL.md) | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. | MIT |
 | [Avalonia Zafiro Development](../skills/avalonia-zafiro-development/SKILL.md) | Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit. | MIT |
 | [Avoid Any](../skills/avoid-any/SKILL.md) | Explains why TypeScript's any disables type checking and how to replace it by position. | MIT |
 | [Avoid Widening](../skills/avoid-widening/SKILL.md) | Keeps TypeScript types as narrow as inferred values, annotating only to add information and avoiding wider annotations. | MIT |
@@ -71,7 +72,7 @@
 | [Azure Communication Callingserver Java](../skills/azure-communication-callingserver-java/SKILL.md) | ⚠️ DEPRECATED: This SDK has been renamed to Call Automation. For new projects, use azure-communication-callautomation instead. This skill is for maintaining legacy code only. | MIT |
 | [Azure Communication Chat Java](../skills/azure-communication-chat-java/SKILL.md) | Build real-time chat applications with thread management, messaging, participants, and read receipts. | MIT |
 | [Azure Communication Common Java](../skills/azure-communication-common-java/SKILL.md) | Azure Communication Services common utilities for Java. | MIT |
-| [Azure Cosmos Db Py](../skills/azure-cosmos-db-py/SKILL.md) | Build production-grade Azure Cosmos DB NoSQL services following clean code, security best practices, and TDD principles. | MIT |
+| [Azure Cosmos DB Py](../skills/azure-cosmos-db-py/SKILL.md) | Build production-grade Azure Cosmos DB NoSQL services following clean code, security best practices, and TDD principles. | MIT |
 | [Azure Cosmos Java](../skills/azure-cosmos-java/SKILL.md) | Azure Cosmos DB SDK for Java. NoSQL database operations with global distribution, multi-model support, and reactive patterns. | MIT |
 | [Azure Cosmos TS](../skills/azure-cosmos-ts/SKILL.md) | Azure Cosmos DB JavaScript/TypeScript SDK (@azure/cosmos) for data plane operations. | MIT |
 | [Azure Data Tables Java](../skills/azure-data-tables-java/SKILL.md) | Build table storage applications using the Azure Tables SDK for Java. Works with both Azure Table Storage and Cosmos DB Table API. | MIT |
@@ -117,7 +118,7 @@
 | [Biome Toolchain](../skills/biome-toolchain/SKILL.md) | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc for type-aware checks. | CC-BY-4.0 |
 | [Blazor](../skills/blazor/SKILL.md) | Covers Blazor component and application patterns for C#, state, caching, testing, APIs and security. | MIT |
 | [Boost Asio Pro](../skills/boost-asio-pro/SKILL.md) | Use for any C++ networking code with Boost.Asio or standalone Asio (TCP/UDP, SSL, timers, strands, io_context, co_spawn, awaitable, completion handlers), before writing or reviewing it. Applies lifetime, strand and cancellation rules that avoid the classic async bugs. | MIT |
-| [Bullmq Specialist](../skills/bullmq-specialist/SKILL.md) | BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node.js/TypeScript applications. | Apache-2.0 |
+| [BullMQ Specialist](../skills/bullmq-specialist/SKILL.md) | BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node.js/TypeScript applications. | Apache-2.0 |
 | [Bulma V1](../skills/bulma-v1/SKILL.md) | Explains Bulma v1 conventions for Sass modules, CSS variables, themes, the smart grid and skeletons. | MIT |
 | [Bun Development](../skills/bun-development/SKILL.md) | Fast, modern JavaScript/TypeScript development with the Bun runtime, inspired by oven-sh/bun. | MIT |
 | [C# Async](../skills/csharp-async/SKILL.md) | Get best practices for C# async programming | MIT |
@@ -130,7 +131,7 @@
 | [C# Scripts](../skills/csharp-scripts/SKILL.md) | Runs file-based C# apps with the .NET CLI without a project, using #:include, #:exclude, and #:ref directives. | MIT |
 | [C++ Language Service Tools](../skills/cpp-language-service-tools/SKILL.md) | Instructions for using three C++ language service tools to find symbol definitions, references, and call hierarchies accurately. _Needs: ide._ | MIT |
 | [C++ Pro](../skills/cpp-pro/SKILL.md) | Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization. | MIT |
-| [Cccl](../skills/cccl/SKILL.md) | Guides CUDA C++ kernel work with CCCL's Thrust, CUB, and libcu++ libraries instead of hand-written kernels. | CC-BY-4.0 |
+| [CCCL](../skills/cccl/SKILL.md) | Guides CUDA C++ kernel work with CCCL's Thrust, CUB, and libcu++ libraries instead of hand-written kernels. | CC-BY-4.0 |
 | [Chroma](../skills/chroma/SKILL.md) | Open-source embedding database that stores embeddings and metadata and performs vector and full-text search. | MIT |
 | [Cirq](../skills/cirq/SKILL.md) | Google's open-source Python framework for designing, simulating, and running quantum circuits on hardware and simulators. | Apache-2.0 |
 | [City2graph](../skills/city2graph/SKILL.md) | Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM transit, OD flows, proximity, and PyG. | BSD-3-Clause |
@@ -140,14 +141,14 @@
 | [ColdFusion CFC](../skills/coldfusion-cfc/SKILL.md) | Sets ColdFusion CFC coding standards for components, queries, error handling, and security. | MIT |
 | [ColdFusion CFM](../skills/coldfusion-cfm/SKILL.md) | Coding standards and security practices for ColdFusion cfm files and applications. | MIT |
 | [Collect User Input](../skills/collect-user-input/SKILL.md) | Builds Blazor forms with validation and data binding across Static SSR, Server, and WebAssembly modes. | MIT |
-| [Compileiq Bootstrap](../skills/compileiq-bootstrap/SKILL.md) | Validates that a host has CUDA 13.3+, ptxas, GPU access, and working CompileIQ imports and search spaces. _Needs: app:GPU._ | CC-BY-4.0 AND Apache-2.0 |
+| [CompileIQ Bootstrap](../skills/compileiq-bootstrap/SKILL.md) | Validates that a host has CUDA 13.3+, ptxas, GPU access, and working CompileIQ imports and search spaces. _Needs: app:GPU._ | CC-BY-4.0 AND Apache-2.0 |
 | [Composable Move Functions](../skills/composable-move-functions/SKILL.md) | Use when writing Move functions on Sui, especially public APIs. Applies to function visibility (public vs entry), parameter ordering, and return patterns. | Apache-2.0 |
 | [Configure Auth](../skills/configure-auth/SKILL.md) | Adds authentication and authorization to a Blazor Web App, accounting for the app's render mode. | MIT |
 | [Convert Blazor Server to Webapp](../skills/convert-blazor-server-to-webapp/SKILL.md) | Guides converting a pre-.NET 8 Blazor Server app into a .NET 8+ Blazor Web App. | MIT |
 | [Convert Cassandra to Spring Data Cosmos](../skills/convert-cassandra-to-spring-data-cosmos/SKILL.md) | Guides migrating Spring Boot Cassandra applications to Azure Cosmos DB with Spring Data Cosmos step by step. | MIT |
 | [Convert JPA to Spring Data Cosmos](../skills/convert-jpa-to-spring-data-cosmos/SKILL.md) | Step-by-step guide to migrate a Spring Boot JPA application to Azure Cosmos DB with Spring Data Cosmos. | MIT |
-| [Convert to Cpm](../skills/convert-to-cpm/SKILL.md) | Converts .NET projects and solutions to NuGet Central Package Management and validates the result. | MIT |
-| [Converting Minikit to Farcaster](../skills/converting-minikit-to-farcaster/SKILL.md) | Converts Mini Apps from MiniKit (OnchainKit) to native Farcaster SDK. | MIT |
+| [Convert to CPM](../skills/convert-to-cpm/SKILL.md) | Converts .NET projects and solutions to NuGet Central Package Management and validates the result. | MIT |
+| [Converting MiniKit to Farcaster](../skills/converting-minikit-to-farcaster/SKILL.md) | Converts Mini Apps from MiniKit (OnchainKit) to native Farcaster SDK. | MIT |
 | [Convex](../skills/convex/SKILL.md) | Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment. | MIT |
 | [Convex Backend](../skills/convex-backend/SKILL.md) | Build reactive backends with Convex functions, schema validation, auth integration, and deployment workflows. _Needs: key:Convex._ | MIT |
 | [Coordinate Components](../skills/coordinate-components/SKILL.md) | Explains how to share state across Blazor components with cascading values, scoped services, and dependency injection. | MIT |
@@ -161,13 +162,13 @@
 | [Cudaq Algorithms](../skills/cudaq-algorithms/SKILL.md) | Use CUDA-Q Algorithms contracts: state_prep injection, QSP/QSVT, chemistry, dynamics and primitives. Excludes setup and standalone kernels. | Apache-2.0 |
 | [Cudaq Guide](../skills/cudaq-guide/SKILL.md) | Use for CUDA-Q setup, simulation targets, QPU access, and @cudaq.kernel authoring guidance. | Apache-2.0 |
 | [Cudaq Importing](../skills/cudaq-importing/SKILL.md) | Use when porting circuits from another framework (e.g. Qiskit) into CUDA-Q kernels while preserving the source algorithm and validation fidelity. | Apache-2.0 |
-| [Cudnn Compile and Serialize](../skills/cudnn-compile-and-serialize/SKILL.md) | Explain or implement cuDNN Frontend C++ parallel plan compilation, graph serialization, cached plan loading, and deviceless ahead-of-time compilation. Adapt the C++ samples into application code with explicit plan selection, tensor bindings, and error handling. | Apache-2.0 AND CC-BY-4.0 AND CC0-1.0 |
-| [Cuequivariance Jax](../skills/cuequivariance-jax/SKILL.md) | Use when writing or debugging cuEquivariance JAX polynomials, irrep dictionaries, Flax NNX layers, or CPU/CUDA execution and layouts. | Apache-2.0 |
-| [Cuequivariance Torch](../skills/cuequivariance-torch/SKILL.md) | Use when building or debugging cuEquivariance PyTorch tensor products or equivariant GNNs, especially CPU references, layouts, indexing, and gradients. _Needs: app:GPU._ | Apache-2.0 |
-| [Cuopt](../skills/cuopt/SKILL.md) | Entry point for cuOpt — routing, LP, MILP and QP, from Python, C, Java, the CLI or the REST and gRPC server. Where to find settings and API details, plus gotchas. | Apache-2.0 |
-| [Cuphoton Discover](../skills/cuphoton-discover/SKILL.md) | Routes a task to the right cuPhoton component, CLI group, entry point, guide, example, and install extra. | Apache-2.0 |
+| [cuDNN Compile and Serialize](../skills/cudnn-compile-and-serialize/SKILL.md) | Explain or implement cuDNN Frontend C++ parallel plan compilation, graph serialization, cached plan loading, and deviceless ahead-of-time compilation. Adapt the C++ samples into application code with explicit plan selection, tensor bindings, and error handling. | Apache-2.0 AND CC-BY-4.0 AND CC0-1.0 |
+| [cuEquivariance JAX](../skills/cuequivariance-jax/SKILL.md) | Use when writing or debugging cuEquivariance JAX polynomials, irrep dictionaries, Flax NNX layers, or CPU/CUDA execution and layouts. | Apache-2.0 |
+| [cuEquivariance Torch](../skills/cuequivariance-torch/SKILL.md) | Use when building or debugging cuEquivariance PyTorch tensor products or equivariant GNNs, especially CPU references, layouts, indexing, and gradients. _Needs: app:GPU._ | Apache-2.0 |
+| [cuOpt](../skills/cuopt/SKILL.md) | Entry point for cuOpt — routing, LP, MILP and QP, from Python, C, Java, the CLI or the REST and gRPC server. Where to find settings and API details, plus gotchas. | Apache-2.0 |
+| [cuPhoton Discover](../skills/cuphoton-discover/SKILL.md) | Routes a task to the right cuPhoton component, CLI group, entry point, guide, example, and install extra. | Apache-2.0 |
 | [Cute DSL Deprecation Migration](../skills/cute-dsl-deprecation-migration/SKILL.md) | Use the CUTLASS CuTe DSL deprecation list when upgrading, migrating, or changing CuTe DSL code across versions. Applies to functions and APIs implemented under cutlass/python/CuTeDSL/cutlass/ and Python code using imports provided by the nvidia-cutlass-dsl PyPI distribution. | CC-BY-4.0 AND Apache-2.0 |
-| [Dali Dynamic Mode](../skills/dali-dynamic-mode/SKILL.md) | DALI imperative dynamic mode (`nvidia.dali.experimental.dynamic`, ndd): use when working on ndd code or migrating pipelines; skip pipeline-only tasks. | Apache-2.0 |
+| [DALI Dynamic Mode](../skills/dali-dynamic-mode/SKILL.md) | DALI imperative dynamic mode (`nvidia.dali.experimental.dynamic`, ndd): use when working on ndd code or migrating pipelines; skip pipeline-only tasks. | Apache-2.0 |
 | [Dart and Flutter Instructions](../skills/dart-and-flutter-instructions/SKILL.md) | Apply Dart and Flutter conventions for mobile or web applications. | MIT |
 | [Dataverse Python Advanced Features](../skills/dataverse-python-advanced-features/SKILL.md) | Covers advanced Dataverse Python SDK features like enums, complex filters, SQL queries, and metadata. | MIT |
 | [Dataverse Python Advanced Patterns](../skills/dataverse-python-advanced-patterns/SKILL.md) | Generate production code for Dataverse SDK using advanced patterns, error handling, and optimization techniques. | MIT |
@@ -183,22 +184,22 @@
 | [Dataverse Python Real World Usecases](../skills/dataverse-python-real-world-usecases/SKILL.md) | Guides migrating legacy data to Dataverse and doing CRUD with the Python SDK, with code templates. | MIT |
 | [Dataverse Python SDK](../skills/dataverse-python-sdk/SKILL.md) | Use the Dataverse SDK for Python to connect, run CRUD and bulk operations, upload files, page results, and manage tables. | MIT |
 | [Dataverse Python Usecase Builder](../skills/dataverse-python-usecase-builder/SKILL.md) | Generate complete solutions for specific Dataverse SDK use cases with architecture recommendations | MIT |
-| [Dbos Golang](../skills/dbos-golang/SKILL.md) | Guide for building reliable, fault-tolerant Go applications with DBOS durable workflows. | MIT |
-| [Dbos Python](../skills/dbos-python/SKILL.md) | Guide for building reliable, fault-tolerant Python applications with DBOS durable workflows. | MIT |
-| [Dbos TypeScript](../skills/dbos-typescript/SKILL.md) | Guide for building reliable, fault-tolerant TypeScript applications with DBOS durable workflows. | MIT |
-| [Deepbook Move](../skills/deepbook-move/SKILL.md) | Guides writing, reviewing, and debugging Move smart contracts that call DeepBook V3. | Apache-2.0 |
-| [Derive Types](../skills/derive-types/SKILL.md) | Derive types from authoritative sources (indexed access, `typeof`, `ReturnType`/`Parameters`, `Pick`/`Omit`, `Infer<typeof struct>`) instead of hand-writing ad-hoc types that duplicate, run too wide or too narrow, and drift. | MIT |
+| [DBOS Golang](../skills/dbos-golang/SKILL.md) | Guide for building reliable, fault-tolerant Go applications with DBOS durable workflows. | MIT |
+| [DBOS Python](../skills/dbos-python/SKILL.md) | Guide for building reliable, fault-tolerant Python applications with DBOS durable workflows. | MIT |
+| [DBOS TypeScript](../skills/dbos-typescript/SKILL.md) | Guide for building reliable, fault-tolerant TypeScript applications with DBOS durable workflows. | MIT |
+| [DeepBook Move](../skills/deepbook-move/SKILL.md) | Guides writing, reviewing, and debugging Move smart contracts that call DeepBook V3. | Apache-2.0 |
+| [Derive Types](../skills/derive-types/SKILL.md) | Derive types from authoritative sources (indexed access, `typeof`, `ReturnType`/`Parameters`, `Pick`/`Omit`, `Infer{typeof struct}`) instead of hand-writing ad-hoc types that duplicate, run too wide or too narrow, and drift. | MIT |
 | [Developing Genkit Dart](../skills/developing-genkit-dart/SKILL.md) | Provides guidance on developing AI-powered applications using the Genkit Dart SDK. | Apache-2.0 |
 | [Developing Genkit Go](../skills/developing-genkit-go/SKILL.md) | Provides guidance on developing AI-powered applications using Genkit in Go. | Apache-2.0 |
 | [Developing Genkit JS](../skills/developing-genkit-js/SKILL.md) | Provides guidance on developing AI-powered applications using Genkit in Node.js/TypeScript. | Apache-2.0 |
 | [Developing Genkit Python](../skills/developing-genkit-python/SKILL.md) | Provides guidance on developing AI-powered applications using Genkit Python (0.13) and migrating Genkit Python 0.12 projects to 0.13. | Apache-2.0 |
 | [Discrete Event Simulation](../skills/discrete-event-simulation/SKILL.md) | Explains how to use SimPy, a Python framework for discrete-event simulation with processes, queues, resources and events. | MIT |
-| [Doca Urom](../skills/doca-urom/SKILL.md) | Covers the host-side DOCA UROM library for offloading HPC, UCX, or MPI remote memory operations from CPU to a BlueField DPU. | Apache-2.0 |
+| [DOCA UROM](../skills/doca-urom/SKILL.md) | Covers the host-side DOCA UROM library for offloading HPC, UCX, or MPI remote memory operations from CPU to a BlueField DPU. | Apache-2.0 |
 | [Docusaurus](../skills/docusaurus/SKILL.md) | Docusaurus 3.x documentation framework — site configuration, docs/blog plugins, sidebars, versioning, MDX, swizzling, and deployment. | MIT |
 | [Drizzle ORM Expert](../skills/drizzle-orm-expert/SKILL.md) | Expert in Drizzle ORM for TypeScript — schema design, relational queries, migrations, and serverless database integration. | MIT |
 | [DSPy](../skills/dspy/SKILL.md) | Build complex AI systems with declarative programming, optimize prompts automatically, create modular RAG systems and agents with DSPy - Stanford NLP's framework for systematic LM programming | MIT |
 | [Edge LLM Install](../skills/edge-llm-install/SKILL.md) | Select, install, verify, update or remove TensorRT Edge-LLM, choosing the right route for the detected GPU, SoC, JetPack or DriveOS setup. _Needs: app:GPU._ | Apache-2.0 |
-| [Ef Core](../skills/ef-core/SKILL.md) | Get best practices for Entity Framework Core | MIT |
+| [EF Core](../skills/ef-core/SKILL.md) | Get best practices for Entity Framework Core | MIT |
 | [Effect Smol Bundle Analysis](../skills/effect-smol-bundle-analysis/SKILL.md) | Compare Effect bundle fixtures across revisions and identify verified changes in bytes and composition. | MIT |
 | [Effect Smol Effect Development](../skills/effect-smol-effect-development/SKILL.md) | Implement or review Effect integrations using targeted repository API guidance and version-matched runtime or type checks. | MIT |
 | [Effect Smol Migration Guidance](../skills/effect-smol-migration-guidance/SKILL.md) | Keep Effect v3-to-v4 migration annotations and generated guidance aligned with verified public API replacements. | MIT |
@@ -209,7 +210,7 @@
 | [Eliminate Redundant Restores](../skills/eliminate-redundant-restores/SKILL.md) | Finds and removes redundant NuGet restores from multi-step .NET builds where earlier restores already cover later steps. | MIT |
 | [Expo](../skills/expo/SKILL.md) | Expo managed workflow. | MIT |
 | [Expo Data Fetching](../skills/expo-data-fetching/SKILL.md) | Implement or debug data fetching in Expo apps. | MIT |
-| [Expo Dom](../skills/expo-dom/SKILL.md) | Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. For the end-to-end migration of a whole web app, use the expo-web-to-native skill. | MIT |
+| [Expo DOM](../skills/expo-dom/SKILL.md) | Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. For the end-to-end migration of a whole web app, use the expo-web-to-native skill. | MIT |
 | [Expo Examples](../skills/expo-examples/SKILL.md) | Provides Expo's official example projects for integrating third-party libraries and services into Expo apps. | MIT |
 | [Expo File Based Navigation](../skills/expo-file-based-navigation/SKILL.md) | Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Link with previews and context menus, native Stack, page titles, modals and form sheets, NativeTabs, headers and toolbars, and header search bars. | MIT |
 | [Expo Module](../skills/expo-module/SKILL.md) | Guides building Expo native modules and views with the Expo Modules API in Swift, Kotlin and TypeScript. | MIT |
@@ -222,34 +223,34 @@
 | [Expo Upgrade](../skills/expo-upgrade/SKILL.md) | Guidelines for upgrading Expo SDK versions and fixing dependency issues | MIT |
 | [Faber Language](../skills/faber-language/SKILL.md) | Write, check and run Faber programs, an experimental statically typed language for coding agents and human authors. Uses version-matched faberlang.dev language documentation. | MIT OR Apache-2.0 |
 | [FastAPI Router Py](../skills/fastapi-router-py/SKILL.md) | Create FastAPI routers following established patterns with proper authentication, response models, and HTTP status codes. | MIT |
-| [Fastgen Develop](../skills/fastgen-develop/SKILL.md) | Implement, refactor or review NVIDIA FastGen library code using its shared design, formatting, documentation and testing conventions. | Apache-2.0 |
+| [FastGen Develop](../skills/fastgen-develop/SKILL.md) | Implement, refactor or review NVIDIA FastGen library code using its shared design, formatting, documentation and testing conventions. | Apache-2.0 |
 | [Fetch and Send Data](../skills/fetch-and-send-data/SKILL.md) | Shows how to implement API calls and async request lifecycles in Blazor components. | MIT |
 | [Firebase Basics](../skills/firebase-basics/SKILL.md) | Provides foundational Firebase CLI setup, CLI installation, version checks (firebase-tools@latest --version), CLI login (including --no-localhost), project creation. | Apache-2.0 |
 | [Fluentui Blazor](../skills/fluentui-blazor/SKILL.md) | Guides use of the Fluent UI Blazor component library in Blazor apps, covering providers, theming and JS interop. | MIT |
 | [Formik Patterns](../skills/formik-patterns/SKILL.md) | Formik form handling with validation patterns. | MIT |
-| [Fp Async](../skills/fp-async/SKILL.md) | Practical async patterns using TaskEither - clean pipelines instead of try/catch hell, with real API examples | MIT |
-| [Fp Backend](../skills/fp-backend/SKILL.md) | Functional programming patterns for Node.js/Deno backend development using fp-ts, ReaderTaskEither, and functional dependency injection | MIT |
-| [Fp Either Ref](../skills/fp-either-ref/SKILL.md) | Quick reference for Either type. | MIT |
-| [Fp Option Ref](../skills/fp-option-ref/SKILL.md) | Quick reference for Option type. | MIT |
-| [Fp Pipe Ref](../skills/fp-pipe-ref/SKILL.md) | Quick reference for pipe and flow. | MIT |
-| [Fp Refactor](../skills/fp-refactor/SKILL.md) | Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns | MIT |
-| [Fp Taskeither Ref](../skills/fp-taskeither-ref/SKILL.md) | Quick reference for TaskEither. | MIT |
-| [Fp TS Errors](../skills/fp-ts-errors/SKILL.md) | Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. | MIT |
-| [Fp TS Pragmatic](../skills/fp-ts-pragmatic/SKILL.md) | A practical, jargon-free guide to fp-ts functional programming - the 80/20 approach that gets results without the academic overhead. | MIT |
-| [Fp TS React](../skills/fp-ts-react/SKILL.md) | Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. | MIT |
-| [Fp Types Ref](../skills/fp-types-ref/SKILL.md) | Quick reference for fp-ts types. | MIT |
+| [FP Async](../skills/fp-async/SKILL.md) | Practical async patterns using TaskEither - clean pipelines instead of try/catch hell, with real API examples | MIT |
+| [FP Backend](../skills/fp-backend/SKILL.md) | Functional programming patterns for Node.js/Deno backend development using fp-ts, ReaderTaskEither, and functional dependency injection | MIT |
+| [FP Either Ref](../skills/fp-either-ref/SKILL.md) | Quick reference for Either type. | MIT |
+| [FP Option Ref](../skills/fp-option-ref/SKILL.md) | Quick reference for Option type. | MIT |
+| [FP Pipe Ref](../skills/fp-pipe-ref/SKILL.md) | Quick reference for pipe and flow. | MIT |
+| [FP Refactor](../skills/fp-refactor/SKILL.md) | Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns | MIT |
+| [FP TaskEither Ref](../skills/fp-taskeither-ref/SKILL.md) | Quick reference for TaskEither. | MIT |
+| [FP TS Errors](../skills/fp-ts-errors/SKILL.md) | Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. | MIT |
+| [FP TS Pragmatic](../skills/fp-ts-pragmatic/SKILL.md) | A practical, jargon-free guide to fp-ts functional programming - the 80/20 approach that gets results without the academic overhead. | MIT |
+| [FP TS React](../skills/fp-ts-react/SKILL.md) | Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. | MIT |
+| [FP Types Ref](../skills/fp-types-ref/SKILL.md) | Quick reference for fp-ts types. | MIT |
 | [Frameworks On Cloudflare](../skills/frameworks-on-cloudflare/SKILL.md) | Build, migrate, and deploy web-framework applications on Cloudflare Workers. | Apache-2.0 |
 | [Frontend Architecture](../skills/frontend-architecture/SKILL.md) | A portable, framework-agnostic architecture style for any React or React Native frontend. Organizes apps into feature modules with page/screen directories, a strict server-state vs UI-state split, barrel-only cross-module imports, co-located styles, and clear component-promotion rules. | MIT |
 | [Frontend Dev Guidelines](../skills/frontend-dev-guidelines/SKILL.md) | You are a senior frontend engineer operating under strict architectural and performance standards. | MIT |
 | [Frontend Mobile Development Component Scaffold](../skills/frontend-mobile-development-component-scaffold/SKILL.md) | Scaffold React and React Native components with TypeScript, accessibility, tests, styles, and documentation. | MIT |
 | [Frontend Patterns](../skills/frontend-patterns/SKILL.md) | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. | MIT |
 | [G2 Legend Expert](../skills/g2-legend-expert/SKILL.md) | Expert skill for G2 legend development - provides comprehensive knowledge about legend rendering implementation, component architecture, layout algorithms, and interaction handling. | Apache-2.0 |
-| [Gdex UI Install Setup](../skills/gdex-ui-install-setup/SKILL.md) | Before you use this: Uses the maker's shared API key; ask GDEX for your own before going live. React and Next.js project setup for GDEX — SDK initialization, context providers, environment variables, and TypeScript configuration | MIT |
-| [Gdex UI Portfolio Dashboard](../skills/gdex-ui-portfolio-dashboard/SKILL.md) | React component patterns for GDEX portfolio dashboards — token balances, trade history, chain selectors, and live data polling | MIT |
-| [Gdex UI Trading Components](../skills/gdex-ui-trading-components/SKILL.md) | React component patterns for GDEX trading UIs — order entry forms, position tables, copy trade panels, orderbook displays, and PnL views | MIT |
+| [GDEX UI Install Setup](../skills/gdex-ui-install-setup/SKILL.md) | Before you use this: Uses the maker's shared API key; ask GDEX for your own before going live. React and Next.js project setup for GDEX — SDK initialization, context providers, environment variables, and TypeScript configuration | MIT |
+| [GDEX UI Portfolio Dashboard](../skills/gdex-ui-portfolio-dashboard/SKILL.md) | React component patterns for GDEX portfolio dashboards — token balances, trade history, chain selectors, and live data polling | MIT |
+| [GDEX UI Trading Components](../skills/gdex-ui-trading-components/SKILL.md) | React component patterns for GDEX trading UIs — order entry forms, position tables, copy trade panels, orderbook displays, and PnL views | MIT |
 | [GenAIScript](../skills/genaiscript/SKILL.md) | Guides writing GenAIScript TypeScript scripts using its APIs, simple code, and error handling. | MIT |
 | [Generate Sui Agent Config](../skills/generate-sui-agent-config/SKILL.md) | Gives current Sui dApp Kit APIs for React, Vue and Next.js and generates a CLAUDE.md or AGENT.md config for Sui projects. | Apache-2.0 |
-| [Geopandas Vector Data](../skills/geopandas-vector-data/SKILL.md) | Works with geospatial vector data like shapefiles and GeoJSON using the GeoPandas library. | BSD-3-Clause |
+| [GeoPandas Vector Data](../skills/geopandas-vector-data/SKILL.md) | Works with geospatial vector data like shapefiles and GeoJSON using the GeoPandas library. | BSD-3-Clause |
 | [Gerrit Code Review](../skills/gerrit-code-review/SKILL.md) | Reads and manages Gerrit code reviews over the HTTPS REST API: change metadata and diffs, inline comments and drafts, reviewers and CCs, labels and votes, checks, topics. | Apache-2.0 |
 | [Gifenc](../skills/gifenc/SKILL.md) | Plan RGBA to GIF encoding with gifenc and diagnose palette flicker, timing drift or transparency artifacts. | CC-BY-4.0 |
 | [Globe Gl](../skills/globe-gl/SKILL.md) | Use when implementing globe.gl (Globe.GL) for 3D globe data visualization with WebGL/ThreeJS, including setup, data layers (points, arcs, polygons, labels), and integration patterns in plain HTML or React. | MIT |
@@ -278,12 +279,9 @@
 | [JavaScript Mastery](../skills/javascript-mastery/SKILL.md) | 33+ essential JavaScript concepts every developer should know, inspired by 33-js-concepts. | MIT |
 | [JavaScript TypeScript TypeScript Scaffold](../skills/javascript-typescript-typescript-scaffold/SKILL.md) | Scaffold TypeScript projects with build tooling, type checking, testing, and configuration. | MIT |
 | [Javax to Jakarta Migration](../skills/javax-to-jakarta-migration/SKILL.md) | Migrates Java code from the javax.* namespace to the jakarta.* namespace. | MIT |
-| [Jerryliu369 Akquant](../skills/jerryliu369-akquant/SKILL.md) | Generates executable akquant quantitative strategy code covering data interfaces, orders, risk rules, and parameter optimization. | MIT |
-| [Jerryliu369 Pine Debugger](../skills/jerryliu369-pine-debugger/SKILL.md) | Troubleshoots Pine Script issues and adds debugging capabilities. | MIT |
-| [Jerryliu369 Pine Developer](../skills/jerryliu369-pine-developer/SKILL.md) | Writes production-quality Pine Script v6 code following TradingView guidelines. | MIT |
 | [Joyride User Project](../skills/joyride-user-project/SKILL.md) | Guides REPL-driven ClojureScript development of Joyride user scripts that automate VS Code. | MIT |
 | [Joyride Workspace Automation](../skills/joyride-workspace-automation/SKILL.md) | Guides REPL-driven Joyride workspace automation in ClojureScript using the VS Code API and workspace context. _Needs: ide._ | MIT |
-| [Jq](../skills/jq/SKILL.md) | Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for real shell workflows. | CC-BY-4.0 |
+| [jq](../skills/jq/SKILL.md) | Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for real shell workflows. | CC-BY-4.0 |
 | [JUnit 5 Assertions Instructions](../skills/junit-5-assertions-instructions/SKILL.md) | Use consistent assertion practices in JUnit 5 tests. | MIT |
 | [Konva](../skills/konva/SKILL.md) | Diagnose Konva canvas editor drift during zoom, dragging and nested group transforms. | CC-BY-4.0 |
 | [Kotlin Coroutines Expert](../skills/kotlin-coroutines-expert/SKILL.md) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. | MIT |
@@ -301,7 +299,7 @@
 | [Makepad 2 0 Widgets](../skills/makepad-2-0-widgets/SKILL.md) | Choose and configure Makepad 2.0 widgets, including virtualized lists, using the installed widget API. | MIT |
 | [Makepad Animation](../skills/makepad-animation/SKILL.md) | Use for Makepad animation system. Triggers on: makepad animation, makepad animator, makepad hover, makepad state, makepad transition, "from: { all: Forward", makepad pressed, makepad 动画, makepad 状态, makepad 过渡, makepad 悬停效果 | MIT |
 | [Makepad Basics](../skills/makepad-basics/SKILL.md) | Use for Makepad getting started and app structure. Triggers on: makepad, makepad getting started, makepad tutorial, live_design!, app_main!, makepad project setup, makepad hello world, "how to create makepad app", makepad 入门, 创建 makepad 应用, makepad 教程, makepad 项目结构 | MIT |
-| [Makepad DSL](../skills/makepad-dsl/SKILL.md) | Use for Makepad DSL syntax and inheritance. Triggers on: makepad dsl, live_design, makepad inheritance, makepad prototype, "<Widget>", "Foo = { }", makepad object, makepad property, makepad DSL 语法, makepad 继承, makepad 原型, 如何定义 makepad 组件 | MIT |
+| [Makepad DSL](../skills/makepad-dsl/SKILL.md) | Use for Makepad DSL syntax and inheritance. Triggers on: makepad dsl, live_design, makepad inheritance, makepad prototype, "{Widget}", "Foo = { }", makepad object, makepad property, makepad DSL 语法, makepad 继承, makepad 原型, 如何定义 makepad 组件 | MIT |
 | [Makepad Event Action](../skills/makepad-event-action/SKILL.md) | Use for Makepad event and action handling. Triggers on: makepad event, makepad action, Event enum, ActionTrait, handle_event, MouseDown, KeyDown, TouchUpdate, Hit, FingerDown, post_action, makepad 事件, makepad action, 事件处理 | MIT |
 | [Makepad Font](../skills/makepad-font/SKILL.md) | Use for Makepad font and text rendering. Triggers on: makepad font, makepad text, makepad glyph, makepad typography, font atlas, text layout, font family, font size, text shaping, makepad 字体, makepad 文字, makepad 排版, makepad 字形 | MIT |
 | [Makepad Layout](../skills/makepad-layout/SKILL.md) | Use for Makepad layout system. Triggers on: makepad layout, makepad width, makepad height, makepad flex, makepad padding, makepad margin, makepad flow, makepad align, Fit, Fill, Size, Walk, "how to center in makepad", makepad 布局, makepad 宽度, makepad 对齐, makepad 居中 | MIT |
@@ -324,20 +322,20 @@
 | [Matlab](../skills/matlab/SKILL.md) | Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. | MIT |
 | [Matplotlib](../skills/matplotlib/SKILL.md) | Guides creating and customizing Matplotlib plots, from plot types and styling to publication-quality export. | MIT |
 | [Matterjs](../skills/matterjs/SKILL.md) | Use when implementing 2D physics interactions with Matter.js, including Engine/World setup, Render/Runner configuration, adding bodies and constraints, and scroll/interaction-friendly canvas scenes. | MIT |
-| [Maui App Lifecycle](../skills/maui-app-lifecycle/SKILL.md) | Covers .NET MAUI app lifecycle states, window lifecycle events, platform mappings, and state preservation patterns. | MIT |
-| [Maui Collectionview](../skills/maui-collectionview/SKILL.md) | Provides guidance for implementing CollectionView in .NET MAUI apps, covering layouts, selection, grouping, scrolling, templates and more. | MIT |
-| [Maui Data Binding](../skills/maui-data-binding/SKILL.md) | Guides .NET MAUI XAML and C# data bindings, including compiled bindings, change notification, and converters. | MIT |
-| [Maui Dependency Injection](../skills/maui-dependency-injection/SKILL.md) | Guides dependency injection in .NET MAUI apps, covering service registration, lifetimes, and constructor injection. | MIT |
-| [Maui Shell Navigation](../skills/maui-shell-navigation/SKILL.md) | Guides Shell-based navigation in .NET MAUI apps, covering tabs, flyouts, routes, and query parameters. | MIT |
-| [Maui Theming](../skills/maui-theming/SKILL.md) | Guides theming of .NET MAUI apps with light and dark mode, ResourceDictionary theme switching, and system theme detection. | MIT |
+| [MAUI App Lifecycle](../skills/maui-app-lifecycle/SKILL.md) | Covers .NET MAUI app lifecycle states, window lifecycle events, platform mappings, and state preservation patterns. | MIT |
+| [MAUI CollectionView](../skills/maui-collectionview/SKILL.md) | Provides guidance for implementing CollectionView in .NET MAUI apps, covering layouts, selection, grouping, scrolling, templates and more. | MIT |
+| [MAUI Data Binding](../skills/maui-data-binding/SKILL.md) | Guides .NET MAUI XAML and C# data bindings, including compiled bindings, change notification, and converters. | MIT |
+| [MAUI Dependency Injection](../skills/maui-dependency-injection/SKILL.md) | Guides dependency injection in .NET MAUI apps, covering service registration, lifetimes, and constructor injection. | MIT |
+| [MAUI Shell Navigation](../skills/maui-shell-navigation/SKILL.md) | Guides Shell-based navigation in .NET MAUI apps, covering tabs, flyouts, routes, and query parameters. | MIT |
+| [MAUI Theming](../skills/maui-theming/SKILL.md) | Guides theming of .NET MAUI apps with light and dark mode, ResourceDictionary theme switching, and system theme detection. | MIT |
 | [Microsoft Azure Webjobs Extensions Authentication Events .NET](../skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md) | Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. | MIT |
 | [Microsoft Copilot SDK Go Instructions](../skills/microsoft-copilot-sdk-go-instructions/SKILL.md) | Guidance for building Go applications with the Microsoft Copilot SDK, covering client setup, sessions, custom tools, and MCP servers. _Needs: key:GitHub Copilot._ | MIT |
 | [Migrate Dotnet10 to Dotnet11](../skills/migrate-dotnet10-to-dotnet11/SKILL.md) | Migrates a .NET 10 project or solution to .NET 11 and resolves breaking changes. | MIT |
 | [Migrate Dotnet9 to Dotnet10](../skills/migrate-dotnet9-to-dotnet10/SKILL.md) | Migrates a .NET 9 project or solution to .NET 10 and resolves breaking changes. | MIT |
-| [Migrate Mstest V3 to V4](../skills/migrate-mstest-v3-to-v4/SKILL.md) | Migrates an MSTest v3 test project to v4 so it builds cleanly and passes tests. | MIT |
+| [Migrate MSTest V3 to V4](../skills/migrate-mstest-v3-to-v4/SKILL.md) | Migrates an MSTest v3 test project to v4 so it builds cleanly and passes tests. | MIT |
 | [Migrate Nullable References](../skills/migrate-nullable-references/SKILL.md) | Enables C# nullable reference types in an existing project and systematically resolves all warnings. | MIT |
 | [Migrate To Rust](../skills/migrate-to-rust/SKILL.md) | Clones, analyzes, plans, and migrates legacy codebases (C++, Fortran, Java, Python, C, Shell) from a GitHub URL or local directory to a modern, high-performance, deterministic. | Apache-2.0 |
-| [Migrating an Onchainkit App](../skills/migrating-an-onchainkit-app/SKILL.md) | Migrates apps from @coinbase/onchainkit to standalone wagmi and viem components. | MIT |
+| [Migrating an OnchainKit App](../skills/migrating-an-onchainkit-app/SKILL.md) | Migrates apps from @coinbase/onchainkit to standalone wagmi and viem components. | MIT |
 | [Migrating Motoko Actors](../skills/migrating-motoko-actors/SKILL.md) | Guides Motoko actor state migrations and schema evolution using the mops-managed migration chain. | Apache-2.0 |
 | [Migrating to Moc 2](../skills/migrating-to-moc-2/SKILL.md) | Move a Motoko project from moc 1 to moc 2 — toolchain bump, removed compiler flags, and the fix for every new error. Load when bumping the moc toolchain to a 2.x release, when code that built on moc 1 fails on moc 2, or when one codebase must compile with both. | Apache-2.0 |
 | [Modern Java Guidance](../skills/modern-java-guidance/SKILL.md) | Guides agents to write Java 17/21+ and Spring Boot 3.x+ code with version detection and the mjg CLI scanner instead of Java 8 and Boot 2.x patterns. | MIT |
@@ -349,12 +347,12 @@
 | [Motoko Commandments](../skills/motoko-commandments/SKILL.md) | Sets the ground rules for writing Motoko on the Internet Computer, covering syntax, modules, invariants, migrations, authorization and errors. | Apache-2.0 |
 | [MVVM Source Generators](../skills/mvvm-source-generators/SKILL.md) | Guides CommunityToolkit.Mvvm 8.x ViewModels, observable properties, commands, validation, and source generators. | MIT |
 | [MVVM Toolkit](../skills/mvvm-toolkit/SKILL.md) | Covers CommunityToolkit.Mvvm conventions for view models, commands, messaging, validation, and dependency injection. | MIT |
-| [MVVM Toolkit Di](../skills/mvvm-toolkit-di/SKILL.md) | Wires CommunityToolkit.Mvvm ViewModels into Microsoft.Extensions.DependencyInjection across WPF, WinUI, MAUI, Uno, and Avalonia. | MIT |
+| [MVVM Toolkit DI](../skills/mvvm-toolkit-di/SKILL.md) | Wires CommunityToolkit.Mvvm ViewModels into Microsoft.Extensions.DependencyInjection across WPF, WinUI, MAUI, Uno, and Avalonia. | MIT |
 | [MVVM Toolkit Messenger](../skills/mvvm-toolkit-messenger/SKILL.md) | Explains CommunityToolkit.Mvvm Messenger pub/sub for decoupled communication between ViewModels or other objects. | MIT |
 | [n8n Code JavaScript](../skills/n8n-code-javascript/SKILL.md) | Write JavaScript code in n8n Code nodes. | MIT |
 | [n8n Code Tool](../skills/n8n-code-tool/SKILL.md) | Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats. | MIT |
 | [Naming Conventions](../skills/naming-conventions/SKILL.md) | Applies Sui Move naming conventions to constants, errors, events, capability structs, getters, and dynamic field keys. | Apache-2.0 |
-| [Nccl Tutorial](../skills/nccl-tutorial/SKILL.md) | Teaches NCCL through guided learning and repository examples. | Apache-2.0 |
+| [NCCL Tutorial](../skills/nccl-tutorial/SKILL.md) | Teaches NCCL through guided learning and repository examples. | Apache-2.0 |
 | [NeMo Relay Instrument Context Isolation](../skills/nemo-relay-instrument-context-isolation/SKILL.md) | Use this skill when concurrent requests, async tasks, threads, workers, goroutines, or agents need independent NeMo Relay scope stacks and correct ancestry propagation. | Apache-2.0 |
 | [NestJS Coding Rules](../skills/nestjs-coding-rules/SKILL.md) | NestJS development standards for modules, controllers, services, dependency injection, validation, and testing. | MIT |
 | [NestJS Expert](../skills/nestjs-expert/SKILL.md) | You are an expert in Nest.js with deep knowledge of enterprise-grade Node.js application architecture, dependency injection patterns, decorators, middleware, guards, interceptors, pipes, testing strategies, database integration, and authentication systems. | MIT |
@@ -370,20 +368,20 @@
 | [Next.js Tailwind](../skills/nextjs-tailwind/SKILL.md) | Gives Next.js and Tailwind standards for App Router, TypeScript, styling, data fetching and performance. | MIT |
 | [Nextflow](../skills/nextflow/SKILL.md) | Builds, runs, and debugs Nextflow DSL2 pipelines and nf-core workflows for reproducible data analysis. _Needs: app:Docker._ | Apache-2.0 |
 | [Node.js Best Practices](../skills/nodejs-best-practices/SKILL.md) | Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying. | MIT |
-| [Nuget Manager](../skills/nuget-manager/SKILL.md) | Manage NuGet packages in .NET projects/solutions. | MIT |
+| [NuGet Manager](../skills/nuget-manager/SKILL.md) | Manage NuGet packages in .NET projects/solutions. | MIT |
 | [Nuxt](../skills/nuxt/SKILL.md) | Nuxt patterns - file-based routing, data fetching (useFetch/useAsyncData), useState, server routes, middleware, auto-imports, layouts, SEO. | MIT |
 | [Nvmolkit Usage](../skills/nvmolkit-usage/SKILL.md) | Use when writing or debugging nvMolKit Python code for GPU-accelerated RDKit fingerprints, similarity, conformers, clustering, and molecular searches. _Needs: app:GPU._ | Apache-2.0 |
-| [Nvshmem Docs](../skills/nvshmem-docs/SKILL.md) | Find version-aware official NVSHMEM and NVSHMEM4Py documentation for releases, installation, APIs, runtime settings, transports, containers, and troubleshooting. | Apache-2.0 |
-| [Nvshmem Get Started](../skills/nvshmem-get-started/SKILL.md) | Use when NVSHMEM beginners want a tutorial-style overview on assessment, mental models, first C/C++ or Python NVSHMEM programs, compilation, launching, and next steps. | Apache-2.0 |
+| [NVSHMEM Docs](../skills/nvshmem-docs/SKILL.md) | Find version-aware official NVSHMEM and NVSHMEM4Py documentation for releases, installation, APIs, runtime settings, transports, containers, and troubleshooting. | Apache-2.0 |
+| [NVSHMEM Get Started](../skills/nvshmem-get-started/SKILL.md) | Use when NVSHMEM beginners want a tutorial-style overview on assessment, mental models, first C/C++ or Python NVSHMEM programs, compilation, launching, and next steps. | Apache-2.0 |
 | [Nx Generate](../skills/nx-generate/SKILL.md) | Scaffolds projects, libraries and features in an Nx monorepo using Nx generators. | MIT AND CC-BY-4.0 |
 | [Odoo Migration Helper](../skills/odoo-migration-helper/SKILL.md) | Step-by-step guide for migrating Odoo custom modules between versions (v14→v15→v16→v17). Covers API changes, deprecated methods, and view migration. | MIT |
 | [Odoo Module Developer](../skills/odoo-module-developer/SKILL.md) | Expert guide for creating custom Odoo modules. Covers __manifest__.py, model inheritance, ORM patterns, and module structure best practices. | MIT |
 | [Odoo ORM Expert](../skills/odoo-orm-expert/SKILL.md) | Master Odoo ORM patterns: search, browse, create, write, domain filters, computed fields, and performance-safe query techniques. | MIT |
 | [Odoo Qweb Templates](../skills/odoo-qweb-templates/SKILL.md) | Expert in Odoo QWeb templating for PDF reports, email templates, and website pages. Covers t-if, t-foreach, t-field, and report actions. | MIT |
-| [Odoo Xml Views Builder](../skills/odoo-xml-views-builder/SKILL.md) | Expert at building Odoo XML views: Form, List, Kanban, Search, Calendar, and Graph. Generates correct XML for Odoo 14-17 with proper visibility syntax. | MIT |
+| [Odoo XML Views Builder](../skills/odoo-xml-views-builder/SKILL.md) | Expert at building Odoo XML views: Form, List, Kanban, Search, Calendar, and Graph. Generates correct XML for Odoo 14-17 with proper visibility syntax. | MIT |
 | [Ola Animation](../skills/ola-animation/SKILL.md) | Smooth rapidly changing numeric targets with Ola while preserving the authoritative input state. | CC-BY-4.0 |
-| [Openapi to Application Java Spring Boot](../skills/openapi-to-application-java-spring-boot/SKILL.md) | Generates a Spring Boot Java application from an OpenAPI spec, with generated interfaces and DTOs plus hand-written implementation. | MIT |
-| [Optimizing Ef Core Queries](../skills/optimizing-ef-core-queries/SKILL.md) | Reviews and fixes slow or incorrect Entity Framework Core data access, queries and DbContext usage. | MIT |
+| [OpenAPI to Application Java Spring Boot](../skills/openapi-to-application-java-spring-boot/SKILL.md) | Generates a Spring Boot Java application from an OpenAPI spec, with generated interfaces and DTOs plus hand-written implementation. | MIT |
+| [Optimizing EF Core Queries](../skills/optimizing-ef-core-queries/SKILL.md) | Reviews and fixes slow or incorrect Entity Framework Core data access, queries and DbContext usage. | MIT |
 | [Oqtane](../skills/oqtane/SKILL.md) | Apply Blazor, .NET, and Oqtane module conventions for components, services, APIs, caching, and testing. | MIT |
 | [Outlines](../skills/outlines/SKILL.md) | Guarantee valid JSON/XML/code structure during generation, use Pydantic models for type-safe outputs, support local models (Transformers, vLLM), and maximize inference speed with Outlines - dottxt.ai's structured generation library | MIT |
 | [PCF API Reference](../skills/pcf-api-reference/SKILL.md) | Reference of Power Apps component framework APIs and their availability in model-driven and canvas apps. | MIT |
@@ -400,16 +398,18 @@
 | [PCF Power Pages](../skills/pcf-power-pages/SKILL.md) | Explains how to add Power Apps code components to Power Pages forms, including supported field types, unsupported APIs, and portal Web API use. _Needs: key:Power Pages._ | MIT |
 | [PCF React Platform Libraries](../skills/pcf-react-platform-libraries/SKILL.md) | Explains building PCF React controls using shared Power Platform React and Fluent platform libraries. | MIT |
 | [PCF Tooling](../skills/pcf-tooling/SKILL.md) | Explains getting Microsoft Power Platform CLI tooling to create, debug, and deploy Power Apps code components. | MIT |
-| [Pennylane](../skills/pennylane/SKILL.md) | Builds and differentiates PennyLane quantum circuits and hybrid models for variational algorithms and molecular workflows. | Apache-2.0 |
-| [Pennylane Circuit Training](../skills/pennylane-circuit-training/SKILL.md) | Write, simulate and train PennyLane quantum circuits: QNodes, devices, templates, measurements, autodiff with NumPy/JAX/PyTorch, gradients, shots and noise. | CC-BY-4.0 |
+| [PennyLane](../skills/pennylane/SKILL.md) | Builds and differentiates PennyLane quantum circuits and hybrid models for variational algorithms and molecular workflows. | Apache-2.0 |
+| [PennyLane Circuit Training](../skills/pennylane-circuit-training/SKILL.md) | Write, simulate and train PennyLane quantum circuits: QNodes, devices, templates, measurements, autodiff with NumPy/JAX/PyTorch, gradients, shots and noise. | CC-BY-4.0 |
 | [Perf Astro](../skills/perf-astro/SKILL.md) | Gives Astro-specific performance optimizations for 95+ Lighthouse scores, covering critical CSS, compression, fonts and LCP. | MIT AND CC-BY-4.0 |
 | [Pester Should Migration](../skills/pester-should-migration/SKILL.md) | Migrates Pester v5 Should assertions to Pester v6 hyphenated Should-* operators. | MIT |
 | [PHP Symfony Instructions](../skills/php-symfony-instructions/SKILL.md) | Apply Symfony and PHP project conventions. | MIT |
+| [Pine Debugger](../skills/pine-debugger/SKILL.md) | Troubleshoots Pine Script issues and adds debugging capabilities. | MIT |
+| [Pine Developer](../skills/pine-developer/SKILL.md) | Writes production-quality Pine Script v6 code following TradingView guidelines. | MIT |
 | [Playwright Python Instructions](../skills/playwright-python-instructions/SKILL.md) | Follow Playwright conventions in Python test suites. | MIT |
 | [Playwright TypeScript Instructions](../skills/playwright-typescript-instructions/SKILL.md) | Follow Playwright conventions in TypeScript test suites. | MIT |
 | [Plotly](../skills/plotly/SKILL.md) | Creates interactive scientific and statistical charts and dashboards with the Plotly Python library. | Apache-2.0 |
 | [Polars](../skills/polars/SKILL.md) | High-performance DataFrame library for Python ETL, analytics, and pandas migration. It supports expression-based data manipulation with lazy query optimization, parallel execution, streaming out-of-core processing, Arrow interoperability, and optional GPU execution. | MIT |
-| [Polytype Middleware](../skills/polytype-middleware/SKILL.md) | Design or review the public API of a PolyType middleware library so it stays complete on net472 and netstandard2.0 while modern .NET callers use where T : IShapeable<T> with no witness. | MIT |
+| [Polytype Middleware](../skills/polytype-middleware/SKILL.md) | Design or review the public API of a PolyType middleware library so it stays complete on net472 and netstandard2.0 while modern .NET callers use where T : IShapeable{T} with no witness. | MIT |
 | [Power Apps Canvas YAML](../skills/power-apps-canvas-yaml/SKILL.md) | Guide to Power Apps Canvas Apps YAML structure, Power Fx formulas, controls, data types, and source control. | MIT |
 | [Power Apps Code Apps](../skills/power-apps-code-apps/SKILL.md) | Development standards and best practices for Power Apps Code Apps with TypeScript, React, and Power Platform SDK. | MIT |
 | [Power BI Custom Visuals Development](../skills/power-bi-custom-visuals-development/SKILL.md) | Guides Power BI custom visual development with TypeScript, React, D3.js, data views and testing. | MIT |
@@ -492,7 +492,7 @@
 | [Rust Bufwriter Finalization](../skills/rust-bufwriter-finalization/SKILL.md) | Surface Rust BufWriter errors before reporting output success. Check explicit flush, recover buffered bytes, and keep writer completion separate from durability. | CC-BY-4.0 |
 | [Rust Cargo Feature Unification](../skills/rust-cargo-feature-unification/SKILL.md) | Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks. | CC-BY-4.0 |
 | [Rust Cargo Package Verification](../skills/rust-cargo-package-verification/SKILL.md) | Use when a Rust crate builds in its checkout but cargo package fails, compile-time assets are missing, or a release must verify the actual crate archive. | CC-BY-4.0 |
-| [Rust Child Stdin Eof](../skills/rust-child-stdin-eof/SKILL.md) | Fix Rust child processes that wait for EOF after the parent takes ChildStdin. Close the owned write pipe and verify process exit and captured output. | CC-BY-4.0 |
+| [Rust Child Stdin EOF](../skills/rust-child-stdin-eof/SKILL.md) | Fix Rust child processes that wait for EOF after the parent takes ChildStdin. Close the owned write pipe and verify process exit and captured output. | CC-BY-4.0 |
 | [Rust Clap Config Precedence](../skills/rust-clap-config-precedence/SKILL.md) | Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to preserve explicit flags, false values, and documented setting precedence. | CC-BY-4.0 |
 | [Rust CSV Logical Records](../skills/rust-csv-logical-records/SKILL.md) | Fix Rust CSV imports that split quoted records across physical lines. Parse the original stream with the csv crate and report record positions on validation errors. | CC-BY-4.0 |
 | [Rust Flate2 Gzip Members](../skills/rust-flate2-gzip-members/SKILL.md) | Diagnose truncated Rust gzip imports with flate2. Decode all concatenated members, verify later trailers, and keep following bytes when a gzip member is part of a larger format. | CC-BY-4.0 |
@@ -508,10 +508,10 @@
 | [Rust Serde Field Alias Conflicts](../skills/rust-serde-field-alias-conflicts/SKILL.md) | Migrate renamed JSON fields in Rust Serde. Test alias collisions and accept agreeing old and new keys when the wire contract permits both. | CC-BY-4.0 |
 | [Rust Serde Partial Updates](../skills/rust-serde-partial-updates/SKILL.md) | Preserve omitted, null, and supplied fields in Rust Serde JSON partial updates. | CC-BY-4.0 |
 | [Rust Slice Duplicate Key Ranges](../skills/rust-slice-duplicate-key-ranges/SKILL.md) | Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve interval boundaries and verify equal-key order. | CC-BY-4.0 |
-| [Rust Sqlx Migration Checksums](../skills/rust-sqlx-migration-checksums/SKILL.md) | Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and verify both upgrade and fresh SQLite databases. | CC-BY-4.0 |
-| [Rust Sqlx Nullable Scalar Lookups](../skills/rust-sqlx-nullable-scalar-lookups/SKILL.md) | Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite queries and test the caller's decisions. | CC-BY-4.0 |
+| [Rust SQLx Migration Checksums](../skills/rust-sqlx-migration-checksums/SKILL.md) | Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and verify both upgrade and fresh SQLite databases. | CC-BY-4.0 |
+| [Rust SQLx Nullable Scalar Lookups](../skills/rust-sqlx-nullable-scalar-lookups/SKILL.md) | Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite queries and test the caller's decisions. | CC-BY-4.0 |
 | [Rust Tokio Broadcast Lag](../skills/rust-tokio-broadcast-lag/SKILL.md) | Recover a Tokio broadcast receiver after Lagged. Verify retained messages, resynchronize revisioned state, and avoid duplicate updates after a snapshot refresh. | CC-BY-4.0 |
-| [Rust Tokio Cancellation Safe Io](../skills/rust-tokio-cancellation-safe-io/SKILL.md) | Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes. | CC-BY-4.0 |
+| [Rust Tokio Cancellation Safe I/O](../skills/rust-tokio-cancellation-safe-io/SKILL.md) | Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes. | CC-BY-4.0 |
 | [Rust Tokio Child Timeout Cleanup](../skills/rust-tokio-child-timeout-cleanup/SKILL.md) | Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and verify exit with a local Windows fixture. _Needs: app:Windows._ | CC-BY-4.0 |
 | [Rust Tokio Interval Missed Ticks](../skills/rust-tokio-interval-missed-ticks/SKILL.md) | Choose and test Tokio interval behavior after missed ticks. Prevent unintended catch-up bursts and preserve the schedule required by the caller. | CC-BY-4.0 |
 | [Rust Tokio Mpsc Send Cancellation](../skills/rust-tokio-mpsc-send-cancellation/SKILL.md) | Keep an owned message when a Tokio mpsc send loses a select race. Reserve capacity first and verify retry and receiver closure behavior. | CC-BY-4.0 |
@@ -534,17 +534,17 @@
 | [Shell Script Guidelines](../skills/shell/SKILL.md) | Guidelines for writing clean, safe, maintainable shell scripts in bash, sh, zsh and other shells. | MIT |
 | [Shopify Developer](../skills/shopify-developer/SKILL.md) | Shopify development reference covering Liquid, OS 2.0 themes, GraphQL APIs, Hydrogen, Functions, and performance optimization. | MIT AND CC-BY-4.0 |
 | [Sign In With Google Web](../skills/sign-in-with-google-web/SKILL.md) | Implement, configure, and secure Sign In With Google (SiwG) using Google Identity Services (GIS / across web architectures. | Apache-2.0 |
-| [Simpy](../skills/simpy/SKILL.md) | Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy. | MIT |
+| [SimPy](../skills/simpy/SKILL.md) | Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy. | MIT |
 | [Sionna Install](../skills/sionna-install/SKILL.md) | Use for installing, verifying, or troubleshooting Sionna PHY, SYS, or RT. Covers PyPI and source installs, dependencies, Python environments, and CPU or CUDA setups. | Apache-2.0 AND CC-BY-4.0 AND CC0-1.0 |
-| [Sionna Rt Install](../skills/sionna-rt-install/SKILL.md) | Use for installing, verifying, or troubleshooting standalone Sionna RT from PyPI or source on CPU LLVM or NVIDIA CUDA. Excludes PHY/SYS setup. | Apache-2.0 AND CC-BY-4.0 AND CC0-1.0 |
+| [Sionna RT Install](../skills/sionna-rt-install/SKILL.md) | Use for installing, verifying, or troubleshooting standalone Sionna RT from PyPI or source on CPU LLVM or NVIDIA CUDA. Excludes PHY/SYS setup. | Apache-2.0 AND CC-BY-4.0 AND CC0-1.0 |
 | [Skill Rails Upgrade](../skills/skill-rails-upgrade/SKILL.md) | Analyze Rails apps and provide upgrade assessments _Needs: key:GitHub._ | MIT |
 | [Solidity](../skills/solidity/SKILL.md) | Avoid common Solidity mistakes — reentrancy, gas traps, storage collisions, and security pitfalls. | MIT-0 |
 | [Solidjs](../skills/solidjs/SKILL.md) | SolidJS fine-grained reactivity — signals, effects, memos, stores, resources, control-flow components. Load when writing Solid components or reactive state. | MIT |
 | [Spring Boot 4 Migration](../skills/spring-boot-4-migration/SKILL.md) | Migrates a Spring Boot 3.x application to Spring Boot 4.0, covering build, dependencies, Jackson 3 and configuration. | MIT |
 | [Spring Boot Instructions](../skills/spring-boot-instructions/SKILL.md) | Apply Spring Boot conventions in Java projects. | MIT |
 | [SQL and Stored Procedures](../skills/sql-sp-generation/SKILL.md) | Guidelines for writing SQL schemas, queries, and stored procedures with rules for naming, formatting, indexing, security, and transactions. | MIT |
-| [Sqlalchemy Alembic](../skills/sqlalchemy-alembic/SKILL.md) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogenerate diffs. | CC-BY-4.0 |
-| [Sqlx SQLite Transactions](../skills/sqlx-sqlite-transactions/SKILL.md) | Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together. | CC-BY-4.0 |
+| [SQLAlchemy Alembic](../skills/sqlalchemy-alembic/SKILL.md) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogenerate diffs. | CC-BY-4.0 |
+| [SQLx SQLite Transactions](../skills/sqlx-sqlite-transactions/SKILL.md) | Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together. | CC-BY-4.0 |
 | [Statsmodels](../skills/statsmodels/SKILL.md) | Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX. | BSD-3-Clause |
 | [Sui Build](../skills/sui-build/SKILL.md) | Builds, tests, and debugs Sui Move packages with the sui CLI, including coverage and test assertions. | Apache-2.0 |
 | [Sui for Ethereum](../skills/sui-for-ethereum/SKILL.md) | Explains how Ethereum, EVM, and Solidity concepts map to Sui Move. | Apache-2.0 |
@@ -552,7 +552,7 @@
 | [Support Prerendering](../skills/support-prerendering/SKILL.md) | Makes interactive Blazor components work correctly with prerendering, fixing duplicate loads, UI flicker and state issues. | MIT |
 | [Svelte](../skills/svelte/SKILL.md) | Svelte 5 runes — $state, $derived, $effect, $props, $bindable, snippets, callback props, context. Load when writing Svelte 5 components or reactive modules. | MIT |
 | [Svelte 5 Coding Rules](../skills/svelte-5-coding-rules/SKILL.md) | Development standards for Svelte 5 and SvelteKit 2 apps covering runes, components, routing, accessibility, and performance. | MIT |
-| [Sveltekit](../skills/sveltekit/SKILL.md) | SvelteKit full-stack framework - file-based routing, load functions, form actions, server hooks, SSR/SSG, API routes, streaming, progressive enhancement. | MIT |
+| [SvelteKit](../skills/sveltekit/SKILL.md) | SvelteKit full-stack framework - file-based routing, load functions, form actions, server hooks, SSR/SSG, API routes, streaming, progressive enhancement. | MIT |
 | [Swift Concurrency](../skills/swift-concurrency/SKILL.md) | Covers Swift 6 concurrency, including async/await, actors, Sendable, task lifetimes, cancellation, and data-race fixes. | MIT |
 | [Swift Concurrency Expert](../skills/swift-concurrency-expert/SKILL.md) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. | MIT |
 | [Swift Language](../skills/swift-language/SKILL.md) | Reference guide to the Swift language covering types, generics, protocols, memory, errors, macros and C++ interop. | MIT |
@@ -562,7 +562,7 @@
 | [SwiftUI Expert Skill](../skills/swiftui-expert-skill/SKILL.md) | Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performance, identity, environment, localization, animation, API migration, and Instruments traces. _Needs: app:Xcode on a Mac, app:macOS._ | MIT |
 | [SwiftUI Liquid Glass](../skills/swiftui-liquid-glass/SKILL.md) | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. | MIT |
 | [SwiftUI UI Patterns](../skills/swiftui-ui-patterns/SKILL.md) | Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens. | MIT |
-| [Sympy](../skills/sympy/SKILL.md) | Performs exact symbolic mathematics with SymPy for algebra, calculus, equation solving, symbolic linear algebra, physics, and lambdify or LaTeX code generation. | MIT |
+| [SymPy](../skills/sympy/SKILL.md) | Performs exact symbolic mathematics with SymPy for algebra, calculus, equation solving, symbolic linear algebra, physics, and lambdify or LaTeX code generation. | MIT |
 | [Syncfusion Blazor Toolkit Install](../skills/syncfusion-blazor-toolkit-install/SKILL.md) | Installs, upgrades, or troubleshoots the open-source Syncfusion Blazor Toolkit in a web-hosted Blazor app. | MIT |
 | [System Commandline CLI](../skills/system-commandline-cli/SKILL.md) | Adds, modifies or reviews CLI commands in a .NET project built with System.CommandLine. | MIT |
 | [System Text JSON Net11](../skills/system-text-json-net11/SKILL.md) | Guides use of new .NET 11 System.Text.Json APIs for PascalCase naming and strongly-typed JsonTypeInfo metadata access. | MIT |
@@ -586,12 +586,12 @@
 | [Three.js Interaction](../skills/threejs-interaction/SKILL.md) | Three.js interaction - raycasting, controls, mouse/touch input, object selection. | MIT |
 | [Three.js Materials](../skills/threejs-materials/SKILL.md) | Three.js materials - PBR, basic, phong, shader materials, material properties. | MIT |
 | [Three.js Textures](../skills/threejs-textures/SKILL.md) | Three.js textures - texture types, UV mapping, environment maps, texture settings. | MIT |
-| [Tilegym Converting Cutile to Julia](../skills/tilegym-converting-cutile-to-julia/SKILL.md) | Converts cuTile Python GPU kernels to Julia cuTile.jl equivalents, handling syntax, indexing, broadcasting, memory layout and launch APIs. _Needs: app:GPU._ | CC-BY-4.0 AND Apache-2.0 |
-| [Tilegym Cutile Python](../skills/tilegym-cutile-python/SKILL.md) | Expert cuTile programming assistant. Write high-performance GPU kernels using cuTile's tile-based programming model with proper validation and optimization. Supports deep agent orchestration for complex multi-kernel tasks. _Needs: app:GPU, subagents._ | CC-BY-4.0 AND Apache-2.0 |
+| [TileGym Converting cuTile to Julia](../skills/tilegym-converting-cutile-to-julia/SKILL.md) | Converts cuTile Python GPU kernels to Julia cuTile.jl equivalents, handling syntax, indexing, broadcasting, memory layout and launch APIs. _Needs: app:GPU._ | CC-BY-4.0 AND Apache-2.0 |
+| [TileGym cuTile Python](../skills/tilegym-cutile-python/SKILL.md) | Expert cuTile programming assistant. Write high-performance GPU kernels using cuTile's tile-based programming model with proper validation and optimization. Supports deep agent orchestration for complex multi-kernel tasks. _Needs: app:GPU, subagents._ | CC-BY-4.0 AND Apache-2.0 |
 | [Transformers](../skills/transformers/SKILL.md) | Hugging Face Transformers for loading Hub models, running pipeline inference, text generation, and Trainer fine-tuning on NLP, vision, audio, and multimodal tasks. Applies when working with AutoModel, pipelines, tokenizers, generation configs, or TrainingArguments within Transformers. | Apache-2.0 |
 | [Trigger Dev](../skills/trigger-dev/SKILL.md) | Trigger.dev expert for background jobs, AI workflows, and reliable async execution with excellent developer experience and TypeScript-first design. | Apache-2.0 |
 | [Troubleshooting Motoko Migrations](../skills/troubleshooting-motoko-migrations/SKILL.md) | Explains failure modes of the Motoko migration chain and how to diagnose compatibility, migration-file, and install errors. | Apache-2.0 |
-| [Trpc Fullstack](../skills/trpc-fullstack/SKILL.md) | Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, subscriptions, and Next.js/React integration patterns. | MIT |
+| [tRPC Fullstack](../skills/trpc-fullstack/SKILL.md) | Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, subscriptions, and Next.js/React integration patterns. | MIT |
 | [Tweenjs](../skills/tweenjs/SKILL.md) | Trace CreateJS TweenJS timelines and resolve conflicting target updates or duplicate ticks. | CC-BY-4.0 |
 | [Typesafe AI](../skills/typesafe-ai/SKILL.md) | Builds AI-powered software using TypeSafe System One models that return typed judgments and probabilities. _Needs: key:TypeSafe._ | MIT |
 | [TypeScript Expert](../skills/typescript-expert/SKILL.md) | TypeScript and JavaScript expert. | MIT |
@@ -603,11 +603,11 @@
 | [Upstash Redis](../skills/upstash-redis/SKILL.md) | Shows how to use Upstash Redis over HTTP for caching, sessions and counters, and add rate limiting. _Needs: key:Upstash._ | MIT |
 | [Use Igniteui Blazor](../skills/use-igniteui-blazor/SKILL.md) | Adds, configures or reviews Ignite UI for Blazor Lite components in Blazor applications. | MIT |
 | [Use JS Interop](../skills/use-js-interop/SKILL.md) | Guides JavaScript interop in Blazor components, including collocated JS modules and disposing JS references. | MIT |
-| [Uv Package Manager](../skills/uv-package-manager/SKILL.md) | Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. | MIT |
+| [uv Package Manager](../skills/uv-package-manager/SKILL.md) | Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. | MIT |
 | [V Development](../skills/v-development/SKILL.md) | Guides V language development, including toolchain setup, project layout, building, testing, formatting, and idiomatic syntax. | MIT |
 | [Vectorization](../skills/vectorization/SKILL.md) | Guides SIMD vectorization in .NET using TensorPrimitives, Vector types and hardware intrinsics. | MIT |
 | [Viem Integration](../skills/viem-integration/SKILL.md) | Integrate EVM blockchains using viem. | MIT |
-| [Vitepress](../skills/vitepress/SKILL.md) | VitePress 1.x — Vue-powered static site generator for documentation sites, built on Vite. | MIT |
+| [VitePress](../skills/vitepress/SKILL.md) | VitePress 1.x — Vue-powered static site generator for documentation sites, built on Vite. | MIT |
 | [VS Code Ext Commands](../skills/vscode-ext-commands/SKILL.md) | Guidelines for contributing commands in VS Code extensions. Indicates naming convention, visibility, localization and other relevant attributes, following VS Code extension development guidelines, libraries and good practices | MIT |
 | [Vsixtoolkit](../skills/vsixtoolkit/SKILL.md) | Guidelines for building Visual Studio extensions with Community.VisualStudio.Toolkit, covering commands, options, themes, and manifest setup. | MIT |
 | [Vue Composition API](../skills/vue-composition-api/SKILL.md) | Vue 3 Composition API — reactivity primitives, composables, lifecycle, the 3.4+ and 3.5+ macros. Load when writing Vue 3 components or composables. | MIT |

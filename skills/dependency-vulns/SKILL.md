@@ -104,7 +104,7 @@ For each finding give: `package@installed_version`, advisory ID + CVE aliases, s
 
 - If there's no network, skip Step 1, do Steps 2–3, and say so in the report. The EPSS stage degrades on its own — at most one `[EPSS unavailable - offline?]` line, exit code unchanged.
 - If OSV returns errors for one ecosystem, continue with the others — don't abort the whole scan.
-- **Optional bridge:** if `osv-scanner`/`npm audit`/`pip-audit` is installed (probe: `../ashrafiucse-security-audit/scripts/probe_tools.sh`), run it and merge results with the OSV API output — dedupe on `package@version` + advisory ID.
+- **Optional bridge:** if `osv-scanner`/`npm audit`/`pip-audit` is installed (probe: `../security-audit-report/scripts/probe_tools.sh`), run it and merge results with the OSV API output — dedupe on `package@version` + advisory ID.
 - Language-version vulnerabilities (e.g. outdated Python/OpenSSL) are out of scope here; note runtime versions in the report's Stack section if obviously EOL.
 
 <!-- Changed by Cheezer AI, 2026-12-29: names of renamed skills updated; repaired after a test run -->

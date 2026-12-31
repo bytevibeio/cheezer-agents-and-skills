@@ -1,6 +1,6 @@
 # Cheezer Agents and Skills
 
-[![skills: 10,370](https://img.shields.io/badge/skills-10%2C370-ffdc57?labelColor=15151c)](skills/README.md)
+[![skills: 10,371](https://img.shields.io/badge/skills-10%2C371-ffdc57?labelColor=15151c)](skills/README.md)
 [![agents: 931](https://img.shields.io/badge/agents-931-ffdc57?labelColor=15151c)](agents/README.md)
 [![scanned with: NVIDIA SkillEvaluator](https://img.shields.io/badge/scanned%20with-NVIDIA%20SkillEvaluator-76b900?labelColor=15151c)](https://github.com/NVIDIA/SkillEvaluator)
 [![repaired: 2,772 skills](https://img.shields.io/badge/repaired-2%2C772%20skills-2ea44f?labelColor=15151c)](#scanned-and-repaired)
@@ -8,7 +8,7 @@
 The agents, skills and presets of [Cheezer AI](https://cheezer.ai)'s Cloud Agent, as plain files any AI agent
 that reads `SKILL.md` skills can use: Claude Code, Codex, OpenCode and others.
 
-- **10,370 skills** in [`skills/`](skills/README.md): a folder each, with its `SKILL.md` and the files it reads.
+- **10,371 skills** in [`skills/`](skills/README.md): a folder each, with its `SKILL.md` and the files it reads.
 - **931 agents** in [`agents/`](agents/README.md): role instructions, a Markdown file each, with a name and a description in front matter.
 - **37 role packs and 231 task presets** in [`catalog.json`](catalog.json): an agent with the skills that fit its role or a task.
 
@@ -29,11 +29,12 @@ strict and still warns about many skills, often for words such as `.env` or "acc
 
 ## Use them
 
-- One skill, with the skills CLI: `npx skills add bytevibeio/cheezer-agents-and-skills --skill <its folder's name>`
+- One skill, with the skills CLI, by its folder's whole address: that takes seconds, the repository's short name loads all of it first.
+  `npx skills add https://github.com/bytevibeio/cheezer-agents-and-skills/tree/main/skills/<its folder's name>`
 - Or copy its folder from `skills/` into your agent's skills folder (Claude Code: `~/.claude/skills/`). Take the few you
   need: an agent reads the description of every skill it has.
 - One agent: copy its file from `agents/` into your agent's agents folder (Claude Code: `.claude/agents/`).
-- In Cheezer AI's Cloud Agent they are built in: find them by search or category, or take what it suggests: <https://cheezer.ai>
+- In Cheezer AI's Cloud Agent they are built in: find them by search or category at <https://cheezer.ai/skill-hub/>, or take what it suggests.
 
 ## What is where
 

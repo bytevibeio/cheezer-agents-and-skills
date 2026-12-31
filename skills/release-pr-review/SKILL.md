@@ -1,6 +1,6 @@
 ---
 name: release-pr-review
-description: "Review pass on an open release PR (`release/{version}` → `main`) — the step between `git-wrapup` and `release-and-publish` when a project releases in gated release PR mode. Reads the PR's commit range through the `cyanheads-code-simplifier` lens plus a correctness review, verifies whatever an automated reviewer left on the PR, lands fixes as ordinary commits on top of the release branch and pushes it, keeps the PR body in sync with what ships, and leaves one summary comment. The only agent role that both edits and commits — and it never rewrites pushed history, tags, merges, touches `main`, or publishes."
+description: "Review pass on an open release PR (`release/{version}` → `main`) — the step between `git-wrapup` and `release-and-publish` when a project releases in gated release PR mode. Reads the PR's commit range through the `code-cleanup-pass` lens plus a correctness review, verifies whatever an automated reviewer left on the PR, lands fixes as ordinary commits on top of the release branch and pushes it, keeps the PR body in sync with what ships, and leaves one summary comment. The only agent role that both edits and commits — and it never rewrites pushed history, tags, merges, touches `main`, or publishes."
 metadata:
   version: "1.9.0"
   audience: external
@@ -39,13 +39,13 @@ Read `framework-skills/code-simplifier/SKILL.md` in full. Read the changelog ent
 
 ### 2. Establish the review range
 
-The range is `main...HEAD` — every commit in the PR. `cyanheads-code-simplifier`'s Phase 1 looks at the uncommitted diff and, finding none, falls back to the last commit; override that here: the diff under review is `git diff main...HEAD`, and new files are the ones `git diff main...HEAD --name-status` marks `A`. Everything else in the simplifier procedure applies as written: read the full files, survey adjacent code, run the project gate once for a baseline. A red baseline is a finding to fix in this pass, not to note and move past. One cause is peculiar to a PR that sat open: a dependency the install age guard (`minimumReleaseAge` in `bunfig.toml`) held back at wrapup has crossed it, turning devcheck's outdated check red — take the bump as an ordinary `chore(deps)` commit in step 5, recorded in the changelog entry's `## Dependencies`.
+The range is `main...HEAD` — every commit in the PR. `code-cleanup-pass`'s Phase 1 looks at the uncommitted diff and, finding none, falls back to the last commit; override that here: the diff under review is `git diff main...HEAD`, and new files are the ones `git diff main...HEAD --name-status` marks `A`. Everything else in the simplifier procedure applies as written: read the full files, survey adjacent code, run the project gate once for a baseline. A red baseline is a finding to fix in this pass, not to note and move past. One cause is peculiar to a PR that sat open: a dependency the install age guard (`minimumReleaseAge` in `bunfig.toml`) held back at wrapup has crossed it, turning devcheck's outdated check red — take the bump as an ordinary `chore(deps)` commit in step 5, recorded in the changelog entry's `## Dependencies`.
 
 ### 3. Review
 
 Two lenses over the range. Skip a dimension that does not apply; do not run any of this as ceremony.
 
-**Simplifier lens** — `cyanheads-code-simplifier` Phase 3 verbatim: cohesion, quality, efficiency, and the framework-specific rules.
+**Simplifier lens** — `code-cleanup-pass` Phase 3 verbatim: cohesion, quality, efficiency, and the framework-specific rules.
 
 **Release lens** — what the standalone simplifier pass deliberately leaves alone is in scope here, because this is the last stop before the version ships:
 
@@ -158,7 +158,7 @@ Then report back to the caller: PR number, new head SHA, whether the body change
 ## Checklist
 
 - [ ] On `release/<version>`, tree clean, PR open, PR head == local HEAD, no `v<version>` tag
-- [ ] `cyanheads-code-simplifier` read; review range is `main...HEAD`, full files read, gate baseline run
+- [ ] `code-cleanup-pass` read; review range is `main...HEAD`, full files read, gate baseline run
 - [ ] Simplifier lens and release lens both applied; correctness bugs fixed with a failing-first test
 - [ ] Automated reviewer's comments read and verified; each taken or declined with the reason in the summary comment
 - [ ] Changelog entry and `summary:` reconciled to the diff; version strings consistent

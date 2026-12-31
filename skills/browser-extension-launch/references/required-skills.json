@@ -31,7 +31,7 @@
       "local_version_policy": "reuse compatible installed copy; do not assume local copy equals upstream revision"
     },
     {
-      "name": "setup-matt-pocock-skills",
+      "name": "setup-engineering-skills",
       "required_when": "complex-project-setup",
       "bundled_substitute_allowed": false,
       "source": {

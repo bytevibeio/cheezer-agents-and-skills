@@ -10,6 +10,8 @@ compatibility: Requires explicit written authorization for a target scope plus t
 report_count: 1
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 # Hunt Aspnet
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -323,4 +325,4 @@ cat scope.txt  # target list from the authorized engagement brief
 
 Keep the authorization gate and use controlled accounts/data. Approve request volume/body limits before malformed or oversized probes; stop on instability, and do not execute uploaded files or gadgets merely to confirm a fingerprint. Requests snippets require validated form-field parsing and page/session/CSRF context; missing regex matches must stop rather than crash or substitute values. Preserve TLS verification, explicit timeouts, private output paths and in-scope redirect handling. Do not retrieve production trace collections wholesale or print secrets. `customErrors` behavior can also be affected by IIS/proxies and custom handlers; a stack trace does not uniquely prove a config setting. WSDL can be intentionally public and does not prove callable admin operations. Request validation is not an XSS defense; demonstrate the actual output/execution context rather than a validator bypass alone. ViewState protection and exploit prerequisites are runtime/page specific, and the original CVE/version examples need fresh vendor confirmation before use. No scan, RCE, payout or imported helper execution has been established by this document.
 
-<!-- Changed by Cheezer AI, 2026-12-28: main title added -->
+<!-- Changed by Cheezer AI, 2026-12-31: main title added; warning at the top -->

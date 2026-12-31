@@ -4,6 +4,9 @@ description: "Automate browsers (Playwright) and Windows desktop applications (U
 risk: offensive
 license: "MIT"
 ---
+
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -261,4 +264,4 @@ npm run doctor:network
 
 This is documentation only: no bootstrap, OpenReverse runtime, tool-index or RULES file is bundled. Verify pinned upstream code, installed help and actual tool capabilities before installation or host changes. Use existing authorized browser connectors when available. CAPTCHA is an access-control boundary: hand it to the user rather than bypass it. Batch submissions, payload injection, credential reads and proxy capture require the exact scope/command gate above. Debug unknown programs only in an isolated disposable environment. Capture only selected application traffic with private storage, redact HAR/screenshots and remove temporary proxy trust/configuration afterward; never install a global interception CA silently.
 
-<!-- Changed by Cheezer AI. -->
+<!-- Changed by Cheezer AI, 2026-12-31: warning at the top -->

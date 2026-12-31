@@ -5,6 +5,8 @@ risk: offensive
 license: MIT
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -464,4 +466,4 @@ This skill is applicable to execute the workflow or actions described in the ove
 
 Use known objects belonging to two authorized test accounts; enumeration ranges are lab illustrations, not permission to scan arbitrary records. Set request budgets and stop conditions before testing; do not rotate IPs or continue through throttling without that scope. GET requests can still have side effects. UUID randomness does not replace authorization and brute-force UUID discovery is generally infeasible. Response length, timing and status are leads, not impact proof. Django examples omit authentication/method/CSRF handling and input validation; define validated fields and handle missing objects before use. Prove only minimum necessary access with synthetic canary data and restore authorized test changes.
 
-<!-- Changed by Cheezer AI, 2026-12-28: sample addresses moved to reserved names -->
+<!-- Changed by Cheezer AI, 2026-12-31: sample addresses moved to reserved names; warning at the top -->

@@ -10,6 +10,8 @@ compatibility: Requires explicit written authorization for a target scope plus t
 report_count: 6
 ---
 
+> **Before you use this:** For security tests only. Use it only on systems whose owner has given you permission.
+
 # Hunt Forgot Password
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -112,4 +114,4 @@ cat scope.txt  # target list from the authorized engagement brief
 
 Length/status differences are leads, not sufficient proof by themselves: repeat controlled valid/invalid test-account comparisons to exclude dynamic content, timing noise and localization. A replay requires observing that the second request really changes the approved account state, not merely HTTP 200. [OWASP reset guidance](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html).
 
-<!-- Changed by Cheezer AI, 2026-12-28: main title added; sample addresses moved to reserved names -->
+<!-- Changed by Cheezer AI, 2026-12-31: main title added; sample addresses moved to reserved names; warning at the top -->

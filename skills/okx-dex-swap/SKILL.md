@@ -28,12 +28,12 @@ If you have already started running commands and only then realise the user name
 
 ## Pre-flight Checks
 
-> Read `../clawhub-ai-okx-agentic-wallet/_shared/preflight.md`. If that file does not exist, read `_shared/preflight.md` instead.
+> Read `../okx-wallet-gas-station/_shared/preflight.md`. If that file does not exist, read `_shared/preflight.md` instead.
 
 
 ## Chain Name Support
 
-> Full chain list: `../clawhub-ai-okx-agentic-wallet/_shared/chain-support.md`. If that file does not exist, read `_shared/chain-support.md` instead.
+> Full chain list: `../okx-wallet-gas-station/_shared/chain-support.md`. If that file does not exist, read `_shared/chain-support.md` instead.
 
 ## Native Token Addresses
 
@@ -185,7 +185,7 @@ Every flag that broadcasts a transaction or expands the agent's spending authori
 | `--wallet <addr>` | All `swap execute` runs broadcast from this wallet. | The wallet must come from `wallet status` (logged-in account) or be explicitly typed by the user. Multi-account → ask user to choose. |
 | `--slippage <pct>` | Looser slippage = larger potential loss on price moves. | Default to autoSlippage; only override when user explicitly says "use X% slippage". |
 | `--mev-protection` / `--tips <sol>` | Enables MEV protection (cost may be higher). | Auto-set by chain threshold rule (see MEV Protection); user override allowed. |
-| `--gas-token-address` / `--relayer-id` / `--enable-gas-station` | Pays gas with a non-native token via Gas Station. | Use only after the user has been informed Gas Station is active or has explicitly opted in. See `clawhub-ai-okx-agentic-wallet` Gas Station flow for full lifecycle. |
+| `--gas-token-address` / `--relayer-id` / `--enable-gas-station` | Pays gas with a non-native token via Gas Station. | Use only after the user has been informed Gas Station is active or has explicitly opted in. See `okx-wallet-gas-station` Gas Station flow for full lifecycle. |
 | `--force` | Bypasses backend risk warning 81362 (potential honeypot / poisoned contract). | After receiving 81362, **must explicitly tell user** the risk is "potential fund loss"; only re-run with `--force` if the user explicitly confirms (yes / continue). |
 | Silent / Automated mode | Skips per-step user yes/no. | Requires **prior explicit opt-in**. BLOCK-level risks still halt and notify. PAUSE-level (HIGH) buy risks still wait for yes/no even in silent mode. |
 

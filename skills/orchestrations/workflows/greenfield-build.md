@@ -65,7 +65,7 @@ Each phase's Objective column is the goal state per target — the verifiable en
 | 9 | Design ↔ implementation check | Every surface element in `docs/design.md` has a definition (or `docs/design.md` updated to reflect what shipped) | parallel fanout or orchestrator-direct | gate-free |
 | 10 | Build commit | Build work committed and pushed | parallel fanout | gate-free |
 | 11 | Field-test loop (optional) | Live API surface exercised; valid findings filed and fixed (or skipped with note) | conditional | gate-free |
-| 12 | Simplify | `cyanheads-code-simplifier` applied; `devcheck` + `test` green — last source-code modification | parallel fanout | gate-free |
+| 12 | Simplify | `code-cleanup-pass` applied; `devcheck` + `test` green — last source-code modification | parallel fanout | gate-free |
 | 13 | Polish docs/meta | README, metadata, and agent protocol aligned to gold-standard reference | parallel fanout | gate-free |
 | 14 | Security pass | `security-pass` findings addressed; no open security gaps | parallel fanout | gate-free |
 | 15 | Final-state check | `rebuild` + `devcheck` + `test:all` + `lint:packaging` green; LICENSE present; no unfinished TODO/FIXME | orchestrator-direct | gate-free |
@@ -80,7 +80,7 @@ Phase 11 is optional. Phase 12 is the last phase that modifies source code — e
 Only phases with orchestration overrides or non-obvious instructions appear below. Other phases run their foundational skill end-to-end.
 
 ### Phase 1: Scaffold + repo
-Sub-agent runs `bunx @cyanheads/mcp-ts-core init <name>`, follows the `cyanheads-setup` skill, then creates a **private** GitHub repo (`gh repo create --private`) and immediately runs `gh repo edit --enable-squash-merge=false --enable-rebase-merge=false` — release PRs land by local fast-forward, so the GitHub UI must not be able to squash or rewrite a stack. Override the `cyanheads-setup` skill's commit step — **do NOT commit**; Phase 2 is the commit. Copy `LICENSE` from `node_modules/@cyanheads/mcp-ts-core/LICENSE` if not already present.
+Sub-agent runs `bunx @cyanheads/mcp-ts-core init <name>`, follows the `mcp-ts-core-setup` skill, then creates a **private** GitHub repo (`gh repo create --private`) and immediately runs `gh repo edit --enable-squash-merge=false --enable-rebase-merge=false` — release PRs land by local fast-forward, so the GitHub UI must not be able to squash or rewrite a stack. Override the `mcp-ts-core-setup` skill's commit step — **do NOT commit**; Phase 2 is the commit. Copy `LICENSE` from `node_modules/@cyanheads/mcp-ts-core/LICENSE` if not already present.
 
 ### Phase 2: Initial commit
 Sub-agent verifies `gh repo view --json visibility` returns `PRIVATE` (or has explicit user authorization for public) before push. Tag is `v0.1.0`.

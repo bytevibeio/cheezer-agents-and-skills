@@ -14,14 +14,14 @@ license: MIT
 
 This skill guides an agent through inspecting BNB Chain perpetual futures markets and preparing unsigned on-chain calldata using the public OursMeme Streamable HTTP MCP server (`https://devapi.ours.meme/api/mcp`, 48 tools). It covers read-only queries for live Pyth BTC, ETH, and 24/7 Gold (XAU) quotes, market economics comparing 0-fee mode and low-fee mode fee splits, LP vault parameters, and explicit user-approved calldata builders for trading or launching a permissionless perp market.
 
-Unlike cross-venue fee comparison skills such as `dineroenlamesa-perp-dex` or EVM spot swap helpers such as `chord-onchain-trading`, this skill focuses on inspecting market-level revenue rules, launchpad parameters, and non-custodial calldata assembly on OursMeme.
+Unlike cross-venue fee comparison skills such as `perp-dex-comparison` or EVM spot swap helpers such as `chord-onchain-trading`, this skill focuses on inspecting market-level revenue rules, launchpad parameters, and non-custodial calldata assembly on OursMeme.
 
 ## When to Use
 
 - The user wants live BTC, ETH, or 24/7 Gold perpetual quotes, leverage limits, or market metadata from OursMeme on BNB Chain.
 - The user wants to inspect 0-fee mode versus low-fee mode fee splits, creator revenue weights, or launchpad prerequisites before deploying or attaching a token market.
 - The user wants to inspect an EVM address's open positions, LP vault balances, or rewards, or prepare unsigned calldata to open/close a position or launch a market.
-- Use `dineroenlamesa-perp-dex` instead when comparing fees across multiple perp venues, and use a spot DEX skill when routing standard AMM token swaps.
+- Use `perp-dex-comparison` instead when comparing fees across multiple perp venues, and use a spot DEX skill when routing standard AMM token swaps.
 
 ## Prerequisites
 
@@ -93,4 +93,4 @@ Expected result (illustrative): Reports live Pyth mid prices for BTC, ETH, and X
 - No local files are modified and no secrets, seed phrases, or private keys should ever be read, logged, or sent to any tool.
 - Builder tools (`build_*`) produce unsigned calldata only; users must inspect target contract addresses, allowances, and value fields in their own wallet before signing on-chain.
 
-<!-- Changed by Cheezer AI, 2026-12-29: name of a removed skill replaced -->
+<!-- Changed by Cheezer AI, 2026-12-31: name of a removed skill replaced; names of renamed skills updated -->
