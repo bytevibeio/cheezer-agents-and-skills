@@ -1,6 +1,6 @@
 ---
 name: swift-concurrency
-description: 'Swift 6 concurrency for iOS and macOS apps: async/await, actors, Sendable, @MainActor and default actor isolation, approachable concurrency, @concurrent, tasks, task groups, cancellation, AsyncSequence and AsyncStream, Observation tracking and data race errors. Use it when writing or fixing async code, resolving Swift 6 concurrency or Sendable diagnostics, or reviewing code for data races and task lifetimes. Part of iOS Swift Master.'
+description: "Writes and fixes race-free Swift 6 async code using async/await, actors, Sendable, isolation and task cancellation. Use when writing or fixing async Swift code, making work run in the background, clearing Swift 6 concurrency errors, or checking for data races. Not for general Swift language features or SwiftUI layout."
 ---
 
 # Swift concurrency
@@ -105,3 +105,5 @@ For larger changes, pair these skills with the iOS Agent Playbook (https://githu
 - TN3211 (State macro and ContentBuilder source incompatibilities): https://developer.apple.com/documentation/Technotes/tn3211-resolving-swiftUI-source-incompatibilities-for-state-and-contentbuilder
 - Apple Human Interface Guidelines: https://developer.apple.com/design/human-interface-guidelines/
 <!-- END GENERATED -->
+
+<!-- Changed by Cheezer AI. -->

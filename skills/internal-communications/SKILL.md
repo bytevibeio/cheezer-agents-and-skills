@@ -1,6 +1,6 @@
 ---
 name: internal-communications
-description: "Draft status updates, internal notices, and stakeholder briefs. Use for internal audiences and confirm context and factual claims."
+description: "Writes messages for people inside a company: weekly updates on progress, plans and problems (3P), staff newsletters, FAQ answers, project and incident reports. Use when a team, the leadership or the whole staff needs to be told something: a status update, a change in the company, a summary of an outage. A few lines too. Not for customers, marketing or social media."
 ---
 
 ## When to use this skill

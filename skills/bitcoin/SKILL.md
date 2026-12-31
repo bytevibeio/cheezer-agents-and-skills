@@ -1,6 +1,6 @@
 ---
 name: bitcoin
-description: Assist with Bitcoin transactions, wallets, Lightning, and security decisions.
+description: "Diagnoses missing Bitcoin funds, stuck or costly transactions, Lightning payment failures and scam risks using wallet and mempool checks. Use when Bitcoin funds are missing, a transfer is stuck or too costly, a Lightning payment fails, or a wallet send looks risky or like a scam. Not for price predictions or investment advice."
 metadata: {"clawdbot":{"emoji":"₿","os":["linux","darwin","win32"]}}
 ---
 

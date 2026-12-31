@@ -1,6 +1,6 @@
 ---
 name: "godot-2d-movement"
-description: "Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test."
+description: "Builds 2D character movement in Godot 4.7 with GDScript: platformer run and jump, top-down eight-way motion, slopes, one-way platforms and a headless landing test. Use when a 2D character won't move, falls through the floor or never stands on it, or for platformer run and jump or top-down eight-way motion. Not for jump feel, RigidBody2D, raycasts, 3D or tilemaps."
 risk: "safe"
 license: "Apache-2.0"
 ---

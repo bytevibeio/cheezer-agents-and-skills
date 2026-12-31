@@ -1,6 +1,6 @@
 ---
 name: support-ops
-description: "Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business hours, weekends, tickets about to breach), how many agents to schedule per hour for a phone, chat or email queue and where the roster is short (Erlang C, service level, handle time, shrinkage, occupancy, backlog), or which ticket topics to deflect with help-center articles, automate with macros or fix as product bugs. Works from a helpdesk ticket export with stdlib scripts."
+description: "Shows from a helpdesk ticket export if support meets its SLA, how many agents each hour needs, and which topics to solve with help articles, macros or product fixes. Use when support is swamped, tickets are answered late or close to a breach, a phone, chat or email queue needs a rota, or the same questions keep coming. For a quick staffing sum too."
 argument-hint: "<tickets.csv> [--policy sla.json] | --intervals volumes.csv --aht SECONDS"
 license: MIT
 metadata:

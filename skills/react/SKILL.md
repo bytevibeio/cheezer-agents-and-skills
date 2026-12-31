@@ -1,6 +1,6 @@
 ---
 name: react
-description: "Component architecture, hooks and React 19 patterns. Load when building or refactoring React components, custom hooks, forms, or async UI. Use when the project uses the named technology or explicitly adopts the pattern."
+description: "Builds React 19 components, custom hooks, forms and async UI with ref as prop, typed props, error boundaries and useActionState, useFormStatus, useOptimistic and use(). Use for building or changing React screens, components, custom hooks, forms, optimistic updates or loading UI. Not for styling, routing, data caching, or server framework form and data handling."
 ---
 
 # React Patterns

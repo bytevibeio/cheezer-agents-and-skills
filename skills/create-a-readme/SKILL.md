@@ -1,6 +1,6 @@
 ---
 name: create-a-readme
-description: "Explain project purpose, setup, usage, and support entry points. Use when creating or refreshing a repository README."
+description: "Writes a README for a repository after reading the whole project: what it is for, how to install, set up and use it, in short, clean GitHub Markdown. Use when a project has no README, or the one it has is empty, old or confusing and should be written anew, small projects too. Not for updating docs after a code change, or for license and contributing files."
 ---
 
 ## Role

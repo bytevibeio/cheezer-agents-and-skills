@@ -1,6 +1,6 @@
 ---
 name: "threejs-scene"
-description: "Builds real-time 3D websites in three.js from code alone, with no model files."
+description: "Builds real-time 3D scenes and websites in three.js entirely from code, with no imported model files. Use when you want a 3D website, a three.js scene, an interactive 3D model of a real place or object, or a 3D version of something, or when an existing three.js page looks flat, plasticky, washed out or slow. Not for scenes built from imported 3D model files."
 risk: "safe"
 license: "MIT"
 ---

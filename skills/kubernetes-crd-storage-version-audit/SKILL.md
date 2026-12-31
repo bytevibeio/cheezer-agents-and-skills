@@ -1,6 +1,6 @@
 ---
 name: kubernetes-crd-storage-version-audit
-description: "Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.storedVersions, served flags, conversion webhooks, and safe migration steps."
+description: "Audits a saved v1 Kubernetes CustomResourceDefinition YAML and a proposed replacement for safe storage-version changes, read-only with Python 3.10+ and no cluster access. Use when deciding whether it is safe to remove an old Kubernetes CRD API version, switch which version stores data, or change the conversion webhook, given the saved and the proposed YAML. Not for changing the live cluster."
 category: devops
 risk: safe
 tags: [kubernetes, crd, storage-version, migration, validation, audit]

@@ -2,6 +2,14 @@
 
 Updates of Cheezer AI's agents, skills and presets, newest first.
 
+## 2026-12-31 · Refreshed text and cards for 110+ skills
+
+This update refreshes the text and cards for more than 100 skills, including Code Review, Prompt Engineer, Ads, Brainstorming, and Deep Research Framework. The repository now holds 931 agents, 10,371 skills, 37 role packs, and 231 task presets.
+
+### Changed
+
+- Skills (110), by category: QA & review 15, Design & UX 9, Language & framework 9, Writing & documentation 8, Engineering workflows 7, Marketing & growth 7, Agent building 6, Finance & business 6, Cloud & operations 5, Games & 3D 5, Productivity & office 5, Research & analysis 5, and 6 more categories
+
 ## 2026-12-31 · New finance, crypto and quant skills, plus refreshed cards
 
 This update adds a large batch of skills for market data, backtesting, risk and crypto workflows — among them DCF Model, Backtest Review, Crypto Due Diligence and CCXT Python — and republishes over a thousand existing skills as cards, so their listings look and read better. Many vendor-prefixed duplicates were removed in favor of cleanly named versions, leaving the repository with 931 agents, 10,371 skills, 37 role packs and 231 task presets.

@@ -1,6 +1,6 @@
 ---
 name: linkedin-analytics
-description: "Use when someone asks why their LinkedIn reach dropped, which posts worked, whether a pattern is real or how to test one. Analyzes posts with post_performance_analyzer.py, mines patterns with pattern_miner.py and plans tests with experiment_planner.py."
+description: "Analyzes exported numbers of LinkedIn posts: which ones did well, whether reach really fell, if a pattern such as carousels is real or luck, and how to test it. Use when somebody asks why their LinkedIn reach, views or engagement dropped, which posts or formats work, or how long to test an idea. For a small export too. Needs their own data. Not for writing posts."
 license: MIT
 metadata:
   version: 1.0.0

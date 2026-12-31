@@ -1,6 +1,6 @@
 ---
 name: learning-opportunities
-description: Facilitates deliberate skill development during AI-assisted coding. Offers interactive learning exercises after architectural work (new files, schema changes, refactors). Use when completing features, making design decisions, or when user asks to understand code better. Triggers on "learning exercise", "help me understand", "teach me", "why does this work", or after creating new files/modules. Do NOT use for urgent debugging, quick fixes, or when user says "just ship it".
+description: "Offers short, optional 10-15 minute learning exercises during AI-assisted coding sessions to counter passive consumption of generated code. Use after an AI-assisted session adds new files or modules, changes a database schema, makes an architecture decision or uses an unfamiliar pattern, or when the user asks why. Not for quick fixes or pure debugging."
 license: CC-BY-4.0
 metadata:
   modified_by: Felipe Rodrigues - github.com/felipfr

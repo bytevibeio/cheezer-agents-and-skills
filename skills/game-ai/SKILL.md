@@ -1,6 +1,6 @@
 ---
 name: "game-ai"
-description: "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding."
+description: "Designs how enemies and other characters in a game see, decide and move: patrol, chase and attack states, sight and hearing, A* paths and steering, in any engine. Use when enemies or NPCs get stuck, flip between states, see through walls or react too fast, or a guard or chasing monster is to be built. Simple enemies too. Not for chatbots or NavMesh setup in Unity."
 risk: "critical"
 license: "Apache-2.0"
 ---

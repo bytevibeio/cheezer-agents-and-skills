@@ -1,6 +1,6 @@
 ---
 name: java-development
-description: "Apply Java project conventions and implementation practices. Use with the project’s Java version and build tool."
+description: "Writes and changes plain Java code so that it fits the project: its Java version, Maven or Gradle build, dependencies, style and tests, then runs the build. Use for any change to Java code, small ones too: a new class or method, a small fix, a version conflict, a failing Maven or Gradle build, a jar. Not for questions about Spring Boot or Quarkus itself."
 ---
 
 # Java Development (plain Java)

@@ -1,6 +1,6 @@
 ---
 name: terraform-aws-modules
-description: "Terraform module creation for AWS — reusable modules, state management, and HCL best practices. Use when building or reviewing Terraform AWS infrastructure."
+description: "Builds and reviews reusable Terraform modules for AWS, designs remote state and workspaces, and plans moves from CloudFormation or manual setup to Terraform. Use when writing, reviewing or restructuring Terraform modules, state or workspaces for AWS, or moving existing AWS resources into Terraform. Not for AWS CDK, CloudFormation itself or non-AWS providers."
 risk: critical
 license: MIT
 ---

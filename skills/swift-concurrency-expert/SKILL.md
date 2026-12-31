@@ -1,6 +1,6 @@
 ---
 name: swift-concurrency-expert
-description: Review and fix Swift concurrency issues such as actor isolation and Sendable violations.
+description: "Reviews and fixes Swift 6.2+ concurrency errors, actor isolation and Sendable violations, and stale state or late UI overwrites after await. Use when Swift 6.2+ diagnostics mention actor isolation, Sendable or @MainActor, or when async code leaves stale state after await or lets a late response overwrite newer UI state. Not for other languages."
 risk: safe
 license: MIT
 ---

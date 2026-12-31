@@ -1,6 +1,6 @@
 ---
 name: spec-driven-development
-description: Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, ambiguous, or only exist as a vague idea.
+description: "Writes a short specification before coding: goal, assumptions, commands, structure, tests, limits and how to tell it is done, then a plan and tasks to approve. Use when starting an app, feature or larger change from a rough idea, when requirements are unclear, or when asked for a spec. A few lines do for small ones. Not for quick fixes or single user stories."
 risk: critical
 license: MIT
 ---

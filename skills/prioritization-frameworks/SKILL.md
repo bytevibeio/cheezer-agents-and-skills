@@ -1,6 +1,6 @@
 ---
 name: prioritization-frameworks
-description: "Reference guide to 9 prioritization frameworks with formulas, when-to-use guidance, and templates — RICE, ICE, Kano, MoSCoW, Opportunity Score, and more. Use when selecting a prioritization method, comparing frameworks like RICE vs ICE, or learning how different prioritization approaches work."
+description: "Explains nine prioritization frameworks, including RICE, ICE, Kano, MoSCoW and Opportunity Score, with formulas, advice on when each one fits, and links to templates. Use when choosing a way to rank features, ideas, customer problems or tasks, comparing frameworks such as RICE and ICE, or learning how one of them works and how its score is calculated."
 ---
 
 # Prioritization Frameworks Reference

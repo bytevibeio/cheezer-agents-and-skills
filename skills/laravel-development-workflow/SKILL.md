@@ -1,6 +1,6 @@
 ---
 name: laravel-development-workflow
-description: "Build and fix existing Laravel applications through root-cause diagnosis, repository-native implementation, regression coverage, and risk-based verification."
+description: "Builds features and fixes bugs in an existing Laravel app: reads its routes, models and tests, finds the real cause, keeps to the style of the code and adds a test. Use for any change to a Laravel project, small ones too: a validation rule, an Eloquent query, a policy, a queue job, a migration or a failing Pest or PHPUnit test. Not for starting a new app or deploying one."
 category: development
 risk: critical
 tags: [laravel, php, debugging, testing, development]

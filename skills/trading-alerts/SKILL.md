@@ -1,6 +1,6 @@
 ---
 name: trading-alerts
-description: Price alerts for any market - above or below a price, a trade's stop and target (long or short), a percent move from the previous close, a time on the exchange clock, the opening bell and minutes before the close, plus stop and target alerts for every open trade in the journal in one go. Works out each exchange's session from the data (NYSE, Nasdaq, NSE, BSE, LSE, TSE...) so holidays need no tables; each alert rings once; optional desktop notifications. Use when the user says "alert me when", "tell me if RELIANCE crosses 1400", "watch my stop", "remind me to close by 3:20", "is the market open", "when does NSE open", or right after a trade is planned or opened.
+description: "Sets price alerts for stocks and other markets: at a price, a percentage move, a trade's stop or target, a time of day, or an exchange's open or close. Each alert rings once. Use when someone says alert me when, watch my stop or is the market open, or has just planned or opened a trade. The check must be run every few minutes, for example by a scheduled task, and free quotes are delayed. It never places orders."
 license: MIT
 metadata:
   version: "0.2.0"

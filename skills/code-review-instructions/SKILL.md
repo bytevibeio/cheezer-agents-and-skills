@@ -1,6 +1,6 @@
 ---
 name: code-review-instructions
-description: "State baseline review criteria for code changes. Scope to review tasks and defer to repository review rules."
+description: "Reviews a diff or pull request for bugs, security holes, missing tests, slow queries and poor structure, and marks each finding as critical, important or suggestion. Use when asked to review code, check my changes, look over a pull request or say if it is safe to merge, small diffs too. Not for team review rules or for wording feedback to a colleague."
 ---
 
 # Generic Code Review Instructions

@@ -1,6 +1,6 @@
 ---
 name: sales-enablement
-description: "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling. Use when the marketing task covers this channel or workflow. Start with the project's audience, goals, and data."
+description: "Creates B2B sales collateral: pitch decks, one-pagers, objection-handling docs, live-deal objection responses and battle cards that reps can use with buyers. Use when you need a sales deck, a one-pager for a champion or trade show, an answer to a buyer's objection, or a battle card for a named competitor. Needs details about what you sell and who buys it. Not for public competitor comparison pages."
 ---
 
 # Sales Enablement

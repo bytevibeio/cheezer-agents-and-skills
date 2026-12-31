@@ -1,6 +1,6 @@
 ---
 name: systematic-debugging
-description: "Find root causes through reproduction, evidence, and targeted hypotheses. Use on unexpected failures. The upstream regression-test stage references TDD."
+description: "Finds the real cause of a bug before changing code: reads the error, reproduces it, checks recent changes and tests one idea at a time, then fixes it. Use when something breaks or acts strangely: an error, a crash, a failing test or build, a slow request, or a fix that did not help. For bugs that look simple too. Not for planning new tests."
 ---
 
 # Systematic Debugging

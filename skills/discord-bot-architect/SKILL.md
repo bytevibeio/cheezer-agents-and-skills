@@ -1,8 +1,6 @@
 ---
 name: discord-bot-architect
-description: Specialized skill for building production-ready Discord bots.
-  Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash
-  commands, interactive components, rate limiting, and sharding.
+description: "Builds production-ready Discord bots with slash commands, interactive components, gateway intents, rate limiting and sharding using Discord.js in JavaScript or Pycord in Python. Use when you need a production-ready Discord bot with slash commands, buttons or menus, gateway intents, rate limiting or sharding, written in JavaScript with Discord.js or Python with Pycord."
 risk: critical
 license: Apache-2.0
 ---

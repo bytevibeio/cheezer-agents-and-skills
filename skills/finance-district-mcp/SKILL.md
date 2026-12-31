@@ -1,6 +1,6 @@
 ---
 name: finance-district-mcp
-description: Multichain non-custodial agent wallet via Finance District - check balances, prices, and best DeFi yields, move funds, swap, and make x402 paid API calls across EVM, Solana, Bitcoin, and Sui. Keys never leave a secure enclave (TEE); spend caps are enforced at the wallet. OAuth Connect via the dashboard MCP panel.
+description: "Checks balances, prices and stablecoin yields in a connected Finance District wallet, then swaps or sends funds and pays for x402 API calls when asked. Use when someone wants their Finance District wallet checked, coins swapped or sent, stablecoin yields compared, or an x402 API call paid for. Needs that wallet connected through its MCP server; not for other wallets."
 metadata:
   title: Finance District MCP
   mode: read-only

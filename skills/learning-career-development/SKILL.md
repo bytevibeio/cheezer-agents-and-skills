@@ -1,6 +1,6 @@
 ---
 name: learning-career-development
-description: 'Training register: course, provider, delivery method, department, employee, duration, progress percentage, score, mandatory flag, certificate earned and skills gained. Use for learning records.'
+description: "Creates a tracker for staff training: who takes which course, progress, score, certificate, mandatory or not, as CSV, SQL table, JSON Schema or Notion layout. Use when a company loses track of employee courses or certificates, or wants a training register, a sheet for it or a small learning (LMS) database. Builds empty templates. Not for career advice or lessons."
 category: business
 risk: safe
 tags: [sme, business, operations, database, csv, notion, sql, develop]

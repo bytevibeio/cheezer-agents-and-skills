@@ -1,6 +1,6 @@
 ---
 name: memory-systems
-description: "Design and test cross-session memory for changing preferences, entities and relationships. Choose a retrieval method, handle late corrections and verify what survives deletion."
+description: "Designs and tests the memory of an AI app that remembers users over many sessions: changing preferences, corrections, equal names, how to look things up and delete them. Use when a chatbot or agent recalls old or wrong facts, mixes up two users, forgets a correction, or needs long-term memory. Not for notes that a coding agent keeps about a project."
 ---
 
 # Design memory from the questions it must answer
@@ -40,3 +40,5 @@ Start with scoped exact lookup or a file-backed baseline. Trace one failure from
 [Zhou et al.](https://arxiv.org/abs/2610.24671) report construction and retrieval failures on conversational tasks. Compare raw history and derived records on the [same held-out queries](references/implementation.md) with the same read budget. Charge construction and maintenance separately. Measure update accuracy, correct abstentions, unauthorized disclosures, latency and cost.
 
 Distinguish an empty result from an unavailable store. After correction or erasure, invalidate affected summaries, indexes and caches. Retry a delayed import, restart the reader and check both the changed record and an unrelated permitted one.
+
+<!-- Changed by Cheezer AI. -->

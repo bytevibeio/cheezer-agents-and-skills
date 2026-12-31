@@ -1,6 +1,6 @@
 ---
 name: legal-pages
-description: 'Privacy policy, terms, a cookie banner, consent at sign-up, a public front door: legal pages drafted from what the code does, held to it by a test, with the owner''s facts and sign-off.'
+description: "Drafts a privacy policy, terms, cookie banner and consent at sign-up from what the code of an app really collects and sends, with a test that keeps them true. Use when a website or app needs these pages before launch, or adds analytics, cookies, payments or a new provider and the text has to follow. Needs the code. Not for contracts or NDAs, and not legal advice."
 risk: safe
 license: MIT
 category: development

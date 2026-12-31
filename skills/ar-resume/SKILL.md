@@ -1,6 +1,6 @@
 ---
 name: "ar-resume"
-description: "Use for /ar-resume, or to continue a paused autoresearch experiment from its branch and results history."
+description: "Continues a paused autoresearch experiment: loads its branch, settings and results so far, shows what was kept or dropped and asks what to do next. Use when an autoresearch experiment, a loop that tries changes and measures them, was stopped and should go on, or for /ar-resume. Also to see its results. Not for new ones or other unfinished work."
 metadata:
   command: /ar-resume
 ---

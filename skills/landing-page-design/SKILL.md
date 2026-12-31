@@ -1,6 +1,6 @@
 ---
 name: landing-page-design
-description: "Plan and build conversion-focused landing pages with intake, proof-based copy, explicit page structure, and the ELAYA visual system."
+description: "Plans, builds and reviews conversion-focused landing pages around one offer, audience and primary action, with intake, proof-based copy, structure and fixed typography, spacing and tagline rules. Use when planning, building or reviewing a landing page for one offer, audience and primary action. Needs facts about the product and offer plus an existing project or agreed output format. Not for homepages or unrelated dashboards and components."
 risk: critical
 license: MIT
 ---

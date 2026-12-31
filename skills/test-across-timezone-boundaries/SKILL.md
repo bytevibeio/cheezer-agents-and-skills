@@ -1,6 +1,6 @@
 ---
 name: test-across-timezone-boundaries
-description: Use when a test suite runs in one timezone — run it in several, including a DST-transition day, so a local-time assumption fails in CI not production.
+description: "Finds date and time bugs by running the tests in several time zones and on the days when the clocks change, and adds those runs to CI. Use when dates are off by a day or an hour, tests pass in CI but fail on a laptop because of the time zone, or code handles bookings, billing or schedules across daylight saving. One date test too."
 ---
 
 # Test across timezone boundaries
@@ -54,3 +54,5 @@ env:
 for z in UTC America/New_York Asia/Kolkata; do TZ=$z pytest -q tests/test_billing.py -k timezone || echo "FAIL $z"; done
 ```
 Every zone passes, and a deliberately naive `datetime.now()` case fails in `America/New_York` = the matrix has teeth. Report: "suite green in 6 zones; DST-day cases 2026-03-08 / 2026-11-01 covered; CI matrix job added."
+
+<!-- Changed by Cheezer AI. -->

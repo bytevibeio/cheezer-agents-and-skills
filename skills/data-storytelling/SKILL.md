@@ -1,6 +1,6 @@
 ---
 name: data-storytelling
-description: "Turn verified analysis into audience-specific charts and explanations. Use when communicating findings and decisions based on measured data."
+description: "Turns finished numbers into a clear story for managers, investors or customers: the main message first, charts that fit, what it means and what to do next. Use when results need presenting: a quarterly review, a board or investor update, slides from a table, or a summary for people who do not work with data. Short ones too. Not for doing the analysis itself."
 ---
 
 # Data Storytelling

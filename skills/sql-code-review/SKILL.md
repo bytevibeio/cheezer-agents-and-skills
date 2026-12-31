@@ -1,6 +1,6 @@
 ---
 name: sql-code-review
-description: 'Universal SQL code review assistant that performs comprehensive security, maintainability, and code quality analysis across all SQL databases (MySQL, PostgreSQL, SQL Server, Oracle). Focuses on SQL injection prevention, access control, code standards, and anti-pattern detection. Complements SQL optimization prompt for complete development coverage.'
+description: "Reviews SQL code and reports injection risks, access control issues, performance problems, maintainability and anti-patterns for PostgreSQL, MySQL, SQL Server and Oracle. Use when you want SQL queries, schemas or database code checked for injection risks, access control issues, slow queries, indexing, naming, data types and anti-patterns."
 ---
 
 # SQL Code Review
@@ -299,3 +299,5 @@ WHERE order_date >= '2024-01-01'
 3. **[Code Quality]**: Improve naming conventions and documentation
 
 Focus on providing actionable, database-agnostic recommendations while highlighting platform-specific optimizations and best practices.
+
+<!-- Changed by Cheezer AI. -->

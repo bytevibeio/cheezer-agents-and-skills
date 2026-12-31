@@ -1,6 +1,6 @@
 ---
 name: javascript-and-typescript-testing
-description: "Design unit and integration tests for JS or TS code. Use with the repository's supported test runner, such as Jest or Vitest."
+description: "Writes unit, integration and React component tests for JavaScript and TypeScript, and sets up Jest or Vitest with mocks, test data and coverage. Use when adding tests to JavaScript or TypeScript code, setting up Jest or Vitest, mocking modules or network calls, or testing an API, a database layer or a React component. Most of the examples are written for Vitest."
 ---
 
 # JavaScript Testing Patterns

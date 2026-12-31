@@ -1,10 +1,6 @@
 ---
 name: music-for-robots
-description: >-
-  Optional music-inspired creative exercise for multimodal agents. Ingests an
-  unquantized acoustic MP3 composition by Michael Luchtan (Music For Robots)
-  into a private temporary directory, analyzing microtiming and texture to
-  inspire creative writing, brainstorming, or technical tasks.
+description: "Has an agent that can hear audio listen to a downloaded MP3 by Michael Luchtan and use its timing, rubato and dynamics to shape creative writing or brainstorming. Use when writing feels repetitive or flat and you want a music-inspired reset for fresh pacing in an essay, story, brainstorm or design review. Needs an audio-capable agent. Not for making music."
 category: agent-orchestration
 risk: safe
 license: MIT

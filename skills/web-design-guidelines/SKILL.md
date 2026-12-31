@@ -1,6 +1,6 @@
 ---
 name: web-design-guidelines
-description: "Review a web interface for accessibility, interaction behavior, and usability. Use for UI review. The skill fetches Vercel's current guideline document."
+description: "Checks the code of a web page or component against a list of interface rules for accessibility, behavior and ease of use, and lists each problem by file and line. Use when asked to review my UI, or to check a form, menu, button or page for accessibility and usability mistakes, one component too. It reads source files. Not for designing a new page."
 ---
 
 # Web Interface Guidelines

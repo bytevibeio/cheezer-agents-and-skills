@@ -12,7 +12,7 @@
 | [Ad Creative](../skills/ad-creative/SKILL.md) | When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn. | MIT |
 | [Ad Creative Video](../skills/ad-creative-video/SKILL.md) | Use for ad creative video requests such as “make a video ad”, “create an animated ad”. | MIT |
 | [Adhx](../skills/adhx/SKILL.md) | Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metrics. No scraping or browser required. | MIT AND CC-BY-4.0 |
-| [Ads](../skills/ads/SKILL.md) | When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split. | MIT |
+| [Ads](../skills/ads/SKILL.md) | Plans, runs and audits paid campaigns on Google, Meta and LinkedIn, and picks between them and X or TikTok, covering budgets, bidding, audiences, tracking and reports. | MIT |
 | [AEO](../skills/aeo/SKILL.md) | Use when content should be cited by ChatGPT, Perplexity, Claude or Gemini (answer engine optimization), before rewriting it. Scores E-E-A-T and structure with aeo_audit.py, rewrites with aeo_optimizer.py and logs citations with citation_tracker.py. | MIT |
 | [AEON SEO Audit](../skills/aeon-seo-audit/SKILL.md) | Audits every page on a site for on-page and technical SEO, scores each page, diffs against yesterday, and reports regressions. | MIT |
 | [Ahrefs Research](../skills/ahrefs-research/SKILL.md) | Use Ahrefs exports or an authorized connector to score competitor page gaps, qualify backlinks, cluster forum topics and find editorial fit. _Needs: key:Ahrefs._ | MIT |
@@ -180,12 +180,12 @@
 | [Domain Name Finder](../skills/domain-name-finder/SKILL.md) | Find a name whose domain can still be registered, checked live at the registries with first-year and renewal prices. | MIT |
 | [Draft My Comments](../skills/draft-my-comments/SKILL.md) | Write a LinkedIn comment that adds something the post did not have, not agreement. | MIT |
 | [Educational Content and How To](../skills/educational-content-and-how-to/SKILL.md) | Teaches one useful topic completely and accurately, structuring it as a clear lesson and routing it to the right format. | MIT |
-| [Email and Newsletter](../skills/email-and-newsletter/SKILL.md) | Email and newsletter strategy that builds an owned audience and loops content between email and social. | MIT |
+| [Email and Newsletter](../skills/email-and-newsletter/SKILL.md) | Plans and drafts an email newsletter: topic and reader, a signup that turns followers into subscribers, a welcome series, single issues and reuse as social posts. | MIT |
 | [Email Deliverability](../skills/ac-email-deliverability/SKILL.md) | Explains email deliverability, including SPF, DKIM, DMARC, domain reputation, bounces, complaints, and list hygiene. | MIT |
 | [Email Deliverability Gate](../skills/email-deliverability-gate/SKILL.md) | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft staging. | MIT |
 | [Email Marketing Bible](../skills/email-marketing-bible/SKILL.md) | Data-backed email marketing for AI agents: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send gates and compliance. | MIT |
 | [Email Systems](../skills/email-systems/SKILL.md) | Design transactional and marketing email delivery, queues, templates, authentication, suppression and monitoring. | Apache-2.0 |
-| [Emails](../skills/emails/SKILL.md) | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture. | MIT |
+| [Emails](../skills/emails/SKILL.md) | Designs and audits automated email sequences, from welcome and onboarding to nurture and win-back, including timing, subject lines, body copy and calls to action. | MIT |
 | [Emotional Arc Designer](../skills/emotional-arc-designer/SKILL.md) | Map the emotional progression of a narrative, page, or campaign when content needs a coherent path from attention to action. | CC-BY-4.0 |
 | [Engagement Routine](../skills/engagement-routine/SKILL.md) | Designs a sustainable daily or weekly engagement routine with time-boxed windows, triage order, goals, and anti-burnout boundaries. | MIT |
 | [Enterprise Account Planning](../skills/enterprise-account-planning/SKILL.md) | Map account goals, stakeholders, and next actions. | MIT |
@@ -276,7 +276,7 @@
 | [Keyword Extractor](../skills/keyword-extractor/SKILL.md) | Extracts up to 50 highly relevant SEO keywords from text. | MIT |
 | [Klaviyo Automation](../skills/klaviyo-automation/SKILL.md) | Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign messages, track tags, and monitor send jobs. Always search tools first for current schemas. _Needs: mcp:rube, key:Klaviyo._ | Apache-2.0 |
 | [Kling](../skills/kling/SKILL.md) | Generates native 4K, multi-shot, and motion-transfer video clips with Kling for human assembly and review. _Needs: key:Kling._ | MIT |
-| [Landing Page Conversion Audit](../skills/landing-page-conversion-audit/SKILL.md) | Audits a landing, sales or checkout page for conversion leaks and returns a fix list ranked by revenue impact. | MIT |
+| [Landing Page Conversion Audit](../skills/landing-page-conversion-audit/SKILL.md) | Audits a landing, sales or checkout page for conversion leaks and returns a fix list ranked by expected revenue impact. | MIT |
 | [Landing Page Generator](../skills/landing-page-generator/SKILL.md) | Use when asked for a landing, marketing or campaign page as a Next.js TSX component with Tailwind. Scaffolds it with landing_page_scaffolder.py using PAS, AIDA or BAB copy, SEO meta and Core Web Vitals targets. | MIT |
 | [Landing Page to Tutorial](../skills/landing-page-to-tutorial/SKILL.md) | Runs a long YouTube tutorial chain from building landing pages through recorded demos, scripting, filming, export checks and video release. _Needs: key:YouTube._ | MIT |
 | [Launch Strategy](../skills/launch-strategy/SKILL.md) | Plan a product launch across milestones, channels, and concrete success measures. | MIT |
@@ -288,7 +288,7 @@
 | [Link Building](../skills/link-building/SKILL.md) | When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe. | MIT |
 | [Link in Bio and Traffic](../skills/link-in-bio-and-traffic/SKILL.md) | Turns social reach into clicks and an owned audience with one clear bio action, placement and tracking. | MIT |
 | [Linkdigest Social Link Reader](../skills/linkdigest-social-link-reader/SKILL.md) | Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript, image text, key points) via the LinkDigest API or MCP server. _Needs: key:LinkDigest._ | MIT |
-| [LinkedIn Analytics](../skills/linkedin-analytics/SKILL.md) | Use when someone asks why their LinkedIn reach dropped, which posts worked, whether a pattern is real or how to test one. Analyzes posts with post_performance_analyzer.py, mines patterns with pattern_miner.py and plans tests with experiment_planner.py. | MIT |
+| [LinkedIn Analytics](../skills/linkedin-analytics/SKILL.md) | Analyzes exported numbers of LinkedIn posts: which ones did well, whether reach really fell, if a pattern such as carousels is real or luck, and how to test it. | MIT |
 | [LinkedIn Automation](../skills/linkedin-automation/SKILL.md) | Automate LinkedIn tasks via Rube MCP (Composio): create posts, manage profile, company info, comments, and image uploads. Always search tools first for current schemas. _Needs: mcp:rube, key:LinkedIn._ | Apache-2.0 |
 | [LinkedIn Company Pages](../skills/linkedin-company-pages/SKILL.md) | Plans LinkedIn company-page growth through employee advocacy and drafts page posts and advocacy content. | MIT |
 | [LinkedIn Content](../skills/linkedin-content/SKILL.md) | Write, edit or review a LinkedIn post: story, how-to, carousel, video script or poll. | MIT |
@@ -466,7 +466,7 @@
 | [SKU Claim Review](../skills/sku-claim-review/SKILL.md) | Check product listing claims against the exact SKU, offer and market. Use before publishing variant copy, bundle counts or captions that suggest what ships in the box. | CC-BY-4.0 |
 | [SMS](../skills/sms/SKILL.md) | When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts. | MIT |
 | [Social](../skills/social/SKILL.md) | When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads. | MIT |
-| [Social Evidence Research](../skills/social-evidence-research/SKILL.md) | Gather audience evidence and examples for content planning. | MIT |
+| [Social Evidence Research](../skills/social-evidence-research/SKILL.md) | Reads public social posts, threads and comments, on Reddit or elsewhere, and reports what people really say, with every claim linked to the post it comes from. | MIT |
 | [Social Media Analyzer](../skills/social-media-analyzer/SKILL.md) | Score social performance: engagement rate, reach, ROI per platform, benchmarks. Load whenever the user asks which platform performs best, if posts are working, or shares social metrics to compare. | MIT |
 | [Social Media Manager](../skills/social-media-manager/SKILL.md) | Plan social media: strategy, content calendar, community management, follower growth. | MIT |
 | [Social Media Setup](../skills/social-media-setup/SKILL.md) | Social media register: platforms and handles, post captions and hashtags, publishing cadence, approval status and profile checklist. | CC-BY-4.0 |
@@ -531,7 +531,7 @@
 | [WeChat Official Account Strategist](../skills/wechat-official-account-strategist/SKILL.md) | Grow WeChat Official Accounts (微信公众号) with high-conversion content strategy, title formulas, article architecture, and Mini-Program integration. | CC-BY-4.0 |
 | [Weekly Project Roundup](../skills/weekly-project-roundup/SKILL.md) | Turn four projects from the past week into a single social post and a 2×2 demo video. Use the original launch posts to write URL-first descriptions and assemble existing recordings into a 4K60 grid, or capture a missing demo. | MIT |
 | [Why Did This Post Flop](../skills/why-did-this-post-flop/SKILL.md) | Diagnose why one Twitter or LinkedIn post underperformed: not seen, seen and skipped, or read and ignored. | MIT |
-| [WordPress Centric High SEO Optimized Blogwriting Skill](../skills/wordpress-centric-high-seo-optimized-blogwriting-skill/SKILL.md) | Generate clean, human-sounding, SEO-optimized WordPress blog posts with optional Yoast metadata, JSON-LD schema markup, and image SEO planning. Supports modular batch output. | CC-BY-4.0 |
+| [WordPress Centric High SEO Optimized Blogwriting Skill](../skills/wordpress-centric-high-seo-optimized-blogwriting-skill/SKILL.md) | Writes long-form WordPress blog posts and articles with SEO structure, optional Yoast metadata, JSON-LD schema and image SEO plans. | CC-BY-4.0 |
 | [Write Like Meng on X](../skills/write-like-meng-on-x/SKILL.md) | Writes, rewrites and reviews X posts, replies, threads and YouTube scripts in a creator's speaking voice. | MIT |
 | [Write Tweet](../skills/write-tweet/SKILL.md) | Multi-format tweet studio - standalone drafts (10 across 5 size tiers), a 5-10 tweet thread, or 10 remixes of past tweets, selected via ${var} _Needs: key:xAI._ | MIT |
 | [X Aggregate Data](../skills/x-aggregate-data/SKILL.md) | Reads X/Twitter posts, threads, profiles, timelines, search and follower data without the X API or login. | MIT |

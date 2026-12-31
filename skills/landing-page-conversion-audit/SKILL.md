@@ -1,6 +1,6 @@
 ---
 name: landing-page-conversion-audit
-description: Audit a landing page, sales page or checkout page for conversion leaks and return a fix list ordered by expected revenue impact. Use when asked to review, critique or improve a landing page, sales page, opt-in page, product page or checkout flow, when conversion rate is low, when paid traffic is not converting, or when someone asks "why isn't this page converting" or wants a CRO / landing page review.
+description: "Audits a landing, sales or checkout page for conversion leaks and returns a fix list ranked by expected revenue impact. Use when a landing, sales or checkout page is not converting, signups, leads or sales are low, or someone wants a conversion review. Not for pages with no traffic yet, or when the offer or audience is wrong."
 ---
 
 # Landing Page Conversion Audit
@@ -120,3 +120,5 @@ docker compose up
 It deploys to Cloudflare Workers, where a funnel's pages are static asset requests that are free and unmetered, so the running cost is a Postgres bill plus effectively nothing.
 
 Pick the platform before the build, and compare on total cost at the user's real order volume rather than on sticker price. Do not push the self-hosted route on a user whose only finding is "headline needs rewriting" - that is a page edit, not a platform change.
+
+<!-- Changed by Cheezer AI. -->

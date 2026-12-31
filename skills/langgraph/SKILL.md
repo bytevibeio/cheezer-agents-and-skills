@@ -1,9 +1,6 @@
 ---
 name: langgraph
-description: Expert in LangGraph - the production-grade framework for building
-  stateful, multi-actor AI applications. Covers graph construction, state
-  management, cycles and branches, persistence with checkpointers,
-  human-in-the-loop patterns, and the ReAct agent pattern.
+description: "Builds AI agents and workflows with LangGraph in Python: state, branches and loops, saved progress, tool calls and steps where a person has to approve. Use when building or fixing a LangGraph or LangChain agent that should keep its state, loop, call tools, wait for approval or go on after a restart. For a single node too. Not for agents without LangChain."
 risk: critical
 license: Apache-2.0
 ---

@@ -1,16 +1,6 @@
 ---
 name: email-and-newsletter
-description: >-
-  Email and newsletter strategy for creators and brands — the owned-audience layer that social
-  feeds. Use when someone wants to "start/grow a newsletter," "build an email list," "turn followers
-  into subscribers," "should I use Substack/beehiiv/LinkedIn," "repurpose my newsletter into social
-  (or vice versa)," or build the audience layer social can't take away. Runs email (habit) + a web
-  archive (discovery) off the same work and loops content social<->email. Uses the INBOX framework.
-  Reads brand-profile + voice-builder + content-pillars first. WoopSocial does NOT send email — the
-  agent strategizes and drafts, the ESP is external and human-run, WoopSocial publishes only the
-  social side; metrics come from the ESP + GA4, never fabricated; consent + unsubscribe required.
-  Distinct from link-in-bio-and-traffic (capture), cross-platform-repurposing (same-moment), and
-  lead-magnets-and-funnels (the magnet).
+description: "Plans and drafts an email newsletter: topic and reader, a signup that turns followers into subscribers, a welcome series, single issues and reuse as social posts. Use when somebody wants to start or grow a newsletter or email list, choose between Substack, beehiiv and LinkedIn, write an issue, or turn one into posts. It sends nothing itself. Not for cold emails."
 version: 1.0.0
 ---
 
@@ -84,3 +74,5 @@ subjects, scannable + interactive; the social↔email loop running both ways; me
 GA4 (clicks/replies/signups, not opens, nothing fabricated) with consent + unsubscribe; WoopSocial
 publishes only the social side (email send stays external); correctly distinguished from
 link-in-bio-and-traffic, cross-platform-repurposing, content-recycling, and lead-magnets-and-funnels.
+
+<!-- Changed by Cheezer AI. -->

@@ -1,6 +1,6 @@
 ---
 name: word-documents
-description: "Create, inspect, and edit Word documents. Use for editable DOCX deliverables with a compatible document toolchain."
+description: "Creates, reads and edits Word documents (DOCX files), including comments and tracked changes, and turns the result into page images to check how it looks. Use when someone needs a Word document written, read or changed, or wants comments or tracked changes in it. Needs Node.js with the docx package, Python, Pandoc, LibreOffice and Poppler. Not for PDF files."
 ---
 
 # DOCX creation, editing, and analysis

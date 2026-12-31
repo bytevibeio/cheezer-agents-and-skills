@@ -1,6 +1,6 @@
 ---
 name: java-debugging
-description: 'Debug Java applications systematically: JDWP remote debugging, jdb, VS Code and IntelliJ attach, debugging Maven/Gradle tests, Spring Boot and Quarkus dev mode, containers, breakpoints/logpoints, and reading stack traces. Use when the user needs to find the cause of a Java bug, exception, wrong behavior, or failing test, or asks how to attach a debugger.'
+description: "Finds the cause of a Java bug from its stack trace, steps that repeat it and a debugger (jdb, IntelliJ, VS Code), also in Maven or Gradle tests and containers. Use when Java code throws an exception, such as a NullPointerException, gives a wrong result or fails a test, or to attach a debugger to a running app. Small bugs too. Not for memory, CPU or speed problems."
 ---
 
 # Java Debugging
@@ -124,3 +124,5 @@ If the Copilot CLI `lsp` tool is configured (see the `lsp-setup` skill), go-to-d
 - For runtime symptoms (CPU, memory, deadlocks, slow startup) use the `java-diagnostics` skill.
 
 Official tool docs (prefer them over this skill for the JDK in use; change `21` to your version): `jcmd` <https://docs.oracle.com/en/java/javase/21/docs/specs/man/jcmd.html>, JDK troubleshooting guide <https://docs.oracle.com/en/java/javase/21/troubleshoot/>.
+
+<!-- Changed by Cheezer AI. -->

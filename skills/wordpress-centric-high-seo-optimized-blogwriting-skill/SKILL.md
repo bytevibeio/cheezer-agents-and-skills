@@ -1,6 +1,6 @@
 ---
 name: wordpress-centric-high-seo-optimized-blogwriting-skill
-description: "Generate clean, human-sounding, SEO-optimized WordPress blog posts with optional Yoast metadata, JSON-LD schema markup, and image SEO planning. Supports modular batch output."
+description: "Writes long-form WordPress blog posts and articles with SEO structure, optional Yoast metadata, JSON-LD schema and image SEO plans. Use when someone needs a long blog post or article written for WordPress, with keyword-focused SEO sections, tables, FAQs, Yoast metadata, JSON-LD or image SEO. Not for short posts or general copywriting."
 category: content
 risk: safe
 tags: [writing, blog, seo, content, wordpress]

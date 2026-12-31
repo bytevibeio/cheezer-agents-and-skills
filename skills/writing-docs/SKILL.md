@@ -1,6 +1,6 @@
 ---
 name: writing-docs
-description: Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files in packages/docs, or writing documentation content.
+description: "Writes and edits pages of the Remotion documentation: MDX files, sidebar entry, type-checked code examples, demos and preview cards in the style of that project. Use when working on the docs in the Remotion repository: a new API page, a changed option, a code example or a docs build error, one paragraph too. Not for docs of other projects or for making videos."
 ---
 
 # Writing Remotion Documentation
@@ -114,3 +114,5 @@ bun run build-docs
 ```
 
 This validates MDX syntax, twoslash snippets, and broken links.
+
+<!-- Changed by Cheezer AI. -->

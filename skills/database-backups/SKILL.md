@@ -1,7 +1,6 @@
 ---
 name: database-backups
-description: Implement database backup strategies. Configure automated backups, retention,
-  and recovery testing. Use when designing backup and recovery procedures.
+description: "Sets up backups for PostgreSQL, MySQL and MongoDB: nightly dumps, copies to S3, how long to keep them, restoring data and a regular test that the restore works. Use when a database has no backup, a dump should run every night, data has to be restored, or somebody asks how to recover after a crash or a deleted table. One script too. Not for backups of files or servers."
 category: devops
 risk: critical
 license: MIT

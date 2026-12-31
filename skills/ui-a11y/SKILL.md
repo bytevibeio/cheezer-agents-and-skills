@@ -1,6 +1,6 @@
 ---
 name: ui-a11y
-description: Audit a component or page for accessibility issues and fix them
+description: "Finds and fixes accessibility problems in the code of a component or page: contrast, keyboard use, focus, labels, alt text, target size and ARIA (WCAG 2.2 AA). Use when a button, form, dialog or page should work with a keyboard or screen reader, or needs an a11y check, one component too. Made for projects on StyleSeed. Reads the code, it runs no live test."
 risk: critical
 license: MIT
 ---

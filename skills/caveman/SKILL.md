@@ -1,6 +1,6 @@
 ---
 name: caveman
-description: "Terse mode: drop filler, articles and pleasantries, keep technical accuracy, about 75% fewer tokens, and stay in it. Load whenever the user asks for fewer words, shorter answers, less tokens, caveman mode or /caveman."
+description: "Shortens every answer to a few blunt words without filler or politeness, keeps code and technical terms exact, and stays that way until told to stop. Use when somebody wants shorter answers, fewer words or tokens, no waffle, just the point, or types caveman or /caveman. For one short answer too. Not for summarizing a document."
 license: MIT
 metadata:
   derived_from: "https://github.com/mattpocock/skills/tree/main/skills/productivity/caveman"

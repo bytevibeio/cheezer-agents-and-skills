@@ -53768,13 +53768,13 @@
     {
       "slug": "ac-code-review",
       "name": "Code Review",
-      "description": "Covers preparing pull requests and reviewing them, from sizing and descriptions to review order and approval rules.",
+      "description": "Prepares and reviews pull requests: a clear description, a size people can review, a check of your own diff, stacked PRs, and comments that say what blocks the merge.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when opening a PR, writing its description, self-reviewing a diff, stacking PRs, or reviewing a PR.",
+      "whenToUse": "Use when opening a pull request, writing its description, splitting one that is too big, or reviewing a diff and deciding if it can be merged. Small PRs too. Not for commit messages or a pure security review.",
       "path": "skills/ac-code-review",
       "files": [
         "LICENSE",
@@ -56694,13 +56694,13 @@
     {
       "slug": "ac-prompt-engineer",
       "name": "Prompt Engineer",
-      "description": "Engineers prompts for LLMs and agents, covering instruction structure, model settings, grounding, injection resistance, and evaluation.",
+      "description": "Writes, fixes and tests prompts for AI models and agents: system prompts, examples, output format, temperature, answers from documents and safety against injection.",
       "category": "agent-building",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when tuning a prompt or agent instructions, improving format adherence, adding examples, or checking whether a prompt change helped.",
+      "whenToUse": "Use when a prompt gives wrong, uneven or badly formatted answers, refuses too much, is too long or costly, or you want proof that a change helped. For one line of a system prompt too. Not for model training.",
       "path": "skills/ac-prompt-engineer",
       "files": [
         "LICENSE",
@@ -59638,13 +59638,13 @@
     {
       "slug": "ads",
       "name": "Ads",
-      "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split.",
+      "description": "Plans, runs and audits paid campaigns on Google, Meta and LinkedIn, and picks between them and X or TikTok, covering budgets, bidding, audiences, tracking and reports.",
       "category": "marketing-growth",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the marketing task covers this channel or workflow. Start with the project's audience, goals, and data.",
+      "whenToUse": "Use when someone needs paid ads planned, run, fixed or audited, or asks if ads are worth the money or which channel or budget split to choose. Not for organic social or SEO.",
       "path": "skills/ads",
       "files": [
         "SKILL.md",
@@ -68843,7 +68843,7 @@
     {
       "slug": "apify-youtube-transcript-scraper",
       "name": "Apify YouTube Transcript Scraper",
-      "description": "Get YouTube captions, timestamped quotations, SRT/VTT and translated transcripts for videos, channels and playlists through the harshmaur/youtube-transcript-scraper Apify Actor.",
+      "description": "Gets YouTube transcripts, timestamped quotations, subtitle files and, when available, translated transcripts for videos, channels and playlists through the Apify platform.",
       "category": "data-ai",
       "tags": [],
       "needs": [
@@ -68851,7 +68851,7 @@
       ],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when you want to summarize public YouTube videos, find timestamped quotes, export captions, or gather transcripts from channels and playlists. Needs an Apify account and API key. Not for downloading video or audio, searching YouTube, or reading comments.",
       "path": "skills/apify-youtube-transcript-scraper",
       "files": [
         "SKILL.md",
@@ -69583,13 +69583,13 @@
     {
       "slug": "ar-resume",
       "name": "AR Resume",
-      "description": "Use for /ar-resume, or to continue a paused autoresearch experiment from its branch and results history.",
+      "description": "Continues a paused autoresearch experiment: loads its branch, settings and results so far, shows what was kept or dropped and asks what to do next.",
       "category": "research-analysis",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Add Autoresearch Agent too: this skill uses its files.",
+      "whenToUse": "Use when an autoresearch experiment, a loop that tries changes and measures them, was stopped and should go on, or for /ar-resume. Also to see its results. Not for new ones or other unfinished work. Add Autoresearch Agent too: this skill uses its files.",
       "path": "skills/ar-resume",
       "files": [
         "SKILL.md"
@@ -77125,7 +77125,7 @@
     {
       "slug": "backtest",
       "name": "Backtest",
-      "description": "Backtests rule-based trading strategies on Chord's stored candles for Hyperliquid perps, FX and metals.",
+      "description": "Reports return, drawdown, win rate and Sharpe against buy and hold for a supertrend, EMA cross, RSI or Donchian strategy, on Chord's stored Hyperliquid perp, FX and metals candles. Needs a free Chord API key.",
       "category": "crypto-trading",
       "tags": [],
       "needs": [
@@ -77133,7 +77133,7 @@
       ],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the user asks to backtest a strategy or indicator on a coin or currency, or to compare a rule with holding.",
+      "whenToUse": "Use when someone wants to backtest a supertrend, EMA cross, RSI or Donchian rule on a coin, currency, gold or silver, or compare it with holding. Not for other custom rules, stocks, live trading or trade advice.",
       "path": "skills/backtest",
       "files": [
         "LICENSE",
@@ -79835,13 +79835,13 @@
     {
       "slug": "bitcoin",
       "name": "Bitcoin",
-      "description": "Assist with Bitcoin transactions, wallets, Lightning, and security decisions.",
+      "description": "Diagnoses missing Bitcoin funds, stuck or costly transactions, Lightning payment failures and scam risks using wallet and mempool checks.",
       "category": "crypto-trading",
       "tags": [],
       "needs": [],
       "license": "MIT-0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when Bitcoin funds are missing, a transfer is stuck or too costly, a Lightning payment fails, or a wallet send looks risky or like a scam. Not for price predictions or investment advice.",
       "path": "skills/bitcoin",
       "files": [
         "SKILL.md",
@@ -82375,13 +82375,13 @@
     {
       "slug": "blog-anti-patterns",
       "name": "Blog Anti Patterns",
-      "description": "Checks software blog posts against common anti-patterns and gives fixes with before-and-after examples.",
+      "description": "Checks a blog post about software for what makes readers leave: a slow opening, unexplained terms, links in place of explanations, stiff language, and shows fixes.",
       "category": "writing-documentation",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when drafting, rewriting, reviewing or auditing a software blog post for common anti-patterns and needed work.",
+      "whenToUse": "Use when drafting, editing or reviewing a technical blog post or article, when it feels dull or hard to follow, or to decide which posts to rewrite first. Not for landing pages, SEO or product docs.",
       "path": "skills/blog-anti-patterns",
       "files": [
         "SKILL.md"
@@ -83920,13 +83920,13 @@
     {
       "slug": "brainstorming",
       "name": "Brainstorming",
-      "description": "Explore requirements, constraints, and design alternatives before drafting a specification.",
+      "description": "Talks an idea through before anything is built: asks one question at a time, shows two or three ways to do it with their pros and cons, then writes a short design.",
       "category": "engineering-workflows",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "New features or unclear requirements. Its workflow hands off to Writing Plans.",
+      "whenToUse": "Use when an idea for an app, feature or change is still vague, when somebody asks how to go about it, or before coding something with open choices, small ones too. Not when the request is already fully clear.",
       "path": "skills/brainstorming",
       "files": [
         "SKILL.md",
@@ -86746,13 +86746,13 @@
     {
       "slug": "business-growth-skills",
       "name": "Business Growth Skills",
-      "description": "Use when a growth request needs routing between customer-success-manager, sales-engineer, revenue-operations, contract-and-proposal-writer and support-ops.",
+      "description": "Picks the right skill for a question about customers or sales: account health and churn, RFP answers, sales forecast, proposals and contracts, or support staffing.",
       "category": "sales-customer-success",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Add Customer Success Manager too: this skill uses its files.",
+      "whenToUse": "Use when a request about keeping customers, winning deals or growing sales is broad or touches several of these, and it is unclear where to start. Not for one clear task or for financial projections. Add Customer Success Manager too: this skill uses its files.",
       "path": "skills/business-growth-skills",
       "files": [
         "SKILL.md"
@@ -88518,13 +88518,13 @@
     {
       "slug": "caveman",
       "name": "Caveman",
-      "description": "Terse mode: drop filler, articles and pleasantries, keep technical accuracy, about 75% fewer tokens, and stay in it. Load whenever the user asks for fewer words, shorter answers, less tokens, caveman mode or /caveman.",
+      "description": "Shortens every answer to a few blunt words without filler or politeness, keeps code and technical terms exact, and stays that way until told to stop.",
       "category": "agent-building",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "",
+      "whenToUse": "Use when somebody wants shorter answers, fewer words or tokens, no waffle, just the point, or types caveman or /caveman. For one short answer too. Not for summarizing a document.",
       "path": "skills/caveman",
       "files": [
         "SKILL.md",
@@ -90150,7 +90150,7 @@
     {
       "slug": "chartquery-mcp",
       "name": "Chartquery MCP",
-      "description": "Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (ZPL, TSC, EPL) as images through ChartQuery's MCP server.",
+      "description": "Renders charts, Mermaid and other diagrams, QR codes, barcodes and printer labels (ZPL, TSC, EPL) as images through a connected ChartQuery account.",
       "category": "design-ux",
       "tags": [],
       "needs": [
@@ -90158,7 +90158,7 @@
       ],
       "license": "CC-BY-4.0",
       "featured": false,
-      "whenToUse": "Use when the user chooses ChartQuery.",
+      "whenToUse": "Use when somebody names ChartQuery, or its tools are connected and a chart, QR code, barcode or label is wanted as an image. Needs an API key and uses credits. Not for posters or artwork.",
       "path": "skills/chartquery-mcp",
       "files": [
         "SKILL.md"
@@ -91537,13 +91537,13 @@
     {
       "slug": "citation-management",
       "name": "Citation Management",
-      "description": "Search academic databases, validate citation metadata, and generate formatted BibTeX entries.",
+      "description": "Finds papers in OpenAlex, PubMed and Google Scholar, turns a DOI, PMID or arXiv ID into BibTeX, and checks a reference list for wrong, missing or double entries.",
       "category": "research-analysis",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when you need to find papers, verify citation information, convert DOIs to BibTeX, or ensure reference accuracy.",
+      "whenToUse": "Use when a paper or thesis needs references: look up a source, make a .bib entry, check that citations are real and correct, or clean up a bibliography. One DOI is enough. Not for writing the literature review.",
       "path": "skills/citation-management",
       "files": [
         "SKILL.md",
@@ -94699,13 +94699,13 @@
     {
       "slug": "code-review",
       "name": "Code Review",
-      "description": "Review pull requests for repository fit, meaningful value, trustworthy provenance, differentiation, and maintainability in awesome-copilot.",
+      "description": "Reviews pull requests submitted to Awesome Copilot for repository fit, meaningful value, trustworthy provenance, differentiation, security and maintainability.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when reviewing any pull request in the Awesome Copilot repository, including one for an agent, skill, prompt, instruction, hook, workflow or plugin. Needs a pull request in that repository. Not for the plugin-specific admission assessment.",
       "path": "skills/code-review",
       "files": [
         "SKILL.md"
@@ -94761,13 +94761,13 @@
     {
       "slug": "code-review-excellence",
       "name": "Code Review Excellence",
-      "description": "Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing while maintaining team morale.",
+      "description": "Helps people review code well: clear and friendly comments, what blocks a merge and what does not, a review order, checklists, and what to do when the author disagrees.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when reviewing pull requests, establishing review standards, or mentoring developers.",
+      "whenToUse": "Use when writing or rewording review comments, setting review rules for a team, teaching a junior through a review, speeding up slow reviews, or giving a pull request a clear verdict.",
       "path": "skills/code-review-excellence",
       "files": [
         "SKILL.md",
@@ -94794,13 +94794,13 @@
     {
       "slug": "code-review-instructions",
       "name": "Code Review Instructions",
-      "description": "State baseline review criteria for code changes.",
+      "description": "Reviews a diff or pull request for bugs, security holes, missing tests, slow queries and poor structure, and marks each finding as critical, important or suggestion.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Scope to review tasks and defer to repository review rules.",
+      "whenToUse": "Use when asked to review code, check my changes, look over a pull request or say if it is safe to merge, small diffs too. Not for team review rules or for wording feedback to a colleague.",
       "path": "skills/code-review-instructions",
       "files": [
         "SKILL.md"
@@ -101259,13 +101259,13 @@
     {
       "slug": "create-a-readme",
       "name": "Create a README",
-      "description": "Explain project purpose, setup, usage, and support entry points.",
+      "description": "Writes a README for a repository after reading the whole project: what it is for, how to install, set up and use it, in short, clean GitHub Markdown.",
       "category": "writing-documentation",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when creating or refreshing a repository README.",
+      "whenToUse": "Use when a project has no README, or the one it has is empty, old or confusing and should be written anew, small projects too. Not for updating docs after a code change, or for license and contributing files.",
       "path": "skills/create-a-readme",
       "files": [
         "SKILL.md"
@@ -106498,13 +106498,13 @@
     {
       "slug": "cv-generator",
       "name": "CV Generator",
-      "description": "Generate professional, ATS-optimized CVs for FlowCV, Canva, Google Docs, or Word. Handles multi-source merging, JD targeting, seniority adaptation, and humanized rewriting. Outputs paste-ready text with an ATS flaw report and improvement suggestions.",
+      "description": "Produces a paste-ready CV that applicant tracking systems can read, formatted for FlowCV, Canva, Google Docs or Word, with a flaw report.",
       "category": "productivity-office",
       "tags": [],
       "needs": [],
       "license": "CC-BY-4.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when you want a CV built from LinkedIn, GitHub or a portfolio, an existing CV tailored to a job description, or a draft improved and prepared for FlowCV, Canva, Google Docs or Word. Not for inventing jobs, skills or numbers you do not have.",
       "path": "skills/cv-generator",
       "files": [
         "SKILL.md",
@@ -107378,13 +107378,13 @@
     {
       "slug": "data-storytelling",
       "name": "Data Storytelling",
-      "description": "Turn verified analysis into audience-specific charts and explanations.",
+      "description": "Turns finished numbers into a clear story for managers, investors or customers: the main message first, charts that fit, what it means and what to do next.",
       "category": "data-ai",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when communicating findings and decisions based on measured data.",
+      "whenToUse": "Use when results need presenting: a quarterly review, a board or investor update, slides from a table, or a summary for people who do not work with data. Short ones too. Not for doing the analysis itself.",
       "path": "skills/data-storytelling",
       "files": [
         "SKILL.md",
@@ -107457,7 +107457,7 @@
     {
       "slug": "database-backups",
       "name": "Database Backups",
-      "description": "Implement database backup strategies. Configure automated backups, retention, and recovery testing.",
+      "description": "Sets up backups for PostgreSQL, MySQL and MongoDB: nightly dumps, copies to S3, how long to keep them, restoring data and a regular test that the restore works.",
       "category": "cloud-operations",
       "tags": [],
       "needs": [
@@ -107466,7 +107466,7 @@
       ],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when designing backup and recovery procedures.",
+      "whenToUse": "Use when a database has no backup, a dump should run every night, data has to be restored, or somebody asks how to recover after a crash or a deleted table. One script too. Not for backups of files or servers.",
       "path": "skills/database-backups",
       "files": [
         "SKILL.md"
@@ -109661,13 +109661,13 @@
     {
       "slug": "deep-research-framework",
       "name": "Deep Research Framework",
-      "description": "Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements.",
+      "description": "Writes a research report with sources: sharpens the question, prefers primary sources, checks key facts in two independent places and says what stays uncertain.",
       "category": "research-analysis",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the user asks for a research report, topic investigation, or competitive analysis.",
+      "whenToUse": "Use when asked to research a topic, compare products, tools or competitors, look into a market or claim, or write a report with sources. Short reports too. Needs web access. Not for one quick fact.",
       "path": "skills/deep-research-framework",
       "files": [
         "SKILL.md"
@@ -115790,13 +115790,13 @@
     {
       "slug": "discord-bot-architect",
       "name": "Discord Bot Architect",
-      "description": "Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash commands, interactive components, rate limiting, and sharding.",
+      "description": "Builds production-ready Discord bots with slash commands, interactive components, gateway intents, rate limiting and sharding using Discord.js in JavaScript or Pycord in Python.",
       "category": "software-development",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when you need a production-ready Discord bot with slash commands, buttons or menus, gateway intents, rate limiting or sharding, written in JavaScript with Discord.js or Python with Pycord.",
       "path": "skills/discord-bot-architect",
       "files": [
         "LICENSE",
@@ -118105,13 +118105,13 @@
     {
       "slug": "documentation-and-adrs",
       "name": "Documentation and ADRs",
-      "description": "Records decisions and documentation.",
+      "description": "Writes down why a technical decision was made, as an architecture decision record (ADR) with the options that were rejected, and documents APIs and tricky code.",
       "category": "writing-documentation",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.",
+      "whenToUse": "Use when a database, framework or design was chosen and the reasons should be kept, an old decision changes, or a public API or known trap needs explaining. Short notes too. Not for release notes.",
       "path": "skills/documentation-and-adrs",
       "files": [
         "SKILL.md"
@@ -118199,13 +118199,13 @@
     {
       "slug": "documentation-update-instructions",
       "name": "Documentation Update Instructions",
-      "description": "Keep interface and setup documentation aligned with code changes.",
+      "description": "Updates the README, API docs, setup guide, config examples and changelog after a code change, so that they describe what the code does now.",
       "category": "writing-documentation",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when a change affects documented behavior.",
+      "whenToUse": "Use when an endpoint, option, environment variable, command or install step was added, renamed or removed, or the docs are out of date. For one changed line too. Not for writing a new README from nothing.",
       "path": "skills/documentation-update-instructions",
       "files": [
         "SKILL.md"
@@ -119144,13 +119144,13 @@
     {
       "slug": "draft-nda",
       "name": "Draft NDA",
-      "description": "Draft a detailed Non-Disclosure Agreement between two parties covering information types, jurisdiction, and clauses needing legal review.",
+      "description": "Writes a plain-language Non-Disclosure Agreement with a summary, full draft and customization notes, flagging clauses that need legal review.",
       "category": "finance-business",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when creating confidentiality agreements or preparing an NDA for a partnership.",
+      "whenToUse": "Use when someone needs a confidentiality agreement, secrecy pact or NDA drafted for a business deal, partnership or merger. Not for legal advice.",
       "path": "skills/draft-nda",
       "files": [
         "SKILL.md"
@@ -121703,13 +121703,13 @@
     {
       "slug": "email-and-newsletter",
       "name": "Email and Newsletter",
-      "description": "Email and newsletter strategy that builds an owned audience and loops content between email and social.",
+      "description": "Plans and drafts an email newsletter: topic and reader, a signup that turns followers into subscribers, a welcome series, single issues and reuse as social posts.",
       "category": "marketing-growth",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when someone wants to start or grow a newsletter, build an email list, or loop content with social.",
+      "whenToUse": "Use when somebody wants to start or grow a newsletter or email list, choose between Substack, beehiiv and LinkedIn, write an issue, or turn one into posts. It sends nothing itself. Not for cold emails.",
       "path": "skills/email-and-newsletter",
       "files": [
         "SKILL.md",
@@ -121868,13 +121868,13 @@
     {
       "slug": "emails",
       "name": "Emails",
-      "description": "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture.",
+      "description": "Designs and audits automated email sequences, from welcome and onboarding to nurture and win-back, including timing, subject lines, body copy and calls to action.",
       "category": "marketing-growth",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "Use when the marketing task covers this channel or workflow. Start with the project's audience, goals, and data.",
+      "whenToUse": "Use when you need a welcome, onboarding, nurture, re-engagement, post-purchase or sales email sequence, or want to audit lifecycle emails, decide what to send and when, or improve an email's subject line, copy, personalization or call to action.",
       "path": "skills/emails",
       "files": [
         "SKILL.md",
@@ -124968,13 +124968,13 @@
     {
       "slug": "exploratory-data-analysis",
       "name": "Exploratory Data Analysis",
-      "description": "Performs bounded local exploratory analysis of scientific data files with missingness, leakage and outlier checks.",
+      "description": "Takes a first look at a data file before modeling: missing values, outliers, odd distributions and leaks between training and test data, with a short report.",
       "category": "data-ai",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when inspecting authorized local scientific data before modeling or confirmatory inference.",
+      "whenToUse": "Use when asked what is in a dataset, or if it is clean enough to use, for lab, study or sequence data in local CSV, TSV, JSON, NumPy, HDF5 or FASTA files, small ones too. Not for Excel or for proving an effect.",
       "path": "skills/exploratory-data-analysis",
       "files": [
         "SKILL.md",
@@ -127948,7 +127948,7 @@
     {
       "slug": "finance-calendar",
       "name": "Finance Calendar",
-      "description": "Economic calendar skill that fetches real-time financial events from Forex Factory (traditional finance) and Coindar (crypto). Automatically pushes daily briefings to Feishu and Telegram at 08:00 and 20:00 Beijing time. Integrates with ai-daily-briefing for morning reminders.",
+      "description": "Creates daily financial and crypto event briefings from Forex Factory and Coindar (API key needed), with Chinese labels and Beijing times, sent to Feishu and Telegram.",
       "category": "finance-business",
       "tags": [],
       "needs": [
@@ -127958,7 +127958,7 @@
       ],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when someone asks what economic or crypto events are ahead, wants a daily economic calendar briefing, or types 经济日历, 财经日历, FOMC, CPI 数据 or 非农. Covers rates, jobs, GDP and Bitcoin halvings.",
       "path": "skills/finance-calendar",
       "files": [
         ".env.example",
@@ -127986,7 +127986,7 @@
     {
       "slug": "finance-district-mcp",
       "name": "Finance District MCP",
-      "description": "Operates a non-custodial multichain agent wallet to check balances, swap or move funds, and make paid API calls.",
+      "description": "Checks balances, prices and stablecoin yields in a connected Finance District wallet, then swaps or sends funds and pays for x402 API calls when asked.",
       "category": "crypto-trading",
       "tags": [],
       "needs": [
@@ -127994,7 +127994,7 @@
       ],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the user wants to check wallet balances, prices, DeFi yields, swap or move funds, or pay x402 APIs.",
+      "whenToUse": "Use when someone wants their Finance District wallet checked, coins swapped or sent, stablecoin yields compared, or an x402 API call paid for. Needs that wallet connected through its MCP server; not for other wallets.",
       "path": "skills/finance-district-mcp",
       "files": [
         "SKILL.md"
@@ -128270,7 +128270,7 @@
     {
       "slug": "finetune-llm",
       "name": "Finetune LLM",
-      "description": "Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke test, train instrumented, verify with a neutral evaluator.",
+      "description": "Produces a fine-tuned LLM adapter that fits the measured GPU memory, with held-out loss and provenance, using LoRA, QLoRA, Unsloth, TRL, Soup or MLX.",
       "category": "data-ai",
       "tags": [],
       "needs": [
@@ -128278,7 +128278,7 @@
       ],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use for fine-tuning, LoRA or QLoRA training of a model on your own data, fitting one to a given GPU, or fixing out-of-memory crashes, flat loss or a run that ended too fast. Not for serving a model.",
       "path": "skills/finetune-llm",
       "files": [
         "LICENSE",
@@ -128604,13 +128604,13 @@
     {
       "slug": "fitness-analyzer",
       "name": "Fitness Analyzer",
-      "description": "Analyzes exercise data, identifies workout patterns, tracks fitness progress, and gives personalized training advice.",
+      "description": "Analyzes workout logs from running, strength or other training: trends, progress, habits and links to weight, blood pressure or sleep, with general training tips.",
       "category": "productivity-office",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when analyzing exercise records, training intensity, habits, or fitness progress.",
+      "whenToUse": "Use when somebody shares their runs, gym sessions or training diary and asks if they are getting better, if they train often or hard enough, or what to change. A few weeks are enough. Not for injuries or medical advice.",
       "path": "skills/fitness-analyzer",
       "files": [
         "LICENSE",
@@ -131408,13 +131408,13 @@
     {
       "slug": "game-ai",
       "name": "Game AI",
-      "description": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding.",
+      "description": "Designs how enemies and other characters in a game see, decide and move: patrol, chase and attack states, sight and hearing, A* paths and steering, in any engine.",
       "category": "games-3d",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when enemies or NPCs get stuck, flip between states, see through walls or react too fast, or a guard or chasing monster is to be built. Simple enemies too. Not for chatbots or NavMesh setup in Unity.",
       "path": "skills/game-ai",
       "files": [
         "LICENSE",
@@ -131663,13 +131663,13 @@
     {
       "slug": "game-engine",
       "name": "Game Engine",
-      "description": "Builds web-based games and game engines using HTML5 Canvas, WebGL and JavaScript.",
+      "description": "Builds web-based 2D and 3D games and game engines with JavaScript, HTML5 Canvas, WebGL, and frameworks including Phaser, Three.js, Babylon.js, and A-Frame.",
       "category": "games-3d",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "Use when creating games or game engines, implementing physics, collision, game loops, sprites, controls or 2D/3D rendering.",
+      "whenToUse": "Use when making a web game or game engine, or adding game loops, physics, collision, sprites, tilemaps, controls, audio, multiplayer, 2D or 3D rendering to one. Needs a modern browser with Canvas or WebGL support.",
       "path": "skills/game-engine",
       "files": [
         "SKILL.md",
@@ -135599,13 +135599,13 @@
     {
       "slug": "git-advanced-workflows",
       "name": "Git Advanced Workflows",
-      "description": "Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean history and recover from any situation.",
+      "description": "Repairs and tidies Git history: brings back lost commits and branches, undoes mistakes, squashes, rebases, cherry-picks and finds the commit that broke something.",
       "category": "engineering-workflows",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when managing complex Git histories, collaborating on feature branches, or troubleshooting repository issues.",
+      "whenToUse": "Use when a commit or branch is gone, a rebase or merge went wrong, commits should be combined or moved to another branch, or two branches are needed side by side. One command too. Not for a normal commit.",
       "path": "skills/git-advanced-workflows",
       "files": [
         "SKILL.md",
@@ -135647,13 +135647,13 @@
     {
       "slug": "git-commit",
       "name": "Git Commit",
-      "description": "Examines the diff, stages related files, writes a Conventional Commits message, and runs git commit.",
+      "description": "Makes a Git commit in Conventional Commits format from the diff, staging the right files; merges, cherry-picks and reverts keep the message Git prepared.",
       "category": "engineering-workflows",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the user wants to make a Git commit, split changes into commits, or asks for a conventional commit.",
+      "whenToUse": "Use when someone wants to save changes as a Git commit, split work into commits, or finish a merge, cherry-pick or revert with a commit. Not for writing only a commit message, pushing or editing history.",
       "path": "skills/git-commit",
       "files": [
         "SKILL.md"
@@ -135985,7 +135985,7 @@
     {
       "slug": "github",
       "name": "GitHub",
-      "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.",
+      "description": "Checks pull request CI status, lists and views workflow runs, shows failed step logs, and queries issues, pull requests and other GitHub data with the gh CLI, including JSON output filtered by jq.",
       "category": "engineering-workflows",
       "tags": [],
       "needs": [
@@ -135993,7 +135993,7 @@
       ],
       "license": "AGPL-3.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when you need to see if a pull request's checks passed, find why a GitHub workflow run failed, list issues, or get structured GitHub data with gh and filter it with jq.",
       "path": "skills/github",
       "files": [
         "SKILL.md"
@@ -138511,7 +138511,7 @@
     {
       "slug": "godot-2d-movement",
       "name": "Godot 2D Movement",
-      "description": "Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test.",
+      "description": "Builds 2D character movement in Godot 4.7 with GDScript: platformer run and jump, top-down eight-way motion, slopes, one-way platforms and a headless landing test.",
       "category": "games-3d",
       "tags": [],
       "needs": [
@@ -138519,7 +138519,7 @@
       ],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when a 2D character won't move, falls through the floor or never stands on it, or for platformer run and jump or top-down eight-way motion. Not for jump feel, RigidBody2D, raycasts, 3D or tilemaps.",
       "path": "skills/godot-2d-movement",
       "files": [
         "LICENSE",
@@ -138532,7 +138532,7 @@
     {
       "slug": "godot-3d-essentials",
       "name": "Godot 3D Essentials",
-      "description": "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check.",
+      "description": "Sets up a 3D scene in Godot 4: camera, lights, sky and fog, materials, GridMap levels and rotations, and checks from the command line that things can be seen.",
       "category": "games-3d",
       "tags": [],
       "needs": [
@@ -138540,7 +138540,7 @@
       ],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when a Godot 3D scene is black, too bright or washed out, a mesh does not show, an object turns on the wrong axis, or a new 3D level needs camera and light. Not for 2D, shaders, physics or other engines.",
       "path": "skills/godot-3d-essentials",
       "files": [
         "LICENSE",
@@ -140889,13 +140889,13 @@
     {
       "slug": "grpc-golang",
       "name": "gRPC Golang",
-      "description": "Build production-ready gRPC services in Go with mTLS, streaming, and observability.",
+      "description": "Builds gRPC services in Go with Protobuf contracts, Buf linting, mTLS, streaming and OpenTelemetry tracing, metrics and logging.",
       "category": "language-framework",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when designing Protobuf contracts with Buf or implementing secure service-to-service transport.",
+      "whenToUse": "Use when building or changing a Go gRPC service, or for its Protobuf contracts, streaming, mTLS or tracing. Not for REST-only APIs, service mesh routing, or legacy .proto files that must change without a new version.",
       "path": "skills/grpc-golang",
       "files": [
         "LICENSE",
@@ -143385,13 +143385,13 @@
     {
       "slug": "honest-landing-pages",
       "name": "Honest Landing Pages",
-      "description": "Build landing, home and pricing pages that look like a real product instead of AI output: honest copy, one design system, checked on phone and desktop.",
+      "description": "Builds landing, home, pricing and waitlist pages with honest copy, one design system, and a phone-and-desktop check in HTML, React, Next.js, Astro, Vue, Svelte or Tailwind.",
       "category": "design-ux",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "",
+      "whenToUse": "Use when you need a landing, home, pricing, feature, about or waitlist page, or when a marketing page looks generic or AI-generated and needs to say something specific, in HTML, React, Next.js, Astro, Vue, Svelte or Tailwind. Not for deploying or publishing.",
       "path": "skills/honest-landing-pages",
       "files": [
         "LICENSE",
@@ -146139,7 +146139,7 @@
     {
       "slug": "hyperliquid",
       "name": "Hyperliquid",
-      "description": "Reads live Hyperliquid mainnet market data and wallet positions through the ChainGPT plugin.",
+      "description": "Returns live Hyperliquid prices, order books, funding rates, wallet positions, margin and fills through the ChainGPT plugin; read-only in version 1.6, so no orders.",
       "category": "crypto-trading",
       "tags": [],
       "needs": [
@@ -146148,7 +146148,7 @@
       ],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when monitoring perpetual positions, scanning markets, auditing accounts, or analyzing funding rates on Hyperliquid.",
+      "whenToUse": "Use when checking open Hyperliquid positions, prices, buy and sell offers or funding rates. Not for placing or cancelling orders, swaps, lending, staking or data outside Hyperliquid.",
       "path": "skills/hyperliquid",
       "files": [
         "LICENSE",
@@ -148282,13 +148282,13 @@
     {
       "slug": "image-annotations",
       "name": "Image Annotations",
-      "description": "Annotate screenshots, diagrams, and images with callout rectangles, arrows, labels, and color-coded highlights using PIL. Includes rules for animated GIF annotations with timing and pacing.",
+      "description": "Draws boxes, arrows, labels and highlights on a screenshot, diagram or other image with Python, also on the frames of a GIF, so that people see where to look.",
       "category": "design-ux",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when a picture needs marking up: point to a button, frame a bug, label parts of a diagram, or show before and after in a pull request. One arrow too. Not for changing the interface itself or making new pictures.",
       "path": "skills/image-annotations",
       "files": [
         "SKILL.md"
@@ -150441,13 +150441,13 @@
     {
       "slug": "internal-communications",
       "name": "Internal Communications",
-      "description": "Draft status updates, internal notices, and stakeholder briefs.",
+      "description": "Writes messages for people inside a company: weekly updates on progress, plans and problems (3P), staff newsletters, FAQ answers, project and incident reports.",
       "category": "software-development",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "Use for internal audiences and confirm context and factual claims.",
+      "whenToUse": "Use when a team, the leadership or the whole staff needs to be told something: a status update, a change in the company, a summary of an outage. A few lines too. Not for customers, marketing or social media.",
       "path": "skills/internal-communications",
       "files": [
         "SKILL.md",
@@ -152081,13 +152081,13 @@
     {
       "slug": "java-debugging",
       "name": "Java Debugging",
-      "description": "Debug Java applications systematically using JDWP remote debugging, jdb, debugger attachment, and stack traces to find the root cause.",
+      "description": "Finds the cause of a Java bug from its stack trace, steps that repeat it and a debugger (jdb, IntelliJ, VS Code), also in Maven or Gradle tests and containers.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the user needs to find the cause of a Java bug, exception, wrong behavior, or failing test, or asks how to attach a debugger.",
+      "whenToUse": "Use when Java code throws an exception, such as a NullPointerException, gives a wrong result or fails a test, or to attach a debugger to a running app. Small bugs too. Not for memory, CPU or speed problems.",
       "path": "skills/java-debugging",
       "files": [
         "SKILL.md",
@@ -152097,7 +152097,7 @@
     {
       "slug": "java-development",
       "name": "Java Development",
-      "description": "Apply Java project conventions and implementation practices.",
+      "description": "Writes and changes plain Java code so that it fits the project: its Java version, Maven or Gradle build, dependencies, style and tests, then runs the build.",
       "category": "language-framework",
       "tags": [
         "Java",
@@ -152106,7 +152106,7 @@
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use with the project’s Java version and build tool.",
+      "whenToUse": "Use for any change to Java code, small ones too: a new class or method, a small fix, a version conflict, a failing Maven or Gradle build, a jar. Not for questions about Spring Boot or Quarkus itself.",
       "path": "skills/java-development",
       "files": [
         "SKILL.md",
@@ -152339,7 +152339,7 @@
     {
       "slug": "javascript-and-typescript-testing",
       "name": "JavaScript and TypeScript Testing",
-      "description": "Design unit and integration tests for JS or TS code.",
+      "description": "Writes unit, integration and React component tests for JavaScript and TypeScript, and sets up Jest or Vitest with mocks, test data and coverage.",
       "category": "qa-review",
       "tags": [
         "JavaScript",
@@ -152348,7 +152348,7 @@
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use with the repository's supported test runner, such as Jest or Vitest.",
+      "whenToUse": "Use when adding tests to JavaScript or TypeScript code, setting up Jest or Vitest, mocking modules or network calls, or testing an API, a database layer or a React component. Most of the examples are written for Vitest.",
       "path": "skills/javascript-and-typescript-testing",
       "files": [
         "SKILL.md",
@@ -152358,13 +152358,13 @@
     {
       "slug": "javascript-animation",
       "name": "JavaScript Animation",
-      "description": "Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation with no image assets”.",
+      "description": "Makes a short animated film whose frames are all drawn by JavaScript on a canvas, with no image files or libraries, as one HTML file and an MP4 video.",
       "category": "design-ux",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when somebody wants an animated story, explainer or hand-drawn looking clip made purely in code, or an animated picture book of their photos. Not for AI or filmed video, charts from data, 3D or website effects.",
       "path": "skills/javascript-animation",
       "files": [
         "LICENSE",
@@ -156119,13 +156119,13 @@
     {
       "slug": "kubernetes-crd-storage-version-audit",
       "name": "Kubernetes CRD Storage Version Audit",
-      "description": "Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.storedVersions, served flags, conversion webhooks, and safe migration steps.",
+      "description": "Audits a saved v1 Kubernetes CustomResourceDefinition YAML and a proposed replacement for safe storage-version changes, read-only with Python 3.10+ and no cluster access.",
       "category": "cloud-operations",
       "tags": [],
       "needs": [],
       "license": "CC-BY-4.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when deciding whether it is safe to remove an old Kubernetes CRD API version, switch which version stores data, or change the conversion webhook, given the saved and the proposed YAML. Not for changing the live cluster.",
       "path": "skills/kubernetes-crd-storage-version-audit",
       "files": [
         "SKILL.md",
@@ -156795,13 +156795,13 @@
     {
       "slug": "landing-page-conversion-audit",
       "name": "Landing Page Conversion Audit",
-      "description": "Audits a landing, sales or checkout page for conversion leaks and returns a fix list ranked by revenue impact.",
+      "description": "Audits a landing, sales or checkout page for conversion leaks and returns a fix list ranked by expected revenue impact.",
       "category": "marketing-growth",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when a landing page, sales page or checkout flow is not converting or needs a conversion review.",
+      "whenToUse": "Use when a landing, sales or checkout page is not converting, signups, leads or sales are low, or someone wants a conversion review. Not for pages with no traffic yet, or when the offer or audience is wrong.",
       "path": "skills/landing-page-conversion-audit",
       "files": [
         "SKILL.md"
@@ -156810,13 +156810,13 @@
     {
       "slug": "landing-page-design",
       "name": "Landing Page Design",
-      "description": "Plan and build conversion-focused landing pages with intake, proof-based copy, explicit page structure, and the ELAYA visual system.",
+      "description": "Plans, builds and reviews conversion-focused landing pages around one offer, audience and primary action, with intake, proof-based copy, structure and fixed typography, spacing and tagline rules.",
       "category": "design-ux",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when planning, building or reviewing a landing page for one offer, audience and primary action. Needs facts about the product and offer plus an existing project or agreed output format. Not for homepages or unrelated dashboards and components.",
       "path": "skills/landing-page-design",
       "files": [
         "LICENSE",
@@ -156960,13 +156960,13 @@
     {
       "slug": "langgraph",
       "name": "LangGraph",
-      "description": "Expert in LangGraph - the production-grade framework for building stateful, multi-actor AI applications. Covers graph construction, state management, cycles and branches, persistence with checkpointers, human-in-the-loop patterns, and the ReAct agent pattern.",
+      "description": "Builds AI agents and workflows with LangGraph in Python: state, branches and loops, saved progress, tool calls and steps where a person has to approve.",
       "category": "agent-building",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when building or fixing a LangGraph or LangChain agent that should keep its state, loop, call tools, wait for approval or go on after a restart. For a single node too. Not for agents without LangChain.",
       "path": "skills/langgraph",
       "files": [
         "LICENSE",
@@ -157014,13 +157014,13 @@
     {
       "slug": "laravel-development-workflow",
       "name": "Laravel Development Workflow",
-      "description": "Build and fix existing Laravel applications through root-cause diagnosis, repository-native implementation, regression coverage, and risk-based verification.",
+      "description": "Builds features and fixes bugs in an existing Laravel app: reads its routes, models and tests, finds the real cause, keeps to the style of the code and adds a test.",
       "category": "language-framework",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use for any change to a Laravel project, small ones too: a validation rule, an Eloquent query, a policy, a queue job, a migration or a failing Pest or PHPUnit test. Not for starting a new app or deploying one.",
       "path": "skills/laravel-development-workflow",
       "files": [
         "SKILL.md"
@@ -158256,13 +158256,13 @@
     {
       "slug": "learning-career-development",
       "name": "Learning Career Development",
-      "description": "Training register: course, provider, delivery method, department, employee, duration, progress percentage, score, mandatory flag, certificate earned and skills gained.",
+      "description": "Creates a tracker for staff training: who takes which course, progress, score, certificate, mandatory or not, as CSV, SQL table, JSON Schema or Notion layout.",
       "category": "finance-business",
       "tags": [],
       "needs": [],
       "license": "CC-BY-4.0",
       "featured": false,
-      "whenToUse": "Use for learning records.",
+      "whenToUse": "Use when a company loses track of employee courses or certificates, or wants a training register, a sheet for it or a small learning (LMS) database. Builds empty templates. Not for career advice or lessons.",
       "path": "skills/learning-career-development",
       "files": [
         "SKILL.md"
@@ -158271,13 +158271,13 @@
     {
       "slug": "learning-opportunities",
       "name": "Learning Opportunities",
-      "description": "Offers short, optional learning exercises during AI-assisted coding sessions to counter passive consumption of generated code.",
+      "description": "Offers short, optional 10-15 minute learning exercises during AI-assisted coding sessions to counter passive consumption of generated code.",
       "category": "engineering-workflows",
       "tags": [],
       "needs": [],
       "license": "CC-BY-4.0",
       "featured": false,
-      "whenToUse": "Use when completing features, making design decisions, or when the user asks to understand code better.",
+      "whenToUse": "Use after an AI-assisted session adds new files or modules, changes a database schema, makes an architecture decision or uses an unfamiliar pattern, or when the user asks why. Not for quick fixes or pure debugging.",
       "path": "skills/learning-opportunities",
       "files": [
         "SKILL.md",
@@ -158388,13 +158388,13 @@
     {
       "slug": "legal-pages",
       "name": "Legal Pages",
-      "description": "Privacy policy, terms, a cookie banner, consent at sign-up, a public front door: legal pages drafted from what the code does, held to it by a test, with the owner's facts and sign-off.",
+      "description": "Drafts a privacy policy, terms, cookie banner and consent at sign-up from what the code of an app really collects and sends, with a test that keeps them true.",
       "category": "security-privacy",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when a website or app needs these pages before launch, or adds analytics, cookies, payments or a new provider and the text has to follow. Needs the code. Not for contracts or NDAs, and not legal advice.",
       "path": "skills/legal-pages",
       "files": [
         "LICENSE",
@@ -159128,13 +159128,13 @@
     {
       "slug": "linkedin-analytics",
       "name": "LinkedIn Analytics",
-      "description": "Use when someone asks why their LinkedIn reach dropped, which posts worked, whether a pattern is real or how to test one. Analyzes posts with post_performance_analyzer.py, mines patterns with pattern_miner.py and plans tests with experiment_planner.py.",
+      "description": "Analyzes exported numbers of LinkedIn posts: which ones did well, whether reach really fell, if a pattern such as carousels is real or luck, and how to test it.",
       "category": "marketing-growth",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when somebody asks why their LinkedIn reach, views or engagement dropped, which posts or formats work, or how long to test an idea. For a small export too. Needs their own data. Not for writing posts.",
       "path": "skills/linkedin-analytics",
       "files": [
         "SKILL.md",
@@ -161117,13 +161117,13 @@
     {
       "slug": "logo-animation",
       "name": "Logo Animation",
-      "description": "Use for logo animation requests such as “animate our logo”, “make a logo intro/stinger”.",
+      "description": "Animates an existing logo: it draws itself, builds up piece by piece or morphs, for a website, video intro, app start screen or loader, and ends on the still logo.",
       "category": "design-ux",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when a logo should move or appear: an intro or outro, a splash screen, a loading loop, a reveal at the top of a page. A simple SVG effect too. Not for designing a new logo or animating other parts of a page.",
       "path": "skills/logo-animation",
       "files": [
         "LICENSE",
@@ -166318,13 +166318,13 @@
     {
       "slug": "meeting-analyzer",
       "name": "Meeting Analyzer",
-      "description": "Use when the user shares meeting transcripts (.vtt, .srt, .txt, Otter, Granola, Zoom) or asks how they come across in meetings. Measures speaking ratio, filler words and avoidance patterns and gives coaching.",
+      "description": "Turns meeting transcripts into a feedback report on speaking time, filler words, directness and facilitation for English speech, from VTT, SRT, TXT, DOCX or JSON.",
       "category": "productivity-office",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when someone asks how they came across in a meeting, whether they talk too much or interrupt, or wants feedback on filler words and directness. Not for live meeting notes.",
       "path": "skills/meeting-analyzer",
       "files": [
         "SKILL.md"
@@ -166648,13 +166648,13 @@
     {
       "slug": "memory-systems",
       "name": "Memory Systems",
-      "description": "Design and test cross-session memory for changing preferences, entities and relationships. Choose a retrieval method, handle late corrections and verify what survives deletion.",
+      "description": "Designs and tests the memory of an AI app that remembers users over many sessions: changing preferences, corrections, equal names, how to look things up and delete them.",
       "category": "agent-building",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when a chatbot or agent recalls old or wrong facts, mixes up two users, forgets a correction, or needs long-term memory. Not for notes that a coding agent keeps about a project.",
       "path": "skills/memory-systems",
       "files": [
         "SKILL.md",
@@ -172617,13 +172617,13 @@
     {
       "slug": "music-for-robots",
       "name": "Music for Robots",
-      "description": "Optional music-inspired creative exercise for multimodal agents. Ingests an unquantized acoustic MP3 composition by Michael Luchtan (Music For Robots) into a private temporary directory, analyzing microtiming and texture to inspire creative writing, brainstorming, or technical tasks.",
+      "description": "Has an agent that can hear audio listen to a downloaded MP3 by Michael Luchtan and use its timing, rubato and dynamics to shape creative writing or brainstorming.",
       "category": "productivity-office",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when writing feels repetitive or flat and you want a music-inspired reset for fresh pacing in an essay, story, brainstorm or design review. Needs an audio-capable agent. Not for making music.",
       "path": "skills/music-for-robots",
       "files": [
         "LICENSE",
@@ -176801,7 +176801,7 @@
     {
       "slug": "node-js-and-vitest-instructions",
       "name": "Node.js and Vitest Instructions",
-      "description": "Apply JavaScript project and Vitest conventions.",
+      "description": "Writes Node.js code in modern JavaScript (ES modules, async/await, few packages) together with Vitest tests that cover edge cases and errors.",
       "category": "qa-review",
       "tags": [
         "JavaScript",
@@ -176810,7 +176810,7 @@
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use for Node.js and Vitest projects.",
+      "whenToUse": "Use for any change in a Node.js project tested with Vitest: a new function, a script, a bug fix or missing tests, small ones too. Not for Jest, browser code or tests of React components.",
       "path": "skills/node-js-and-vitest-instructions",
       "files": [
         "SKILL.md"
@@ -189125,13 +189125,13 @@
     {
       "slug": "planning-with-files",
       "name": "Planning with Files",
-      "description": "Implements Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md.",
+      "description": "Keeps the plan, findings and progress of a long job in three Markdown files in the project, so that nothing is lost when the chat gets full or starts again.",
       "category": "engineering-workflows",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "Use when starting complex multi-step tasks, research projects, or any task requiring >5 tool calls.",
+      "whenToUse": "Use when starting a job with several steps or phases: a migration, a larger build or research over many sources, or when picking such a job up again. Not for quick questions or edits to one file.",
       "path": "skills/planning-with-files",
       "files": [
         "SKILL.md",
@@ -191627,13 +191627,13 @@
     {
       "slug": "pptx-deck-creation",
       "name": "PowerPoint Deck Creation",
-      "description": "Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and quality checks.",
+      "description": "Builds editable PowerPoint decks as PPTX files, with narrative plans, inch-based layout specs, supporting images and quality checks.",
       "category": "productivity-office",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "",
+      "whenToUse": "Use when someone asks for a new slide deck in PowerPoint (.pptx), wants one styled after a reference deck, or needs a generated deck checked for layout defects. Not for editing notes, comments, animations or templates in an existing PPTX.",
       "path": "skills/pptx-deck-creation",
       "files": [
         "SKILL.md",
@@ -192757,13 +192757,13 @@
     {
       "slug": "prioritization-frameworks",
       "name": "Prioritization Frameworks",
-      "description": "Reference guide to 9 prioritization frameworks with formulas, when-to-use guidance, and templates — RICE, ICE, Kano, MoSCoW, Opportunity Score, and more.",
+      "description": "Explains nine prioritization frameworks, including RICE, ICE, Kano, MoSCoW and Opportunity Score, with formulas, advice on when each one fits, and links to templates.",
       "category": "product-planning",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when selecting a prioritization method, comparing frameworks like RICE vs ICE, or learning how different prioritization approaches work.",
+      "whenToUse": "Use when choosing a way to rank features, ideas, customer problems or tasks, comparing frameworks such as RICE and ICE, or learning how one of them works and how its score is calculated.",
       "path": "skills/prioritization-frameworks",
       "files": [
         "SKILL.md"
@@ -193505,13 +193505,13 @@
     {
       "slug": "product-manager-toolkit",
       "name": "Product Manager Toolkit",
-      "description": "PM toolkit: RICE prioritization, customer interview synthesis, PRDs and go-to-market.",
+      "description": "Ranks features, summarizes customer interviews and drafts product requirement documents, using RICE scoring with CSV, JSON or plain-text output.",
       "category": "product-planning",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use whenever the user asks what to build next, to rank features, write a PRD or sum up interview notes.",
+      "whenToUse": "Use when deciding what to build next, ranking feature ideas, writing a product spec (PRD) or making sense of customer interview notes. Not for engineering estimates or launch plans.",
       "path": "skills/product-manager-toolkit",
       "files": [
         "SKILL.md",
@@ -193824,13 +193824,13 @@
     {
       "slug": "professional-proofreader",
       "name": "Professional Proofreader",
-      "description": "Use when a user asks to \"proofread\", \"review and correct\", \"fix grammar\", \"improve readability while keeping my voice\", and to proofread a document file and save an updated version.",
+      "description": "Corrects spelling, grammar, punctuation and unclear sentences in a text or document, keeps the voice of the writer and lists what was changed.",
       "category": "writing-documentation",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when somebody asks to proofread, correct or polish an email, letter, article, essay or a Word, PDF or text file, even a few lines. Not for writing new text or for button and error texts in an app.",
       "path": "skills/professional-proofreader",
       "files": [
         "LICENSE",
@@ -194577,13 +194577,13 @@
     {
       "slug": "prompt-engineer",
       "name": "Prompt Engineer",
-      "description": "Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES, Chain of Density, RACE, RISE, STAR, SOAP, CLEAR, GROW)",
+      "description": "Rewrites a rough request or idea into a clear prompt that is ready to paste into ChatGPT, Claude or another AI, with role, task, details and output format.",
       "category": "agent-building",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when somebody wants a prompt written or improved, or does not know how to ask an AI for something. One-line ideas too. It returns the prompt and does not do the task in it. Not for testing prompts in an app.",
       "path": "skills/prompt-engineer",
       "files": [
         "LICENSE",
@@ -196770,13 +196770,13 @@
     {
       "slug": "python-anti-patterns",
       "name": "Python Anti Patterns",
-      "description": "Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, before finalizing implementations, or when debugging issues that might stem from known bad practices.",
+      "description": "Reviews Python code for common anti-patterns in retries, configuration, architecture, error handling, resources, types and tests.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when reviewing Python code before a merge, finalizing an implementation, debugging odd problems, learning best practices, refactoring legacy code or setting team coding standards. Not for guidance on positive design patterns or architecture.",
       "path": "skills/python-anti-patterns",
       "files": [
         "SKILL.md"
@@ -199632,7 +199632,7 @@
     {
       "slug": "react",
       "name": "React",
-      "description": "Component architecture, hooks and React 19 patterns. Load when building or refactoring React components, custom hooks, forms, or async UI.",
+      "description": "Builds React 19 components, custom hooks, forms and async UI with ref as prop, typed props, error boundaries and useActionState, useFormStatus, useOptimistic and use().",
       "category": "language-framework",
       "tags": [
         "Web"
@@ -199640,7 +199640,7 @@
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the project uses the named technology or explicitly adopts the pattern.",
+      "whenToUse": "Use for building or changing React screens, components, custom hooks, forms, optimistic updates or loading UI. Not for styling, routing, data caching, or server framework form and data handling.",
       "path": "skills/react",
       "files": [
         "SKILL.md",
@@ -199653,7 +199653,7 @@
     {
       "slug": "react-19-test-patterns",
       "name": "React 19 Test Patterns",
-      "description": "Test React 19 behavior with compatible libraries.",
+      "description": "Fixes React tests that break with React 19: act imports, Simulate to fireEvent, everything from react-dom/test-utils, call counts in StrictMode and act warnings.",
       "category": "qa-review",
       "tags": [
         "Web"
@@ -199661,7 +199661,7 @@
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use only when the application is on React 19.",
+      "whenToUse": "Use when tests fail after moving a project to React 19, or test files need changing for that upgrade, a single file too. Not for apps staying on React 18 or for bugs in the components themselves.",
       "path": "skills/react-19-test-patterns",
       "files": [
         "SKILL.md"
@@ -199689,7 +199689,7 @@
     {
       "slug": "react-best-practices-performance",
       "name": "React Best Practices (Performance)",
-      "description": "Review React and Next.js rendering, data loading, and bundle performance.",
+      "description": "Makes React and Next.js apps faster: fewer re-renders, smaller bundles, data loaded in parallel and quicker server rendering, with a code example for each rule.",
       "category": "language-framework",
       "tags": [
         "Web"
@@ -199697,7 +199697,7 @@
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use on React or Next.js code when performance or framework conventions matter.",
+      "whenToUse": "Use when a React or Next.js page loads slowly, typing or scrolling lags, the bundle is too big or requests wait for each other, or to check a component for speed. One component too. Not for other frameworks.",
       "path": "skills/react-best-practices-performance",
       "files": [
         "AGENTS.md",
@@ -200609,13 +200609,13 @@
     {
       "slug": "readme-blueprint-generator",
       "name": "README Blueprint Generator",
-      "description": "Generates a comprehensive README.md from project documentation, including stack, architecture, workflow, and coding standards.",
+      "description": "Writes a README.md for a repository from the documents it already has: tech stack, architecture, folders, workflow, coding standards and tests.",
       "category": "writing-documentation",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when you need to create or update a comprehensive repository README from existing project documentation.",
+      "whenToUse": "Use when a repository needs a README, or a fuller one, and has notes on its architecture and standards, above all Copilot files in .github. For small repositories too. Not for API docs or for one changed line.",
       "path": "skills/readme-blueprint-generator",
       "files": [
         "SKILL.md"
@@ -202693,13 +202693,13 @@
     {
       "slug": "refactor",
       "name": "Refactor",
-      "description": "Surgical code refactoring to improve maintainability without changing behavior. Covers extracting functions, renaming variables, breaking down god functions, improving type safety, eliminating code smells, and applying design patterns. Less drastic than repo-rebuilder; use for gradual improvements.",
+      "description": "Cleans up existing code in small steps without changing what it does: splits long functions, removes duplicates, renames, adds types, flattens nested ifs.",
       "category": "software-development",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when code is messy, too long, repeated or hard to read and should be tidied, simplified or restructured, even a single function. Not for new features, bug fixes or a rewrite from scratch.",
       "path": "skills/refactor",
       "files": [
         "SKILL.md"
@@ -204623,13 +204623,13 @@
     {
       "slug": "research",
       "name": "Research",
-      "description": "Use for any research request that doesn't clearly match a research specialist ('research X', 'look into Y'). Routes with classifier.py to pulse, grants, litreview, syllabus, patent, dossier or deepread, or runs its own cited search.",
+      "description": "Researches a question on the web and answers with cited sources, as a short brief in the chat or a Word document. Asks first what exactly you want to know.",
       "category": "research-analysis",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when asked to research, look into or find out about a topic, market, company or trend and the answer needs sources. Not for finding datasets or for a single quick fact.",
       "path": "skills/research",
       "files": [
         "SKILL.md",
@@ -206403,13 +206403,13 @@
     {
       "slug": "rfp-responder",
       "name": "RFP Responder",
-      "description": "Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives. Parses mandatory vs weighted requirements with rfp_parser.py, drafts proof-point answers with response_drafter.py and estimates win chance with winrate_predictor.py.",
+      "description": "Builds a requirement-by-requirement proof matrix, win themes and bid or no-bid verdict from an RFP, RFI, RFQ or security questionnaire, with fit scores and an estimate of the chance to win.",
       "category": "sales-customer-success",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when an RFP, RFI, RFQ or a security or vendor questionnaire arrives and needs structured answers, a fit check or a bid or no-bid call. Not for free-form proposals, contract redlines or discount approval.",
       "path": "skills/rfp-responder",
       "files": [
         "SKILL.md",
@@ -209427,13 +209427,13 @@
     {
       "slug": "sales-enablement",
       "name": "Sales Enablement",
-      "description": "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling.",
+      "description": "Creates B2B sales collateral: pitch decks, one-pagers, objection-handling docs, live-deal objection responses and battle cards that reps can use with buyers.",
       "category": "sales-customer-success",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the marketing task covers this channel or workflow. Start with the project's audience, goals, and data.",
+      "whenToUse": "Use when you need a sales deck, a one-pager for a champion or trade show, an answer to a buyer's objection, or a battle card for a named competitor. Needs details about what you sell and who buys it. Not for public competitor comparison pages.",
       "path": "skills/sales-enablement",
       "files": [
         "SKILL.md",
@@ -212239,13 +212239,13 @@
     {
       "slug": "secrets-detection",
       "name": "Secrets Detection",
-      "description": "Finds hardcoded secrets such as API keys, passwords, tokens, private keys and database URLs, then triages matches to remove false positives.",
+      "description": "Finds hardcoded API keys, passwords, tokens, private keys and database URLs in code, then filters out false positives and checks git history and developer tool files.",
       "category": "security-privacy",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when auditing a codebase for leaked credentials or before committing or publishing a repository.",
+      "whenToUse": "Use when checking a codebase or repository for leaked passwords, API keys, tokens or private keys before committing or publishing. Not for scanning running systems.",
       "path": "skills/secrets-detection",
       "files": [
         "LICENSE",
@@ -212327,13 +212327,13 @@
     {
       "slug": "security-and-hardening",
       "name": "Security and Hardening",
-      "description": "Hardens code against vulnerabilities.",
+      "description": "Makes web application code safe while it is written or changed: login, sessions, input checks, file uploads, webhooks, access rights, secrets and rate limits.",
       "category": "security-privacy",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when handling user input, authentication, data storage, or external integrations. Use when building any feature that accepts untrusted data, manages user sessions, or interacts with third-party services.",
+      "whenToUse": "Use when code takes user input, logs people in, stores personal or payment data or calls outside services, or to close holes such as SQL injection or XSS. One endpoint or form too.",
       "path": "skills/security-and-hardening",
       "files": [
         "SKILL.md",
@@ -216982,13 +216982,13 @@
     {
       "slug": "shopify-apps",
       "name": "Shopify Apps",
-      "description": "Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing, and app extensions.",
+      "description": "Builds Shopify apps with Remix or React Router, App Bridge, webhooks, the GraphQL Admin API, Polaris, billing and app extensions. Its code samples date from 2024 and need checking against current Shopify docs.",
       "category": "software-development",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when someone wants to build or change a Shopify app, embedded admin page, webhook, app extension or app billing. Needs a Shopify development store and app.",
       "path": "skills/shopify-apps",
       "files": [
         "LICENSE",
@@ -218132,7 +218132,7 @@
     {
       "slug": "skill-creator",
       "name": "Skill Creator",
-      "description": "Create and evaluate a portable skill folder with supporting resources.",
+      "description": "Writes a new skill for an AI agent or improves an existing one: drafts the SKILL.md, tries it on test requests with and without the skill, and tunes its description.",
       "category": "agent-building",
       "tags": [],
       "needs": [
@@ -218140,7 +218140,7 @@
       ],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "Use when you own the underlying instructions and can run representative evaluations.",
+      "whenToUse": "Use when a way of working should become a reusable skill, or a skill is not picked up, gives weak results or needs testing. For a quick first draft too. Not for a one-time prompt.",
       "path": "skills/skill-creator",
       "files": [
         "SKILL.md",
@@ -219749,13 +219749,13 @@
     {
       "slug": "social-evidence-research",
       "name": "Social Evidence Research",
-      "description": "Gather audience evidence and examples for content planning.",
+      "description": "Reads public social posts, threads and comments, on Reddit or elsewhere, and reports what people really say, with every claim linked to the post it comes from.",
       "category": "marketing-growth",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use for content research with approved sources and current platform context.",
+      "whenToUse": "Use when you want to know what people complain about, wish for or ask on social media, in their own words, before planning content, or to check such a report. Read-only. Not for posting or follower numbers.",
       "path": "skills/social-evidence-research",
       "files": [
         "SKILL.md",
@@ -220894,13 +220894,13 @@
     {
       "slug": "spec-driven-development",
       "name": "Spec Driven Development",
-      "description": "Creates specs before coding.",
+      "description": "Writes a short specification before coding: goal, assumptions, commands, structure, tests, limits and how to tell it is done, then a plan and tasks to approve.",
       "category": "engineering-workflows",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, ambiguous, or only exist as a vague idea.",
+      "whenToUse": "Use when starting an app, feature or larger change from a rough idea, when requirements are unclear, or when asked for a spec. A few lines do for small ones. Not for quick fixes or single user stories.",
       "path": "skills/spec-driven-development",
       "files": [
         "SKILL.md"
@@ -222074,13 +222074,13 @@
     {
       "slug": "sql-code-review",
       "name": "SQL Code Review",
-      "description": "Reviews SQL for injection risks, access control, performance, maintainability and anti-patterns across major databases.",
+      "description": "Reviews SQL code and reports injection risks, access control issues, performance problems, maintainability and anti-patterns for PostgreSQL, MySQL, SQL Server and Oracle.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when reviewing SQL code or queries for security, quality and database best practices.",
+      "whenToUse": "Use when you want SQL queries, schemas or database code checked for injection risks, access control issues, slow queries, indexing, naming, data types and anti-patterns.",
       "path": "skills/sql-code-review",
       "files": [
         "SKILL.md"
@@ -223179,13 +223179,13 @@
     {
       "slug": "startup-financial-modeling",
       "name": "Startup Financial Modeling",
-      "description": "Construct projections with explicit assumptions and scenarios.",
+      "description": "Builds 3-5 year startup financial models covering revenue projections, cost structures, cash flow, headcount, scenarios and fundraising.",
       "category": "finance-business",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use for internal planning with validated assumptions and financial inputs.",
+      "whenToUse": "Use when you need a 3-5 year financial model for a startup, or want to develop or validate assumptions about revenue, costs, hiring or funding.",
       "path": "skills/startup-financial-modeling",
       "files": [
         "SKILL.md",
@@ -223704,13 +223704,13 @@
     {
       "slug": "stock-analysis",
       "name": "Stock Analysis",
-      "description": "Analyze, research or value a listed stock or company (US, global, NSE or BSE) with verified data, ratios, scores and valuation.",
+      "description": "Researches a listed company or an upcoming IPO from its official filings and writes a report with ratios, a valuation, a scorecard against its sector, and the main risks.",
       "category": "finance-business",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use whenever asked if a stock is a buy, what it is worth, or how a company looks.",
+      "whenToUse": "Use when someone asks whether a stock looks good, what a company is worth, whether its reported profits are real, or whether an IPO is worth a look. Works best for US and Indian companies. It gives research, not personal investment advice.",
       "path": "skills/stock-analysis",
       "files": [
         "SKILL.md",
@@ -225549,13 +225549,13 @@
     {
       "slug": "support-ops",
       "name": "Support Ops",
-      "description": "Analyzes helpdesk ticket exports to measure SLA attainment, size support staffing, and find topics to deflect.",
+      "description": "Shows from a helpdesk ticket export if support meets its SLA, how many agents each hour needs, and which topics to solve with help articles, macros or product fixes.",
       "category": "sales-customer-success",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use for customer support operations questions about SLA breaches, agent scheduling, queue staffing, or ticket deflection.",
+      "whenToUse": "Use when support is swamped, tickets are answered late or close to a breach, a phone, chat or email queue needs a rota, or the same questions keep coming. For a quick staffing sum too.",
       "path": "skills/support-ops",
       "files": [
         "SKILL.md",
@@ -225701,13 +225701,13 @@
     {
       "slug": "survey-design",
       "name": "Survey Design",
-      "description": "Design unbiased survey instruments — question wording, scales, and sampling — to measure attitudes at scale.",
+      "description": "Designs surveys that produce trustworthy, actionable data, using neutral question wording, suitable scales such as Likert and Net Promoter Score, sampling and an analysis plan.",
       "category": "research-analysis",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when you need quantitative breadth. For behavioural experiments, use `a-b-test-design` (prototyping-testing).",
+      "whenToUse": "Use when you need to measure how many people share a need, problem or opinion, check findings from interviews, track satisfaction or Net Promoter Score, or get a representative sample. Not for discovering problems you do not yet know exist.",
       "path": "skills/survey-design",
       "files": [
         "SKILL.md"
@@ -226436,13 +226436,13 @@
     {
       "slug": "swift-concurrency",
       "name": "Swift Concurrency",
-      "description": "Covers Swift 6 concurrency, including async/await, actors, Sendable, task lifetimes, cancellation, and data-race fixes.",
+      "description": "Writes and fixes race-free Swift 6 async code using async/await, actors, Sendable, isolation and task cancellation.",
       "category": "language-framework",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when writing or fixing Swift async code, resolving Swift 6 concurrency diagnostics, or reviewing code for data races.",
+      "whenToUse": "Use when writing or fixing async Swift code, making work run in the background, clearing Swift 6 concurrency errors, or checking for data races. Not for general Swift language features or SwiftUI layout.",
       "path": "skills/swift-concurrency",
       "files": [
         "SKILL.md",
@@ -226452,13 +226452,13 @@
     {
       "slug": "swift-concurrency-expert",
       "name": "Swift Concurrency Expert",
-      "description": "Review and fix Swift concurrency issues such as actor isolation and Sendable violations.",
+      "description": "Reviews and fixes Swift 6.2+ concurrency errors, actor isolation and Sendable violations, and stale state or late UI overwrites after await.",
       "category": "language-framework",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when Swift 6.2+ diagnostics mention actor isolation, Sendable or @MainActor, or when async code leaves stale state after await or lets a late response overwrite newer UI state. Not for other languages.",
       "path": "skills/swift-concurrency-expert",
       "files": [
         "LICENSE",
@@ -227129,13 +227129,13 @@
     {
       "slug": "systematic-debugging",
       "name": "Systematic Debugging",
-      "description": "Find root causes through reproduction, evidence, and targeted hypotheses.",
+      "description": "Finds the real cause of a bug before changing code: reads the error, reproduces it, checks recent changes and tests one idea at a time, then fixes it.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "Use on unexpected failures. The upstream regression-test stage references TDD.",
+      "whenToUse": "Use when something breaks or acts strangely: an error, a crash, a failing test or build, a slow request, or a fix that did not help. For bugs that look simple too. Not for planning new tests.",
       "path": "skills/systematic-debugging",
       "files": [
         "SKILL.md",
@@ -232051,13 +232051,13 @@
     {
       "slug": "telegram-bot-builder",
       "name": "Telegram Bot Builder",
-      "description": "Expert in building Telegram bots that solve real problems - from simple automation to complex AI-powered bots. Covers bot architecture, the Telegram Bot API, user experience, monetization strategies, and scaling bots to thousands of users.",
+      "description": "Builds Telegram bots for automation and AI chat, using the Telegram Bot API, Node.js or Python, inline keyboards, Stars payments and webhooks.",
       "category": "software-development",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when someone wants a Telegram bot, chatbot or auto-reply bot, or needs buttons, Stars payments, a webhook, or fixes for bot errors and rate limits. Not for building a Mini App on its own.",
       "path": "skills/telegram-bot-builder",
       "files": [
         "LICENSE",
@@ -232386,7 +232386,7 @@
     {
       "slug": "terraform-aws",
       "name": "Terraform AWS",
-      "description": "Provision AWS infrastructure with Terraform. Create modules, manage state, and implement IaC best practices.",
+      "description": "Provisions AWS VPCs and EC2 instances with Terraform, using reusable modules, S3 remote state and saved plan files.",
       "category": "cloud-operations",
       "tags": [],
       "needs": [
@@ -232394,7 +232394,7 @@
       ],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when deploying AWS resources declaratively.",
+      "whenToUse": "Use when writing Terraform to create or change an AWS VPC or EC2 instance, or when organizing AWS infrastructure into modules with S3 remote state. Needs an AWS account and Terraform. Not for AWS CloudFormation.",
       "path": "skills/terraform-aws",
       "files": [
         "SKILL.md"
@@ -232403,13 +232403,13 @@
     {
       "slug": "terraform-aws-modules",
       "name": "Terraform AWS Modules",
-      "description": "Terraform module creation for AWS — reusable modules, state management, and HCL best practices.",
+      "description": "Builds and reviews reusable Terraform modules for AWS, designs remote state and workspaces, and plans moves from CloudFormation or manual setup to Terraform.",
       "category": "cloud-operations",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when building or reviewing Terraform AWS infrastructure.",
+      "whenToUse": "Use when writing, reviewing or restructuring Terraform modules, state or workspaces for AWS, or moving existing AWS resources into Terraform. Not for AWS CDK, CloudFormation itself or non-AWS providers.",
       "path": "skills/terraform-aws-modules",
       "files": [
         "LICENSE",
@@ -232622,13 +232622,13 @@
     {
       "slug": "test-across-timezone-boundaries",
       "name": "Test Across Timezone Boundaries",
-      "description": "Use when a test suite runs in one timezone — run it in several, including a DST-transition day, so a local-time assumption fails in CI not production.",
+      "description": "Finds date and time bugs by running the tests in several time zones and on the days when the clocks change, and adds those runs to CI.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when dates are off by a day or an hour, tests pass in CI but fail on a laptop because of the time zone, or code handles bookings, billing or schedules across daylight saving. One date test too.",
       "path": "skills/test-across-timezone-boundaries",
       "files": [
         "LICENSE",
@@ -232732,13 +232732,13 @@
     {
       "slug": "test-driven-development",
       "name": "Test-Driven Development",
-      "description": "Use a failing test to guide a small implementation and then refactor.",
+      "description": "Builds a feature or fixes a bug test-first: writes one failing test, watches it fail, adds just enough code to pass, tidies up and runs the whole test suite.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "Use when the task calls for test-first work and a runnable test suite is available.",
+      "whenToUse": "Use when adding a function or behavior or fixing a bug in code that can be tested, small changes too, or when asked for TDD, red-green or a test first. Not for quick prototypes or config files.",
       "path": "skills/test-driven-development",
       "files": [
         "SKILL.md",
@@ -233803,13 +233803,13 @@
     {
       "slug": "threat-modeling",
       "name": "Threat Modeling",
-      "description": "Conduct threat modeling using STRIDE methodology. Identify threats, assess risks, and design security controls.",
+      "description": "Finds security threats to a system with the STRIDE method, rates how likely and how harmful each one is, and proposes controls, using data flow diagrams and worksheets.",
       "category": "security-privacy",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when designing secure systems or assessing application security.",
+      "whenToUse": "Use when asked what could be attacked in a system, or for a threat model of a new design, an architecture change or a third-party integration, before a security audit or after an incident. Needs a description or diagram of the system.",
       "path": "skills/threat-modeling",
       "files": [
         "SKILL.md"
@@ -234055,13 +234055,13 @@
     {
       "slug": "threejs-scene",
       "name": "Three.js Scene",
-      "description": "Builds real-time 3D websites in three.js from code alone, with no model files.",
+      "description": "Builds real-time 3D scenes and websites in three.js entirely from code, with no imported model files.",
       "category": "games-3d",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when you want a 3D website, a three.js scene, an interactive 3D model of a real place or object, or a 3D version of something, or when an existing three.js page looks flat, plasticky, washed out or slow. Not for scenes built from imported 3D model files.",
       "path": "skills/threejs-scene",
       "files": [
         "LICENSE",
@@ -236689,13 +236689,13 @@
     {
       "slug": "trading-alerts",
       "name": "Trading Alerts",
-      "description": "Sets price alerts for markets and trades, works out exchange sessions and rings each alert once.",
+      "description": "Sets price alerts for stocks and other markets: at a price, a percentage move, a trade's stop or target, a time of day, or an exchange's open or close. Each alert rings once.",
       "category": "finance-business",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when the user says alert me when, watch my stop, is the market open, or right after a trade is planned.",
+      "whenToUse": "Use when someone says alert me when, watch my stop or is the market open, or has just planned or opened a trade. The check must be run every few minutes, for example by a scheduled task, and free quotes are delayed. It never places orders.",
       "path": "skills/trading-alerts",
       "files": [
         "LICENSE",
@@ -239621,13 +239621,13 @@
     {
       "slug": "typescript-expert",
       "name": "TypeScript Expert",
-      "description": "TypeScript and JavaScript expert.",
+      "description": "Fixes TypeScript errors and setup: confusing compiler messages, strict mode, tsconfig, missing types, imports not found, slow type checks and monorepos.",
       "category": "language-framework",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when diagnosing TypeScript compiler errors or slow type checks, migrating JavaScript to TypeScript, enabling strict mode, setting up monorepo project references, or configuring TypeScript tooling.",
+      "whenToUse": "Use when tsc or the editor shows a type error, a type is hard to write, type checking is slow, or a JavaScript project moves to TypeScript. A single error too. Not for the design of React components.",
       "path": "skills/typescript-expert",
       "files": [
         "LICENSE",
@@ -239933,13 +239933,13 @@
     {
       "slug": "ui-a11y",
       "name": "UI A11y",
-      "description": "Audit a component or page for accessibility issues and fix them",
+      "description": "Finds and fixes accessibility problems in the code of a component or page: contrast, keyboard use, focus, labels, alt text, target size and ARIA (WCAG 2.2 AA).",
       "category": "design-ux",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when a button, form, dialog or page should work with a keyboard or screen reader, or needs an a11y check, one component too. Made for projects on StyleSeed. Reads the code, it runs no live test.",
       "path": "skills/ui-a11y",
       "files": [
         "SKILL.md"
@@ -243906,13 +243906,13 @@
     {
       "slug": "verification-before-completion",
       "name": "Verification Before Completion",
-      "description": "Rerun relevant checks and inspect their results before reporting completion.",
+      "description": "Checks that work is really done before anyone says so: runs the tests, build or linter again, reads the whole output and reports what passed and what failed.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when success can be checked with commands or another observable result.",
+      "whenToUse": "Use for the last step of any code change, small ones too: before saying it is fixed or done, before a commit or pull request, or when asked if it really works. Not for finding the cause of a bug.",
       "path": "skills/verification-before-completion",
       "files": [
         "SKILL.md"
@@ -249381,13 +249381,13 @@
     {
       "slug": "web-design-guidelines",
       "name": "Web Design Guidelines",
-      "description": "Review a web interface for accessibility, interaction behavior, and usability.",
+      "description": "Checks the code of a web page or component against a list of interface rules for accessibility, behavior and ease of use, and lists each problem by file and line.",
       "category": "design-ux",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use for UI review. The skill fetches Vercel's current guideline document.",
+      "whenToUse": "Use when asked to review my UI, or to check a form, menu, button or page for accessibility and usability mistakes, one component too. It reads source files. Not for designing a new page.",
       "path": "skills/web-design-guidelines",
       "files": [
         "SKILL.md",
@@ -249397,13 +249397,13 @@
     {
       "slug": "web-design-reviewer",
       "name": "Web Design Reviewer",
-      "description": "Inspects a running website for design, responsive, accessibility and layout issues and fixes them in code.",
+      "description": "Opens a running website in a browser, takes screenshots at phone, tablet and desktop size, finds layout and design faults and fixes them in the code.",
       "category": "design-ux",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when asked to review website design, check the UI, fix the layout or find design problems.",
+      "whenToUse": "Use when a page looks wrong or breaks on mobile: overlapping or cut-off parts, uneven spacing, weak contrast, mixed fonts, or to check how a site looks. Needs its address and a browser tool. One page is enough.",
       "path": "skills/web-design-reviewer",
       "files": [
         "SKILL.md",
@@ -250484,13 +250484,13 @@
     {
       "slug": "webapp-testing",
       "name": "Webapp Testing",
-      "description": "Verifies a local web app change in a real browser, gathering console, request, and screenshot evidence to diagnose and confirm fixes.",
+      "description": "Opens a local web app in a real browser, reads console errors, failed requests and screenshots, finds the cause in the code and confirms the fix.",
       "category": "qa-review",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": true,
-      "whenToUse": "Use when asked if a UI change works or when a local web page is blank or shows console or request errors.",
+      "whenToUse": "Use when a local page is blank or broken, a button does nothing or the console shows errors, or to check that a UI change works, even a tiny one. Not for writing unit tests or a test suite.",
       "path": "skills/webapp-testing",
       "files": [
         "SKILL.md"
@@ -251673,13 +251673,13 @@
     {
       "slug": "word-documents",
       "name": "Word Documents",
-      "description": "Create, inspect, and edit Word documents.",
+      "description": "Creates, reads and edits Word documents (DOCX files), including comments and tracked changes, and turns the result into page images to check how it looks.",
       "category": "writing-documentation",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "Use for editable DOCX deliverables with a compatible document toolchain.",
+      "whenToUse": "Use when someone needs a Word document written, read or changed, or wants comments or tracked changes in it. Needs Node.js with the docx package, Python, Pandoc, LibreOffice and Poppler. Not for PDF files.",
       "path": "skills/word-documents",
       "files": [
         "SKILL.md",
@@ -251747,13 +251747,13 @@
     {
       "slug": "wordpress",
       "name": "WordPress",
-      "description": "Coding, security, i18n, and testing rules for WordPress plugins and themes.",
+      "description": "Writes and reviews WordPress plugin and theme code for security, speed, translation, tests and the official coding standards, including the WordPress.org plugin directory rules.",
       "category": "language-framework",
       "tags": [],
       "needs": [],
       "license": "MIT",
       "featured": false,
-      "whenToUse": "Use when writing or reviewing WordPress plugin or theme code.",
+      "whenToUse": "Use when writing or reviewing WordPress plugin or theme code, such as hooks, REST routes, blocks, settings pages, database queries or PHPUnit tests, or when preparing a plugin for the WordPress.org directory.",
       "path": "skills/wordpress",
       "files": [
         "SKILL.md"
@@ -251762,13 +251762,13 @@
     {
       "slug": "wordpress-centric-high-seo-optimized-blogwriting-skill",
       "name": "WordPress Centric High SEO Optimized Blogwriting Skill",
-      "description": "Generate clean, human-sounding, SEO-optimized WordPress blog posts with optional Yoast metadata, JSON-LD schema markup, and image SEO planning. Supports modular batch output.",
+      "description": "Writes long-form WordPress blog posts and articles with SEO structure, optional Yoast metadata, JSON-LD schema and image SEO plans.",
       "category": "marketing-growth",
       "tags": [],
       "needs": [],
       "license": "CC-BY-4.0",
       "featured": false,
-      "whenToUse": "",
+      "whenToUse": "Use when someone needs a long blog post or article written for WordPress, with keyword-focused SEO sections, tables, FAQs, Yoast metadata, JSON-LD or image SEO. Not for short posts or general copywriting.",
       "path": "skills/wordpress-centric-high-seo-optimized-blogwriting-skill",
       "files": [
         "SKILL.md"
@@ -251916,13 +251916,13 @@
     {
       "slug": "workers-development",
       "name": "Workers Development",
-      "description": "Implement Cloudflare Workers and configure the bindings needed by the application.",
+      "description": "Runs, tests and debugs Cloudflare Workers: the local dev server, data in local KV, R2, D1 and Durable Objects, and logs and traces of a Worker that is live.",
       "category": "cloud-operations",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "Use for an application running on Cloudflare Workers.",
+      "whenToUse": "Use when building or fixing a Cloudflare Worker: run it on your machine, see why a request fails, look at or fill its local data, or read the logs after a deploy. Small fixes too. Not for Pages or DNS.",
       "path": "skills/workers-development",
       "files": [
         "SKILL.md",
@@ -253109,13 +253109,13 @@
     {
       "slug": "writing-docs",
       "name": "Writing Docs",
-      "description": "Guides for writing and editing Remotion documentation.",
+      "description": "Writes and edits pages of the Remotion documentation: MDX files, sidebar entry, type-checked code examples, demos and preview cards in the style of that project.",
       "category": "writing-documentation",
       "tags": [],
       "needs": [],
       "license": "Apache-2.0",
       "featured": false,
-      "whenToUse": "Use when adding docs pages, editing MDX files in packages/docs, or writing documentation content.",
+      "whenToUse": "Use when working on the docs in the Remotion repository: a new API page, a changed option, a code example or a docs build error, one paragraph too. Not for docs of other projects or for making videos.",
       "path": "skills/writing-docs",
       "files": [
         "SKILL.md"

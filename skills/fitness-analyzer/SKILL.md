@@ -1,6 +1,6 @@
 ---
 name: fitness-analyzer
-description: 分析运动数据、识别运动模式、评估健身进展，并提供个性化训练建议。支持与慢性病数据的关联分析。
+description: "Analyzes workout logs from running, strength or other training: trends, progress, habits and links to weight, blood pressure or sleep, with general training tips. Use when somebody shares their runs, gym sessions or training diary and asks if they are getting better, if they train often or hard enough, or what to change. A few weeks are enough. Not for injuries or medical advice."
 allowed-tools: Read, Grep, Glob, Write
 risk: critical
 license: MIT

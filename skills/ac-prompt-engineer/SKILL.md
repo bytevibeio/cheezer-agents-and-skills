@@ -1,6 +1,6 @@
 ---
 name: ac-prompt-engineer
-description: "Engineers prompts for LLMs and agents: instruction lines, structure, examples, named techniques, model and sampler choices, context budget, grounding, injection resistance, and proof that a change helped. Use when asking to tune a prompt or the standing instructions an agent runs under, get a model to follow a format or stop refusing, add few-shot examples, pick between reasoning and instruction models, set temperature or reasoning effort, shrink a bloated instruction set, ground answers on retrieved documents, harden a prompt against injection, organize a prompt library, rewrite an agent's tool or handoff sections, prompt image or video models, or check whether a prompt edit actually improved anything. Not for one-off chat messages, model training or fine-tuning, choosing an AI product to buy, or building attack payloads."
+description: "Writes, fixes and tests prompts for AI models and agents: system prompts, examples, output format, temperature, answers from documents and safety against injection. Use when a prompt gives wrong, uneven or badly formatted answers, refuses too much, is too long or costly, or you want proof that a change helped. For one line of a system prompt too. Not for model training."
 license: MIT
 metadata:
   domain: prompt-engineering
@@ -68,3 +68,5 @@ engineering essay
 Google's Gemini prompt design strategies
 (https://ai.google.dev/gemini-api/docs/prompting-strategies), and the OWASP GenAI LLM
 Top 10 (https://genai.owasp.org/). Each leaf cites its own primary sources inline.
+
+<!-- Changed by Cheezer AI. -->

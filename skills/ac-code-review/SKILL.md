@@ -1,6 +1,6 @@
 ---
 name: ac-code-review
-description: "Preparing and judging pull requests: author side — small self-contained changes, PR descriptions, self-review, stacked PRs, review packets for agent-written code. Reviewer side — review order, labelled comments, response times, approve-or-request-changes rules. Use when asking \"open a PR\", \"write the PR description\", \"this PR is too big\", \"self-review my diff\", \"stack these PRs\", \"review this PR\", \"is this change OK to merge\", \"approve or request changes\". Not for commit messages and history repair, branching models and protection, or governing machine-written code as a whole; those sit outside this skill."
+description: "Prepares and reviews pull requests: a clear description, a size people can review, a check of your own diff, stacked PRs, and comments that say what blocks the merge. Use when opening a pull request, writing its description, splitting one that is too big, or reviewing a diff and deciding if it can be merged. Small PRs too. Not for commit messages or a pure security review."
 license: MIT
 metadata:
   domain: software-engineering
@@ -41,3 +41,5 @@ Two leaves cover both sides of a change. The author leaf prepares it: one self-c
 
 - `subskills/pr-authoring.md` — the author's half.
 - `subskills/code-review.md` — the reviewer's half.
+
+<!-- Changed by Cheezer AI. -->

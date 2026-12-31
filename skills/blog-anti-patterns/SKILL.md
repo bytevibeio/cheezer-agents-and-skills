@@ -1,6 +1,6 @@
 ---
 name: blog-anti-patterns
-description: Use this skill when writing, editing, reviewing, or auditing a blog post or long-form article for this project (frontend/app/blog/*, docs/blog/*, the docs/*.md mirrors of the bake-off write-ups). It is a checklist of common software-blogging anti-patterns, each with the fix, plus a short before/after example. Trigger it before drafting a new post, before rewriting an existing one, and when ranking posts by how much they need work.
+description: "Checks a blog post about software for what makes readers leave: a slow opening, unexplained terms, links in place of explanations, stiff language, and shows fixes. Use when drafting, editing or reviewing a technical blog post or article, when it feels dull or hard to follow, or to decide which posts to rewrite first. Not for landing pages, SEO or product docs."
 ---
 
 # Blog Anti-Patterns
@@ -69,11 +69,11 @@ Run every check against the title and the first three sentences first, then the 
 Checks 7 and 8 are about rendering, so they apply to the published page, not to a
 markdown draft. Note them when auditing a TSX page; skip them for a `.md` draft.
 
-## Project-specific rules that sit on top
+## Keep the facts right while you rewrite
 
 - **Accuracy beats flow.** Never add a number, date or command to make a sentence punchier.
-  Every measured figure must match `docs/CLIENT_BAKEOFF_RESULTS.md` (the arbiter), and a
-  disk figure must say which lifecycle phase it was measured at (see `AGENTS.md`).
+  Every measured figure must match the place it comes from, and a reader must be able to
+  tell under which conditions it was measured.
 - **Edit in place.** When a claim is wrong, rewrite the sentence. Do not bolt on a
   correction paragraph after it.
 - **Lean beats complete.** If a section serves a different reader (harness internals,
@@ -103,7 +103,7 @@ After (who it is for and the payoff, in plain words, standing alone):
 > how long you wait before it is back in sync.
 
 (Illustrative only. In a real post, every figure behind a sentence like this must come
-from the arbiter.)
+from your own results or from a source you name.)
 
 ## How to audit with this
 
@@ -111,3 +111,5 @@ For each post, score each of checks 1–6 as 0 (clean), 1 (minor) or 2 (bad), ci
 line as evidence for every non-zero score, and add the scores, counting checks 1–3 double
 because they lose readers earliest. Note checks 7–8 separately for rendered pages. The
 highest total benefits most from a rewrite.
+
+<!-- Changed by Cheezer AI. -->

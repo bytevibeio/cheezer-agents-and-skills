@@ -1,6 +1,6 @@
 ---
 name: "logo-animation"
-description: "Use for logo animation requests such as “animate our logo”, “make a logo intro/stinger”."
+description: "Animates an existing logo: it draws itself, builds up piece by piece or morphs, for a website, video intro, app start screen or loader, and ends on the still logo. Use when a logo should move or appear: an intro or outro, a splash screen, a loading loop, a reveal at the top of a page. A simple SVG effect too. Not for designing a new logo or animating other parts of a page."
 risk: "critical"
 license: "MIT"
 ---

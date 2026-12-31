@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Explore requirements, constraints, and design alternatives before drafting a specification. New features or unclear requirements. Its workflow hands off to Writing Plans."
+description: "Talks an idea through before anything is built: asks one question at a time, shows two or three ways to do it with their pros and cons, then writes a short design. Use when an idea for an app, feature or change is still vague, when somebody asks how to go about it, or before coding something with open choices, small ones too. Not when the request is already fully clear."
 ---
 
 # Brainstorming

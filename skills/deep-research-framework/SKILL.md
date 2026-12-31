@@ -1,6 +1,6 @@
 ---
 name: deep-research-framework
-description: "Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements. Use when the user asks for a research report, topic investigation, or competitive analysis."
+description: "Writes a research report with sources: sharpens the question, prefers primary sources, checks key facts in two independent places and says what stays uncertain. Use when asked to research a topic, compare products, tools or competitors, look into a market or claim, or write a report with sources. Short reports too. Needs web access. Not for one quick fact."
 category: research
 risk: safe
 tags: [research-reports, source-verification, analysis]

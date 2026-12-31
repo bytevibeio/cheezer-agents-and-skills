@@ -1,7 +1,6 @@
 ---
 name: terraform-aws
-description: Provision AWS infrastructure with Terraform. Create modules, manage state,
-  and implement IaC best practices. Use when deploying AWS resources declaratively.
+description: "Provisions AWS VPCs and EC2 instances with Terraform, using reusable modules, S3 remote state and saved plan files. Use when writing Terraform to create or change an AWS VPC or EC2 instance, or when organizing AWS infrastructure into modules with S3 remote state. Needs an AWS account and Terraform. Not for AWS CloudFormation."
 category: devops
 risk: critical
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: refactor
-description: 'Surgical code refactoring to improve maintainability without changing behavior. Covers extracting functions, renaming variables, breaking down god functions, improving type safety, eliminating code smells, and applying design patterns. Less drastic than repo-rebuilder; use for gradual improvements.'
+description: "Cleans up existing code in small steps without changing what it does: splits long functions, removes duplicates, renames, adds types, flattens nested ifs. Use when code is messy, too long, repeated or hard to read and should be tidied, simplified or restructured, even a single function. Not for new features, bug fixes or a rewrite from scratch."
 license: MIT
 ---
 
@@ -643,3 +643,5 @@ Use this skill when:
 | Introduce Null Object                         | Eliminate null checks                 |
 | Replace Type Code with Class/Enum             | Strong typing                         |
 | Replace Inheritance with Delegation           | Composition over inheritance          |
+
+<!-- Changed by Cheezer AI. -->

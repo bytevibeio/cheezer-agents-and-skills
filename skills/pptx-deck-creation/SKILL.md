@@ -1,6 +1,6 @@
 ---
 name: pptx-deck-creation
-description: "Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and quality checks."
+description: "Builds editable PowerPoint decks as PPTX files, with narrative plans, inch-based layout specs, supporting images and quality checks. Use when someone asks for a new slide deck in PowerPoint (.pptx), wants one styled after a reference deck, or needs a generated deck checked for layout defects. Not for editing notes, comments, animations or templates in an existing PPTX."
 category: office-productivity
 risk: critical
 tags: [powerpoint, pptx, presentation, slide-design, document-generation]

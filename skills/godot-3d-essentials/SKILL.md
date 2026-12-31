@@ -1,6 +1,6 @@
 ---
 name: "godot-3d-essentials"
-description: "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check."
+description: "Sets up a 3D scene in Godot 4: camera, lights, sky and fog, materials, GridMap levels and rotations, and checks from the command line that things can be seen. Use when a Godot 3D scene is black, too bright or washed out, a mesh does not show, an object turns on the wrong axis, or a new 3D level needs camera and light. Not for 2D, shaders, physics or other engines."
 risk: "safe"
 license: "Apache-2.0"
 ---

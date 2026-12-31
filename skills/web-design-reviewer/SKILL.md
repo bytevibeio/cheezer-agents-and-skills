@@ -1,6 +1,6 @@
 ---
 name: web-design-reviewer
-description: 'This skill enables visual inspection of websites running locally or remotely to identify and fix design issues. Triggers on requests like "review website design", "check the UI", "fix the layout", "find design problems". Detects issues with responsive design, accessibility, visual consistency, and layout breakage, then performs fixes at the source code level.'
+description: "Opens a running website in a browser, takes screenshots at phone, tablet and desktop size, finds layout and design faults and fixes them in the code. Use when a page looks wrong or breaks on mobile: overlapping or cut-off parts, uneven spacing, weak contrast, mixed fonts, or to check how a site looks. Needs its address and a browser tool. One page is enough."
 ---
 
 # Web Design Reviewer
@@ -368,3 +368,5 @@ The same workflow can be implemented with these tools. As long as they provide t
 2. Use more specific selectors
 3. Consider using CSS Modules or scoped styles
 4. Consult user to confirm impact scope
+
+<!-- Changed by Cheezer AI. -->

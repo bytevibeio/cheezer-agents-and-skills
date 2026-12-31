@@ -1,6 +1,6 @@
 ---
 name: apify-youtube-transcript-scraper
-description: "Get YouTube captions, timestamped quotations, SRT/VTT and translated transcripts for videos, channels and playlists through the harshmaur/youtube-transcript-scraper Apify Actor."
+description: "Gets YouTube transcripts, timestamped quotations, subtitle files and, when available, translated transcripts for videos, channels and playlists through the Apify platform. Use when you want to summarize public YouTube videos, find timestamped quotes, export captions, or gather transcripts from channels and playlists. Needs an Apify account and API key. Not for downloading video or audio, searching YouTube, or reading comments."
 category: data
 risk: critical
 tags: [youtube, captions, transcripts, apify, research]

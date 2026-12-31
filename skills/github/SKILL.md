@@ -1,6 +1,6 @@
 ---
 name: github
-description: "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries."
+description: "Checks pull request CI status, lists and views workflow runs, shows failed step logs, and queries issues, pull requests and other GitHub data with the gh CLI, including JSON output filtered by jq. Use when you need to see if a pull request's checks passed, find why a GitHub workflow run failed, list issues, or get structured GitHub data with gh and filter it with jq."
 metadata: {"vikingbot":{"emoji":"🐙","requires":{"bins":["gh"]},"install":[{"id":"brew","kind":"brew","formula":"gh","bins":["gh"],"label":"Install GitHub CLI (brew)"},{"id":"apt","kind":"apt","package":"gh","bins":["gh"],"label":"Install GitHub CLI (apt)"}]}}
 ---
 
@@ -46,3 +46,5 @@ Most commands support `--json` for structured output.  You can use `--jq` to fil
 ```bash
 gh issue list --repo owner/repo --json number,title --jq '.[] | "\(.number): \(.title)"'
 ```
+
+<!-- Changed by Cheezer AI. -->

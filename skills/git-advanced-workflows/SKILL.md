@@ -1,6 +1,6 @@
 ---
 name: git-advanced-workflows
-description: Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean history and recover from any situation. Use when managing complex Git histories, collaborating on feature branches, or troubleshooting repository issues.
+description: "Repairs and tidies Git history: brings back lost commits and branches, undoes mistakes, squashes, rebases, cherry-picks and finds the commit that broke something. Use when a commit or branch is gone, a rebase or merge went wrong, commits should be combined or moved to another branch, or two branches are needed side by side. One command too. Not for a normal commit."
 ---
 
 # Git Advanced Workflows
@@ -201,3 +201,5 @@ git reset --hard HEAD^
 git reflog
 git branch recovered-branch abc123
 ```
+
+<!-- Changed by Cheezer AI. -->

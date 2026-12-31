@@ -1,6 +1,6 @@
 ---
 name: rfp-responder
-description: "Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives. Parses mandatory vs weighted requirements with rfp_parser.py, drafts proof-point answers with response_drafter.py and estimates win chance with winrate_predictor.py."
+description: "Builds a requirement-by-requirement proof matrix, win themes and bid or no-bid verdict from an RFP, RFI, RFQ or security questionnaire, with fit scores and an estimate of the chance to win. Use when an RFP, RFI, RFQ or a security or vendor questionnaire arrives and needs structured answers, a fit check or a bid or no-bid call. Not for free-form proposals, contract redlines or discount approval."
 context: fork
 license: MIT
 metadata:

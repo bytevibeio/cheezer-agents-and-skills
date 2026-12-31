@@ -1,8 +1,6 @@
 ---
 name: shopify-apps
-description: Expert patterns for Shopify app development including Remix/React
-  Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin
-  API, Polaris components, billing, and app extensions.
+description: "Builds Shopify apps with Remix or React Router, App Bridge, webhooks, the GraphQL Admin API, Polaris, billing and app extensions. Its code samples date from 2024 and need checking against current Shopify docs. Use when someone wants to build or change a Shopify app, embedded admin page, webhook, app extension or app billing. Needs a Shopify development store and app."
 risk: critical
 license: Apache-2.0
 ---

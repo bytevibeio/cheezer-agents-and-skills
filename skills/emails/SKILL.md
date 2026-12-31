@@ -1,6 +1,6 @@
 ---
 name: emails
-description: "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture. Use when the marketing task covers this channel or workflow. Start with the project's audience, goals, and data."
+description: "Designs and audits automated email sequences, from welcome and onboarding to nurture and win-back, including timing, subject lines, body copy and calls to action. Use when you need a welcome, onboarding, nurture, re-engagement, post-purchase or sales email sequence, or want to audit lifecycle emails, decide what to send and when, or improve an email's subject line, copy, personalization or call to action."
 ---
 
 # Email Sequence Design

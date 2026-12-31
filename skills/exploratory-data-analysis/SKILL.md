@@ -1,6 +1,6 @@
 ---
 name: exploratory-data-analysis
-description: "Performs bounded, local exploratory analysis of explicitly supported scientific files. Supports redacted CSV/TSV/JSON profiles; optional NumPy, HDF5, FASTA/FASTQ, and basic image metadata inspection; missingness/leakage audits; outlier and transformation sensitivity; and rigorous EDA report scaffolds. Other domain formats are reference-only and unknown formats fail closed."
+description: "Takes a first look at a data file before modeling: missing values, outliers, odd distributions and leaks between training and test data, with a short report. Use when asked what is in a dataset, or if it is clean enough to use, for lab, study or sequence data in local CSV, TSV, JSON, NumPy, HDF5 or FASTA files, small ones too. Not for Excel or for proving an effect."
 license: MIT
 compatibility: Bundled core CLIs require Python 3.11+ and are local/network-free; the complete pinned optional snapshot requires Python 3.12+, uv, and format-specific libraries listed below.
 allowed-tools: Read Write Edit Bash Glob

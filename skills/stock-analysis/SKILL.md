@@ -1,6 +1,6 @@
 ---
 name: stock-analysis
-description: "Analyze, research or value a listed stock or company (US, global, NSE or BSE) with verified data, ratios, scores and valuation. Use whenever asked if a stock is a buy, what it is worth, or how a company looks."
+description: "Researches a listed company or an upcoming IPO from its official filings and writes a report with ratios, a valuation, a scorecard against its sector, and the main risks. Use when someone asks whether a stock looks good, what a company is worth, whether its reported profits are real, or whether an IPO is worth a look. Works best for US and Indian companies. It gives research, not personal investment advice."
 ---
 
 # Stock Analysis
@@ -316,3 +316,5 @@ These references are extensive, and working through all of them mechanically pro
 For most companies, three or four factors genuinely decide the outcome — a moat that is widening or narrowing, returns on incremental capital, whether cash follows profit, and whether the price already assumes success. Identify those, evidence them properly, and let the rest of the checklist do its real job: making sure nothing disqualifying was missed.
 
 If the business sits outside what can be understood with the available information, say so. Declining to analyse is a legitimate and useful answer.
+
+<!-- Changed by Cheezer AI. -->

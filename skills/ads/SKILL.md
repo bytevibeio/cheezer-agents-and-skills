@@ -1,6 +1,6 @@
 ---
 name: ads
-description: "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split. Use when the marketing task covers this channel or workflow. Start with the project's audience, goals, and data."
+description: "Plans, runs and audits paid campaigns on Google, Meta and LinkedIn, and picks between them and X or TikTok, covering budgets, bidding, audiences, tracking and reports. Use when someone needs paid ads planned, run, fixed or audited, or asks if ads are worth the money or which channel or budget split to choose. Not for organic social or SEO."
 ---
 
 # Paid Ads

@@ -1,6 +1,6 @@
 ---
 name: prompt-engineer
-description: "Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES, Chain of Density, RACE, RISE, STAR, SOAP, CLEAR, GROW)"
+description: "Rewrites a rough request or idea into a clear prompt that is ready to paste into ChatGPT, Claude or another AI, with role, task, details and output format. Use when somebody wants a prompt written or improved, or does not know how to ask an AI for something. One-line ideas too. It returns the prompt and does not do the task in it. Not for testing prompts in an app."
 category: automation
 risk: safe
 tags: [prompt-engineering, optimization, frameworks, ai-enhancement]

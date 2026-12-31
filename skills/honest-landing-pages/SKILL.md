@@ -1,6 +1,6 @@
 ---
 name: honest-landing-pages
-description: "Build landing, home and pricing pages that look like a real product instead of AI output: honest copy, one design system, checked on phone and desktop."
+description: "Builds landing, home, pricing and waitlist pages with honest copy, one design system, and a phone-and-desktop check in HTML, React, Next.js, Astro, Vue, Svelte or Tailwind. Use when you need a landing, home, pricing, feature, about or waitlist page, or when a marketing page looks generic or AI-generated and needs to say something specific, in HTML, React, Next.js, Astro, Vue, Svelte or Tailwind. Not for deploying or publishing."
 category: frontend
 risk: safe
 tags: [ui, frontend, landing-page, web-design, copywriting, responsive]

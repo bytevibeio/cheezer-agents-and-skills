@@ -123,7 +123,7 @@
 | [Chakra UI](../skills/chakra-ui/SKILL.md) | Accessible React component library with style props and theming. | MIT |
 | [Character Turnaround Sheet](../skills/character-turnaround-sheet/SKILL.md) | Creates character briefs, mood boards, concepts, and turnaround sheets with front and back views for image-to-3D tools. | MIT |
 | [Chart Animation](../skills/chart-animation/SKILL.md) | Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”. | MIT |
-| [Chartquery MCP](../skills/chartquery-mcp/SKILL.md) | Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (ZPL, TSC, EPL) as images through ChartQuery's MCP server. _Needs: mcp:chartquery._ | CC-BY-4.0 |
+| [Chartquery MCP](../skills/chartquery-mcp/SKILL.md) | Renders charts, Mermaid and other diagrams, QR codes, barcodes and printer labels (ZPL, TSC, EPL) as images through a connected ChartQuery account. _Needs: mcp:chartquery._ | CC-BY-4.0 |
 | [Choose Breakpoints from Content](../skills/choose-breakpoints-from-content/SKILL.md) | Use when picking responsive breakpoints. Derives them from where the layout actually breaks, not from named device widths, and prefers intrinsic layout over a grid of media queries. | MIT |
 | [Cinematic GSAP Lenis Motion System](../skills/cinematic-gsap-lenis-motion-system/SKILL.md) | Create premium cinematic web motion systems with GSAP, ScrollTrigger, and Lenis for editorial and portfolio sites. | MIT |
 | [Cinematic Scroll Storytelling](../skills/cinematic-scroll-storytelling/SKILL.md) | Builds cinematic scroll-driven landing pages with Lenis smooth scrolling and GSAP ScrollTrigger reveals. | MIT |
@@ -341,7 +341,7 @@
 | [High Contrast Skeuomorphic Clean](../skills/high-contrast-skeuomorphic-clean/SKILL.md) | Create a high-contrast clean skeuomorphic design system with molded dark surfaces, crisp light separation, tactile inset depth, and restrained signal accents. | MIT |
 | [High End Visual Design](../skills/high-end-visual-design/SKILL.md) | Use when designing expensive agency-grade interfaces with premium fonts, spatial rhythm, soft depth, and fluid microinteractions. | MIT |
 | [Holographic UI](../skills/holographic-ui/SKILL.md) | Web and App implementation guide for Holographic UI. | CC-BY-4.0 |
-| [Honest Landing Pages](../skills/honest-landing-pages/SKILL.md) | Build landing, home and pricing pages that look like a real product instead of AI output: honest copy, one design system, checked on phone and desktop. | MIT |
+| [Honest Landing Pages](../skills/honest-landing-pages/SKILL.md) | Builds landing, home, pricing and waitlist pages with honest copy, one design system, and a phone-and-desktop check in HTML, React, Next.js, Astro, Vue, Svelte or Tailwind. | MIT |
 | [Horizontal Scroll Scenes](../skills/horizontal-scroll-scenes/SKILL.md) | Builds horizontal scrollytelling chapters where vertical scroll advances a fixed stage through scenes. | MIT |
 | [Hover Particle Dissolve](../skills/hover-particle-dissolve/SKILL.md) | Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. | MIT |
 | [HTML CSS Style Color Guide](../skills/html-css-style-color-guide/SKILL.md) | Guidelines for accessible HTML/CSS color use, including the 60-30-10 rule, backgrounds, text, and gradients. | MIT |
@@ -374,7 +374,7 @@
 | [Illustration Teal Spot](../skills/illustration-teal-spot/SKILL.md) | Draws original teal-on-white SVG spot illustrations of one hero object as 480x360 cards. | MIT |
 | [Illustration Two Colour Brush](../skills/illustration-two-colour-brush/SKILL.md) | Creates original hand-drawn two-colour SVG cards in a black-and-mint brush-marker style. | MIT |
 | [Illustration Vintage Emblem](../skills/illustration-vintage-emblem/SKILL.md) | Draws original hand-authored SVG vintage emblem badges with a screen-print palette, woodcut shading, wordmarks and taglines. | MIT |
-| [Image Annotations](../skills/image-annotations/SKILL.md) | Annotate screenshots, diagrams, and images with callout rectangles, arrows, labels, and color-coded highlights using PIL. Includes rules for animated GIF annotations with timing and pacing. | MIT |
+| [Image Annotations](../skills/image-annotations/SKILL.md) | Draws boxes, arrows, labels and highlights on a screenshot, diagram or other image with Python, also on the frames of a GIF, so that people see where to look. | MIT |
 | [Image First Grid Layout](../skills/image-first-grid-layout/SKILL.md) | Create an image-led grid design system with full-bleed photography, structural guide lines, anchored content blocks, and restrained technical overlays. | MIT |
 | [Image Generator](../skills/image-generator/SKILL.md) | Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). _Needs: key:Google Gemini._ | MIT |
 | [Image Manipulation Image Magick](../skills/image-manipulation-image-magick/SKILL.md) | Process and manipulate images using ImageMagick. Supports resizing, format conversion, batch processing, and retrieving image metadata. | MIT |
@@ -405,7 +405,7 @@
 | [Isometric Design](../skills/isometric-design/SKILL.md) | Web and App implementation guide for Isometric Design. | CC-BY-4.0 |
 | [Isometric Technical SVG](../skills/isometric-technical-svg/SKILL.md) | Draw dimension-driven isometric SVG diagrams of hardware, stacked modules and exploded assemblies with aligned details, readable outlines and a fitted viewBox. | CC-BY-4.0 |
 | [Jakobs Law](../skills/jakobs-law/SKILL.md) | Apply Jakob's Law — users expect your product to work like the others they already use. | MIT |
-| [JavaScript Animation](../skills/javascript-animation/SKILL.md) | Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation with no image assets”. | MIT |
+| [JavaScript Animation](../skills/javascript-animation/SKILL.md) | Makes a short animated film whose frames are all drawn by JavaScript on a canvas, with no image files or libraries, as one HTML file and an MP4 video. | MIT |
 | [Journey Map](../skills/journey-map/SKILL.md) | Map one persona's end-to-end experience with stages, touchpoints, emotions, and pain points. | MIT |
 | [Kinetic Typography](../skills/kinetic-typography/SKILL.md) | Use for kinetic typography requests such as “animate a headline”, “make a kinetic typography video”. | MIT |
 | [Kling AI Generate Image](../skills/kling-ai-generate-image/SKILL.md) | Use when writing Kling AI / 可灵 image prompts, generating posters/product stills, or editing images via text_to_image and image_to_image. _Needs: key:Kling, mcp:kling-ai._ | MIT |
@@ -413,7 +413,7 @@
 | [KPI Dashboard Design](../skills/kpi-dashboard-design/SKILL.md) | Choose metrics, views, and levels of detail for a decision dashboard. | MIT |
 | [Landing](../skills/landing/SKILL.md) | Use when asked for a premium single-file HTML landing page with 3D CSS, GSAP scroll effects and parallax. Locks positioning in a short intake, validates the palette with brand_palette_validator.py and the output with html_validator.py. | MIT |
 | [Landing Page](../skills/landing-page/SKILL.md) | Use when designing or rewriting a high-converting landing page (single-offer page) for SaaS/apps/services. Covers structure, layout patterns, conversion strategies, copywriting, SEO/AEO, and common pitfalls. | MIT |
-| [Landing Page Design](../skills/landing-page-design/SKILL.md) | Plan and build conversion-focused landing pages with intake, proof-based copy, explicit page structure, and the ELAYA visual system. | MIT |
+| [Landing Page Design](../skills/landing-page-design/SKILL.md) | Plans, builds and reviews conversion-focused landing pages around one offer, audience and primary action, with intake, proof-based copy, structure and fixed typography, spacing and tagline rules. | MIT |
 | [Latchshot Page Capture](../skills/latchshot-page-capture/SKILL.md) | Captures a public webpage as a validated local PNG, JPEG, or PDF through the hosted Latchshot service. _Needs: key:Latchshot._ | MIT |
 | [Law of Closure](../skills/law-of-closure/SKILL.md) | Apply the Law of Closure — the eye completes implied shapes from partial forms. | MIT |
 | [Law of Common Region](../skills/law-of-common-region/SKILL.md) | Apply the Law of Common Region — a shared container, background, or border groups elements regardless of spacing. | MIT |
@@ -432,7 +432,7 @@
 | [Liuguang Banlan UI](../skills/liuguang-banlan-ui/SKILL.md) | Builds two parameterized UI modes—流光溢彩白 (iridescent white) and 五彩斑斓黑 (colorful black)—with OKLCH, WebGL/CSS fallback, vision gating, screenshot QA, and total/per-color intensity reports. | CC-BY-4.0 |
 | [Loading States](../skills/loading-states/SKILL.md) | Design waiting experiences — spinners, skeletons, optimistic updates, and progressive reveal. | MIT |
 | [Localization Design](../skills/localization-design/SKILL.md) | Design for multiple languages, writing directions, and cultural contexts — text expansion, RTL mirroring, and locale formats. | MIT |
-| [Logo Animation](../skills/logo-animation/SKILL.md) | Use for logo animation requests such as “animate our logo”, “make a logo intro/stinger”. | MIT |
+| [Logo Animation](../skills/logo-animation/SKILL.md) | Animates an existing logo: it draws itself, builds up piece by piece or morphs, for a website, video intro, app start screen or loader, and ends on the still logo. | MIT |
 | [Logo Image Design](../skills/logo-image-design/SKILL.md) | Brand asset register: asset type, format, dimensions and aspect ratio, colour mode, background variant, clear space, approved and prohibited uses, rights owner and licence. | CC-BY-4.0 |
 | [Logo to Stickers](../skills/logo-to-stickers/SKILL.md) | Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories and separate transparent images. | MIT |
 | [Lookdev](../skills/lookdev/SKILL.md) | Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, pickers, drag handles) or an inline edit/highlight/comment annotation studio for prose & media, instead of guessing values or shipping a static comparison grid. | MIT |
@@ -663,7 +663,7 @@
 | [Two JS](../skills/two-js/SKILL.md) | Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback. | CC-BY-4.0 |
 | [Typography First](../skills/typography-first/SKILL.md) | Web and App implementation guide for Typography First Design. | CC-BY-4.0 |
 | [Typography Scale](../skills/typography-scale/SKILL.md) | Create a modular type scale with size, weight, and line-height relationships. | MIT |
-| [UI A11y](../skills/ui-a11y/SKILL.md) | Audit a component or page for accessibility issues and fix them | MIT |
+| [UI A11y](../skills/ui-a11y/SKILL.md) | Finds and fixes accessibility problems in the code of a component or page: contrast, keyboard use, focus, labels, alt text, target size and ARIA (WCAG 2.2 AA). | MIT |
 | [UI Component](../skills/ui-component/SKILL.md) | Generate a new UI component following the StyleSeed design conventions | MIT |
 | [UI Design](../skills/ui-design/SKILL.md) | Mandatory for any product's screens, a builder's too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look. | MIT |
 | [UI Design System](../skills/ui-design-system/SKILL.md) | Use when building a design system: tokens, component docs, responsive scales or developer handoff. Generates tokens with design_token_generator.py. | MIT |
@@ -724,8 +724,8 @@
 | [Web Animation View Transitions](../skills/web-animation-view-transitions/SKILL.md) | View Transitions API patterns - same-document transitions, cross-document navigation, shared element animations, pseudo-element styling, transition types. | MIT |
 | [Web Dataviz D3](../skills/web-dataviz-d3/SKILL.md) | D3.js data visualization — selections, data joins, scales, axes, shapes, transitions, force layouts, geo projections, framework integration. | MIT |
 | [Web Dataviz Recharts](../skills/web-dataviz-recharts/SKILL.md) | Recharts composable chart components - LineChart, BarChart, AreaChart, PieChart, ComposedChart, responsive sizing, custom tooltips, animations. | MIT |
-| [Web Design Guidelines](../skills/web-design-guidelines/SKILL.md) | Review a web interface for accessibility, interaction behavior, and usability. | MIT |
-| [Web Design Reviewer](../skills/web-design-reviewer/SKILL.md) | Inspects a running website for design, responsive, accessibility and layout issues and fixes them in code. | MIT |
+| [Web Design Guidelines](../skills/web-design-guidelines/SKILL.md) | Checks the code of a web page or component against a list of interface rules for accessibility, behavior and ease of use, and lists each problem by file and line. | MIT |
+| [Web Design Reviewer](../skills/web-design-reviewer/SKILL.md) | Opens a running website in a browser, takes screenshots at phone, tablet and desktop size, finds layout and design faults and fixes them in the code. | MIT |
 | [Web Design System](../skills/web-design-system/SKILL.md) | Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, spacing, radius, shadows and components, in light and dark. | MIT |
 | [Web Glassmorphism](../skills/web-glassmorphism/SKILL.md) | Use for glassmorphism requests such as “add a glassmorphism effect”, “frosted glass UI”. | MIT |
 | [Web Media Getter](../skills/web-media-getter/SKILL.md) | One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results with optional top-K download + attribution sidecar. The retrieval peer to local semantic search and generative media. _Needs: key:Giphy, key:Klipy._ | MIT |

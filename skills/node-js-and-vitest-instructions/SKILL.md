@@ -1,6 +1,6 @@
 ---
 name: node-js-and-vitest-instructions
-description: "Apply JavaScript project and Vitest conventions. Use for Node.js and Vitest projects."
+description: "Writes Node.js code in modern JavaScript (ES modules, async/await, few packages) together with Vitest tests that cover edge cases and errors. Use for any change in a Node.js project tested with Vitest: a new function, a script, a bug fix or missing tests, small ones too. Not for Jest, browser code or tests of React components."
 ---
 
 # Code Generation Guidelines

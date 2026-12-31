@@ -1,6 +1,6 @@
 ---
 name: skill-creator
-description: "Create and evaluate a portable skill folder with supporting resources. Use when you own the underlying instructions and can run representative evaluations."
+description: "Writes a new skill for an AI agent or improves an existing one: drafts the SKILL.md, tries it on test requests with and without the skill, and tunes its description. Use when a way of working should become a reusable skill, or a skill is not picked up, gives weak results or needs testing. For a quick first draft too. Not for a one-time prompt."
 ---
 
 # Skill Creator

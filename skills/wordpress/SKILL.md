@@ -1,6 +1,6 @@
 ---
 name: wordpress
-description: "Coding, security, i18n, and testing rules for WordPress plugins and themes. Use when writing or reviewing WordPress plugin or theme code."
+description: "Writes and reviews WordPress plugin and theme code for security, speed, translation, tests and the official coding standards, including the WordPress.org plugin directory rules. Use when writing or reviewing WordPress plugin or theme code, such as hooks, REST routes, blocks, settings pages, database queries or PHPUnit tests, or when preparing a plugin for the WordPress.org directory."
 ---
 
 # WordPress Development — Copilot Instructions

@@ -1,6 +1,6 @@
 ---
 name: research
-description: "Use for any research request that doesn't clearly match a research specialist ('research X', 'look into Y'). Routes with classifier.py to pulse, grants, litreview, syllabus, patent, dossier or deepread, or runs its own cited search."
+description: "Researches a question on the web and answers with cited sources, as a short brief in the chat or a Word document. Asks first what exactly you want to know. Use when asked to research, look into or find out about a topic, market, company or trend and the answer needs sources. Not for finding datasets or for a single quick fact."
 ---
 
 # Research — Hybrid Router + Fallback
@@ -251,3 +251,5 @@ All routing decisions + overrides also logged to `~/.research_sessions/<session>
 **Version:** 1.1.0
 **Source spec:** `megaprompts/13-research-megaprompt.md` (maintainer-local draft spec — gitignored, not present in the public repository)
 **Build pattern:** Path B (direct conversion). v1.1.0: bare-noun signals now ask instead of silent-routing; 5s auto-proceed affordance removed; context-economy trim per the 2026-06 newgen audit.
+
+<!-- Changed by Cheezer AI. -->

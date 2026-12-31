@@ -1,6 +1,6 @@
 ---
 name: react-19-test-patterns
-description: "Test React 19 behavior with compatible libraries. Use only when the application is on React 19."
+description: "Fixes React tests that break with React 19: act imports, Simulate to fireEvent, everything from react-dom/test-utils, call counts in StrictMode and act warnings. Use when tests fail after moving a project to React 19, or test files need changing for that upgrade, a single file too. Not for apps staying on React 18 or for bugs in the components themselves."
 ---
 
 # React 19 Test Migration Patterns
@@ -79,7 +79,7 @@ fireEvent.keyDown(element, { key: 'Enter', keyCode: 13 });
 
 ## 4. StrictMode Call Count Fixes
 
-React 19 StrictMode no longer double-invokes `useEffect` in development. Spy assertions counting effect calls must be updated.
+React 19 StrictMode still runs every effect twice in development (setup, cleanup, setup), as React 18 did, so a count of 2 for an effect stays right. What changes is the ref callback: it now runs twice when a component mounts.
 
 **Strategy  always measure, never guess:**
 ```bash
@@ -88,11 +88,11 @@ npm test -- --watchAll=false --testPathPattern="[filename]" --forceExit 2>&1 | g
 ```
 
 ```jsx
-// Before (React 18 StrictMode  effects ran twice):
-expect(mockFn).toHaveBeenCalledTimes(2);  // 1 call × 2 (strict double-invoke)
+// Effects on mount, the same in React 18 and 19 StrictMode:
+expect(effectSpy).toHaveBeenCalledTimes(2);  // do not lower it to 1
 
-// After (React 19 StrictMode  effects run once):
-expect(mockFn).toHaveBeenCalledTimes(1);
+// A ref callback that gets the node on mount: once in React 18 StrictMode, twice in React 19:
+expect(refSpy.mock.calls.filter(([node]) => node)).toHaveLength(2);
 ```
 
 ```jsx

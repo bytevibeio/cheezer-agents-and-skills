@@ -1,6 +1,6 @@
 ---
 name: git-commit
-description: 'Use this skill when the user wants to make a Git commit or split changes into more than one commit. Also use it when the user types "/commit" or asks for a conventional commit. The skill examines the diff, stages the related files, writes a Conventional Commits message, and runs git commit. Do not use it when the user wants only a commit message and no commit. Do not use it to push, open a pull request, rebase, or change the commit history.'
+description: "Makes a Git commit in Conventional Commits format from the diff, staging the right files; merges, cherry-picks and reverts keep the message Git prepared. Use when someone wants to save changes as a Git commit, split work into commits, or finish a merge, cherry-pick or revert with a commit. Not for writing only a commit message, pushing or editing history."
 license: MIT
 compatibility: 'Requires Git. The `--resolved` option of `git add` requires Git 2.56 or later. Older versions use the fallback in step 3.'
 allowed-tools: shell(git:*)
@@ -161,3 +161,5 @@ git status --porcelain
 - If a hook fails, Git does not make the commit. Fix the problem, stage the files again, and run the same `git commit` command again. Do not use `--amend`, because it changes the previous commit.
 - Do not change the commit history unless the user tells you to. Do not use `git reset --hard`, `git rebase`, or the experimental `git history` command.
 - Do not push unless the user tells you to. Do not force push to the default branch.
+
+<!-- Changed by Cheezer AI. -->

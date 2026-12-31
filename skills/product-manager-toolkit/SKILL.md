@@ -1,6 +1,6 @@
 ---
 name: "product-manager-toolkit"
-description: "PM toolkit: RICE prioritization, customer interview synthesis, PRDs and go-to-market. Use whenever the user asks what to build next, to rank features, write a PRD or sum up interview notes."
+description: "Ranks features, summarizes customer interviews and drafts product requirement documents, using RICE scoring with CSV, JSON or plain-text output. Use when deciding what to build next, ranking feature ideas, writing a product spec (PRD) or making sense of customer interview notes. Not for engineering estimates or launch plans."
 ---
 
 # Product Manager Toolkit

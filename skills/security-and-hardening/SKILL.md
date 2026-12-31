@@ -1,6 +1,6 @@
 ---
 name: security-and-hardening
-description: Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integrations. Use when building any feature that accepts untrusted data, manages user sessions, or interacts with third-party services.
+description: "Makes web application code safe while it is written or changed: login, sessions, input checks, file uploads, webhooks, access rights, secrets and rate limits. Use when code takes user input, logs people in, stores personal or payment data or calls outside services, or to close holes such as SQL injection or XSS. One endpoint or form too."
 risk: critical
 license: MIT
 ---

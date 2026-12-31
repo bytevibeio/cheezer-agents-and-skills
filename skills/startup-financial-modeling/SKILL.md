@@ -1,6 +1,6 @@
 ---
 name: startup-financial-modeling
-description: "Construct projections with explicit assumptions and scenarios. Use for internal planning with validated assumptions and financial inputs."
+description: "Builds 3-5 year startup financial models covering revenue projections, cost structures, cash flow, headcount, scenarios and fundraising. Use when you need a 3-5 year financial model for a startup, or want to develop or validate assumptions about revenue, costs, hiring or funding."
 ---
 
 # Startup Financial Modeling

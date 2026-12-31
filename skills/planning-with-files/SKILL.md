@@ -1,7 +1,7 @@
 ---
 name: planning-with-files
 version: "2.1.2"
-description: Implements Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md. Use when starting complex multi-step tasks, research projects, or any task requiring >5 tool calls.
+description: "Keeps the plan, findings and progress of a long job in three Markdown files in the project, so that nothing is lost when the chat gets full or starts again. Use when starting a job with several steps or phases: a migration, a larger build or research over many sources, or when picking such a job up again. Not for quick questions or edits to one file."
 user-invocable: true
 allowed-tools:
   - Read
@@ -209,3 +209,5 @@ Helper scripts for automation:
 | Start executing immediately | Create plan file FIRST |
 | Repeat failed actions | Track attempts, mutate approach |
 | Create files in skill directory | Create files in your project |
+
+<!-- Changed by Cheezer AI. -->

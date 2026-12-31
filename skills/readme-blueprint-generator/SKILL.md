@@ -1,6 +1,6 @@
 ---
 name: readme-blueprint-generator
-description: 'Intelligent README.md generation prompt that analyzes project documentation structure and creates comprehensive repository documentation. Scans .github/copilot directory files and copilot-instructions.md to extract project information, technology stack, architecture, development workflow, coding standards, and testing approaches while generating well-structured markdown documentation with proper formatting, cross-references, and developer-focused content.'
+description: "Writes a README.md for a repository from the documents it already has: tech stack, architecture, folders, workflow, coding standards and tests. Use when a repository needs a README, or a fuller one, and has notes on its architecture and standards, above all Copilot files in .github. For small repositories too. Not for API docs or for one changed line."
 ---
 
 # README Generator Prompt
@@ -76,3 +76,5 @@ Format the README with proper Markdown, including:
 - Badges for build status, version, etc. if information is available
 
 Keep the README concise yet informative, focusing on what new developers or users would need to know about the project.
+
+<!-- Changed by Cheezer AI. -->

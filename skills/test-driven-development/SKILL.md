@@ -1,6 +1,6 @@
 ---
 name: test-driven-development
-description: "Use a failing test to guide a small implementation and then refactor. Use when the task calls for test-first work and a runnable test suite is available."
+description: "Builds a feature or fixes a bug test-first: writes one failing test, watches it fail, adds just enough code to pass, tidies up and runs the whole test suite. Use when adding a function or behavior or fixing a bug in code that can be tested, small changes too, or when asked for TDD, red-green or a test first. Not for quick prototypes or config files."
 ---
 
 # Test-Driven Development (TDD)

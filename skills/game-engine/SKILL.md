@@ -1,6 +1,6 @@
 ---
 name: game-engine
-description: 'Expert skill for building web-based game engines and games using HTML5, Canvas, WebGL, and JavaScript. Use when asked to create games, build game engines, implement game physics, handle collision detection, set up game loops, manage sprites, add game controls, or work with 2D/3D rendering. Covers techniques for platformers, breakout-style games, maze games, tilemaps, audio, multiplayer via WebRTC, and publishing games.'
+description: "Builds web-based 2D and 3D games and game engines with JavaScript, HTML5 Canvas, WebGL, and frameworks including Phaser, Three.js, Babylon.js, and A-Frame. Use when making a web game or game engine, or adding game loops, physics, collision, sprites, tilemaps, controls, audio, multiplayer, 2D or 3D rendering to one. Needs a modern browser with Canvas or WebGL support."
 ---
 
 # Game Engine Skill
@@ -137,3 +137,5 @@ Detailed reference material is available in the `references/` folder. Consult th
 | Performance is poor | Profile with browser dev tools, reduce draw calls, use object pooling, and optimize asset sizes |
 | Touch controls are unresponsive | Prevent default touch behavior and handle touch events separately from mouse events |
 | WebGL context lost | Handle the `webglcontextlost` event and restore state on `webglcontextrestored` |
+
+<!-- Changed by Cheezer AI. -->

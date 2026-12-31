@@ -1,9 +1,6 @@
 ---
 name: telegram-bot-builder
-description: Expert in building Telegram bots that solve real problems - from
-  simple automation to complex AI-powered bots. Covers bot architecture, the
-  Telegram Bot API, user experience, monetization strategies, and scaling bots
-  to thousands of users.
+description: "Builds Telegram bots for automation and AI chat, using the Telegram Bot API, Node.js or Python, inline keyboards, Stars payments and webhooks. Use when someone wants a Telegram bot, chatbot or auto-reply bot, or needs buttons, Stars payments, a webhook, or fixes for bot errors and rate limits. Not for building a Mini App on its own."
 risk: critical
 license: Apache-2.0
 ---

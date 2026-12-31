@@ -1,6 +1,6 @@
 ---
 name: documentation-update-instructions
-description: "Keep interface and setup documentation aligned with code changes. Use when a change affects documented behavior."
+description: "Updates the README, API docs, setup guide, config examples and changelog after a code change, so that they describe what the code does now. Use when an endpoint, option, environment variable, command or install step was added, renamed or removed, or the docs are out of date. For one changed line too. Not for writing a new README from nothing."
 ---
 
 # Update Documentation on Code Change

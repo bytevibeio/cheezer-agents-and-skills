@@ -1,6 +1,6 @@
 ---
 name: draft-nda
-description: "Draft a detailed Non-Disclosure Agreement between two parties covering information types, jurisdiction, and clauses needing legal review. Use when creating confidentiality agreements or preparing an NDA for a partnership."
+description: "Writes a plain-language Non-Disclosure Agreement with a summary, full draft and customization notes, flagging clauses that need legal review. Use when someone needs a confidentiality agreement, secrecy pact or NDA drafted for a business deal, partnership or merger. Not for legal advice."
 ---
 # NDA (Non-Disclosure Agreement) Drafting
 
@@ -158,3 +158,5 @@ Guidance on:
 - Consider mutual vs. one-way requirements
 - Think about duration: How long should the information be protected?
 - Always have an attorney review before any party signs
+
+<!-- Changed by Cheezer AI. -->

@@ -1,6 +1,6 @@
 ---
 name: secrets-detection
-description: Finds hardcoded secrets in any project — API keys (AWS, GitHub, Google, Stripe, Slack), passwords, tokens, private keys, JWTs, database URLs with credentials. Runs a fast regex scan, then triages matches to remove false positives and checks .env/git hygiene. Use when auditing a codebase for leaked credentials or before committing/publishing a repo.
+description: "Finds hardcoded API keys, passwords, tokens, private keys and database URLs in code, then filters out false positives and checks git history and developer tool files. Use when checking a codebase or repository for leaked passwords, API keys, tokens or private keys before committing or publishing. Not for scanning running systems."
 license: MIT
 ---
 

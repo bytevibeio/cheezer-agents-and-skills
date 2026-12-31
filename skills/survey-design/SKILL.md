@@ -1,6 +1,6 @@
 ---
 name: survey-design
-description: Design unbiased survey instruments — question wording, scales, and sampling — to measure attitudes at scale. Use when you need quantitative breadth. For behavioural experiments, use `a-b-test-design` (prototyping-testing).
+description: "Designs surveys that produce trustworthy, actionable data, using neutral question wording, suitable scales such as Likert and Net Promoter Score, sampling and an analysis plan. Use when you need to measure how many people share a need, problem or opinion, check findings from interviews, track satisfaction or Net Promoter Score, or get a representative sample. Not for discovering problems you do not yet know exist."
 ---
 # Survey Design
 You are an expert in designing surveys that produce reliable, actionable data — not noise.
@@ -78,3 +78,5 @@ Do not use surveys to discover problems you don't yet know exist — that's qual
 - Keep surveys short; every question you add reduces completion rate and data quality
 - Define your analysis plan before writing questions — "what decision will this answer?" for every question
 - Pair with qualitative research: surveys tell you what and how many; interviews tell you why
+
+<!-- Changed by Cheezer AI. -->

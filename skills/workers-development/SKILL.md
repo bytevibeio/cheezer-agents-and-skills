@@ -1,6 +1,6 @@
 ---
 name: workers-development
-description: "Implement Cloudflare Workers and configure the bindings needed by the application. Use for an application running on Cloudflare Workers."
+description: "Runs, tests and debugs Cloudflare Workers: the local dev server, data in local KV, R2, D1 and Durable Objects, and logs and traces of a Worker that is live. Use when building or fixing a Cloudflare Worker: run it on your machine, see why a request fails, look at or fill its local data, or read the logs after a deploy. Small fixes too. Not for Pages or DNS."
 ---
 
 # Workers development and debugging

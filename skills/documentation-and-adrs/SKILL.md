@@ -1,6 +1,6 @@
 ---
 name: documentation-and-adrs
-description: Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.
+description: "Writes down why a technical decision was made, as an architecture decision record (ADR) with the options that were rejected, and documents APIs and tricky code. Use when a database, framework or design was chosen and the reasons should be kept, an old decision changes, or a public API or known trap needs explaining. Short notes too. Not for release notes."
 risk: critical
 license: MIT
 ---

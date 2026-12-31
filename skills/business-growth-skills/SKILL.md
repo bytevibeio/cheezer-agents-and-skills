@@ -1,6 +1,6 @@
 ---
 name: "business-growth-skills"
-description: "Use when a growth request needs routing between customer-success-manager, sales-engineer, revenue-operations, contract-and-proposal-writer and support-ops."
+description: "Picks the right skill for a question about customers or sales: account health and churn, RFP answers, sales forecast, proposals and contracts, or support staffing. Use when a request about keeping customers, winning deals or growing sales is broad or touches several of these, and it is unclear where to start. Not for one clear task or for financial projections."
 license: MIT
 metadata:
   version: 2.9.0

@@ -1,6 +1,6 @@
 ---
 name: code-review-excellence
-description: Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing while maintaining team morale. Use when reviewing pull requests, establishing review standards, or mentoring developers.
+description: "Helps people review code well: clear and friendly comments, what blocks a merge and what does not, a review order, checklists, and what to do when the author disagrees. Use when writing or rewording review comments, setting review rules for a team, teaching a junior through a review, speeding up slow reviews, or giving a pull request a clear verdict."
 ---
 
 # Code Review Excellence
@@ -264,3 +264,5 @@ When author disagrees with your feedback:
 
 ✅ Approve after addressing required changes
 ```
+
+<!-- Changed by Cheezer AI. -->

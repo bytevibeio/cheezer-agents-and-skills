@@ -1,6 +1,6 @@
 ---
 name: verification-before-completion
-description: "Rerun relevant checks and inspect their results before reporting completion. Use when success can be checked with commands or another observable result."
+description: "Checks that work is really done before anyone says so: runs the tests, build or linter again, reads the whole output and reports what passed and what failed. Use for the last step of any code change, small ones too: before saying it is fixed or done, before a commit or pull request, or when asked if it really works. Not for finding the cause of a bug."
 ---
 
 # Verification Before Completion

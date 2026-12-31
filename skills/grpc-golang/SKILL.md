@@ -1,6 +1,6 @@
 ---
 name: grpc-golang
-description: "Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure service-to-service transport."
+description: "Builds gRPC services in Go with Protobuf contracts, Buf linting, mTLS, streaming and OpenTelemetry tracing, metrics and logging. Use when building or changing a Go gRPC service, or for its Protobuf contracts, streaming, mTLS or tracing. Not for REST-only APIs, service mesh routing, or legacy .proto files that must change without a new version."
 risk: safe
 license: MIT
 ---

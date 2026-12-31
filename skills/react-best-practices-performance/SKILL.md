@@ -1,6 +1,6 @@
 ---
 name: react-best-practices-performance
-description: "Review React and Next.js rendering, data loading, and bundle performance. Use on React or Next.js code when performance or framework conventions matter."
+description: "Makes React and Next.js apps faster: fewer re-renders, smaller bundles, data loaded in parallel and quicker server rendering, with a code example for each rule. Use when a React or Next.js page loads slowly, typing or scrolling lags, the bundle is too big or requests wait for each other, or to check a component for speed. One component too. Not for other frameworks."
 ---
 
 # Vercel React Best Practices

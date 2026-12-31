@@ -1,6 +1,6 @@
 ---
 name: hyperliquid
-description: "Read live Hyperliquid mainnet data via the ChainGPT plugin. Markets / mids / orderbook / wallet account state / fills / funding-rate history. Use for perp position monitoring, market scanning, account auditing, and funding-rate analysis. Read-only in v1.6 — signed order placement (EIP-712 L1 actions) is a follow-up. Triggers: hyperliquid, hl, perps, perpetual, funding rate, orderbook, my positions on hyperliquid, leverage trading, BTC perp, ETH perp."
+description: "Returns live Hyperliquid prices, order books, funding rates, wallet positions, margin and fills through the ChainGPT plugin; read-only in version 1.6, so no orders. Use when checking open Hyperliquid positions, prices, buy and sell offers or funding rates. Not for placing or cancelling orders, swaps, lending, staking or data outside Hyperliquid."
 ---
 
 # ChainGPT Hyperliquid Skill
@@ -70,3 +70,5 @@ Combine: take the asset list from `_markets`, the prices from `_mids`. The two c
 ## Credit accounting
 
 All Hyperliquid reads cost 0 ChainGPT credits — the API is free. The credit funnel comes from upstream calls (research, news, signals, audit) the user makes around Hyperliquid trading decisions.
+
+<!-- Changed by Cheezer AI. -->

@@ -1,6 +1,6 @@
 ---
 name: cv-generator
-description: "Generate professional, ATS-optimized CVs for FlowCV, Canva, Google Docs, or Word. Handles multi-source merging, JD targeting, seniority adaptation, and humanized rewriting. Outputs paste-ready text with an ATS flaw report and improvement suggestions."
+description: "Produces a paste-ready CV that applicant tracking systems can read, formatted for FlowCV, Canva, Google Docs or Word, with a flaw report. Use when you want a CV built from LinkedIn, GitHub or a portfolio, an existing CV tailored to a job description, or a draft improved and prepared for FlowCV, Canva, Google Docs or Word. Not for inventing jobs, skills or numbers you do not have."
 category: content
 risk: safe
 user-invokable: true

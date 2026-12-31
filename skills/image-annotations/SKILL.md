@@ -1,6 +1,6 @@
 ---
 name: image-annotations
-description: 'Annotate screenshots, diagrams, and images with callout rectangles, arrows, labels, and color-coded highlights using PIL. Includes rules for animated GIF annotations with timing and pacing.'
+description: "Draws boxes, arrows, labels and highlights on a screenshot, diagram or other image with Python, also on the frames of a GIF, so that people see where to look. Use when a picture needs marking up: point to a button, frame a bug, label parts of a diagram, or show before and after in a pull request. One arrow too. Not for changing the interface itself or making new pictures."
 ---
 
 # Image Annotations
@@ -599,3 +599,5 @@ for frame_idx in range(total_frames):
 - PIL text rendering is basic — no rich text, no markdown
 - Animated GIF annotations require frame-by-frame processing which can be slow for long recordings
 - Algorithmic placement works best with 2-6 annotations; more than that may produce crowded results
+
+<!-- Changed by Cheezer AI. -->

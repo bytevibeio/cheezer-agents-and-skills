@@ -1,6 +1,6 @@
 ---
 name: finetune-llm
-description: "Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke test, train instrumented, verify with a neutral evaluator."
+description: "Produces a fine-tuned LLM adapter that fits the measured GPU memory, with held-out loss and provenance, using LoRA, QLoRA, Unsloth, TRL, Soup or MLX. Use for fine-tuning, LoRA or QLoRA training of a model on your own data, fitting one to a given GPU, or fixing out-of-memory crashes, flat loss or a run that ended too fast. Not for serving a model."
 category: engineering
 risk: critical
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: social-evidence-research
-description: "Gather audience evidence and examples for content planning. Use for content research with approved sources and current platform context."
+description: "Reads public social posts, threads and comments, on Reddit or elsewhere, and reports what people really say, with every claim linked to the post it comes from. Use when you want to know what people complain about, wish for or ask on social media, in their own words, before planning content, or to check such a report. Read-only. Not for posting or follower numbers."
 ---
 
 # Social Evidence Research

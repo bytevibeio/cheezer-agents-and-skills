@@ -1,6 +1,6 @@
 ---
 name: chartquery-mcp
-description: "Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (ZPL, TSC, EPL) as images through ChartQuery's MCP server. Use when the user chooses ChartQuery."
+description: "Renders charts, Mermaid and other diagrams, QR codes, barcodes and printer labels (ZPL, TSC, EPL) as images through a connected ChartQuery account. Use when somebody names ChartQuery, or its tools are connected and a chart, QR code, barcode or label is wanted as an image. Needs an API key and uses credits. Not for posters or artwork."
 category: mcp
 risk: critical
 tags: [mcp, charts, diagrams, qr-code, barcode, zpl, labels]

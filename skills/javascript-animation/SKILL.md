@@ -1,6 +1,6 @@
 ---
 name: "javascript-animation"
-description: "Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation with no image assets”."
+description: "Makes a short animated film whose frames are all drawn by JavaScript on a canvas, with no image files or libraries, as one HTML file and an MP4 video. Use when somebody wants an animated story, explainer or hand-drawn looking clip made purely in code, or an animated picture book of their photos. Not for AI or filmed video, charts from data, 3D or website effects."
 risk: "critical"
 license: "MIT"
 ---

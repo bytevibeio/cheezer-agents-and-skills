@@ -1,14 +1,6 @@
 ---
 name: backtest
-description: >-
-  Backtests a rule-based trading strategy on Chord's stored candles: supertrend, EMA cross, RSI mean reversion,
-  Donchian breakout or buy and hold, long, short or both, with optional stop-loss, take-profit, leverage and fee.
-  Covers any Hyperliquid perp (BTC, ETH, SOL, HYPE, kPEPE...) and FX and metals from Dukascopy (EURUSD, USDJPY, gold,
-  silver and more), on 1m to 1d bars. Returns total return, CAGR, max drawdown, Sharpe, win rate, profit factor and
-  exposure next to buy and hold, the assumptions, a trade summary or every trade, and the equity curve as CSV. Use
-  when the user asks to backtest or test a strategy or indicator, how supertrend or an EMA cross did on a coin or a
-  currency, or to compare a rule with holding. Not for stocks or on-chain tokens without a perp, live signals, or
-  advice on what to trade. Read only; never trades.
+description: "Reports return, drawdown, win rate and Sharpe against buy and hold for a supertrend, EMA cross, RSI or Donchian strategy, on Chord's stored Hyperliquid perp, FX and metals candles. Needs a free Chord API key. Use when someone wants to backtest a supertrend, EMA cross, RSI or Donchian rule on a coin, currency, gold or silver, or compare it with holding. Not for other custom rules, stocks, live trading or trade advice."
 license: MIT
 compatibility: Needs python3 and HTTPS to api.getchord.xyz. Set CHORD_API_KEY (free at chordsi.xyz/me).
 metadata:

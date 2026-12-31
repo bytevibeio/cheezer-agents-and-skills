@@ -20,7 +20,7 @@
 | [Avoid AI Writing](../skills/avoid-ai-writing/SKILL.md) | Audits and rewrites prose to remove machine-sounding patterns while preserving the author's voice. | MIT |
 | [Azure AI Translation Document Py](../skills/azure-ai-translation-document-py/SKILL.md) | Azure AI Document Translation SDK for batch translation of documents with format preservation. _Needs: key:Azure._ | MIT |
 | [Azure AI Translation TS](../skills/azure-ai-translation-ts/SKILL.md) | Text and document translation with REST-style clients. _Needs: key:Azure._ | MIT |
-| [Blog Anti Patterns](../skills/blog-anti-patterns/SKILL.md) | Checks software blog posts against common anti-patterns and gives fixes with before-and-after examples. | MIT |
+| [Blog Anti Patterns](../skills/blog-anti-patterns/SKILL.md) | Checks a blog post about software for what makes readers leave: a slow opening, unexplained terms, links in place of explanations, stiff language, and shows fixes. | MIT |
 | [Blog Writing Guide](../skills/blog-writing-guide/SKILL.md) | This skill enforces Sentry's blog writing standards across every post — whether you're helping an engineer write their first blog post or a marketer draft a product announcement. | Apache-2.0 |
 | [Bluebook Writing](../skills/bluebook-writing/SKILL.md) | Write design-reading books and articles in plain language with a two-layer skeleton: a zero-terminology everyday story first, then the professional layer with formal names, mechanisms, boundaries, and costs. | MIT |
 | [Brain to Docs](../skills/brain-to-docs/SKILL.md) | Interview the user to turn project vision and decisions into README and ADR documentation. | MIT |
@@ -54,7 +54,7 @@
 | [Content Research and Sourcing](../skills/content-research-and-sourcing/SKILL.md) | Verifies statistics and citations in a draft, tracing claims to primary sources before publishing. | MIT |
 | [Content Research Writer](../skills/content-research-writer/SKILL.md) | Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership. | Apache-2.0 |
 | [Convert Plaintext to MD](../skills/convert-plaintext-to-md/SKILL.md) | Convert a text-based document to markdown following instructions from prompt, or if a documented option is passed, follow the instructions for that option. | MIT |
-| [Create a README](../skills/create-a-readme/SKILL.md) | Explain project purpose, setup, usage, and support entry points. | MIT |
+| [Create a README](../skills/create-a-readme/SKILL.md) | Writes a README for a repository after reading the whole project: what it is for, how to install, set up and use it, in short, clean GitHub Markdown. | MIT |
 | [Create ADR](../skills/create-adr/SKILL.md) | Creates Architecture Decision Records that capture the context, decision, and consequences of architectural choices. | CC-BY-4.0 |
 | [Create Architectural Decision Record](../skills/create-architectural-decision-record/SKILL.md) | Create an Architectural Decision Record (ADR) document for AI-optimized decision documentation. | MIT |
 | [Create LLMs](../skills/create-llms/SKILL.md) | Create an llms.txt file from scratch based on repository structure following the llms.txt specification at https://llmstxt.org/ | MIT |
@@ -94,12 +94,12 @@
 | [Document App](../skills/document-app/SKILL.md) | 'Document the app': write or refresh an app's system docs from its code. 'Are the docs right?': check mode, which only reports where docs and code disagree. | MIT |
 | [Document Why an Automation Exists](../skills/document-why-an-automation-exists/SKILL.md) | Use when an automation's purpose is not obvious from its code and a new reader cannot tell if it is safe to change. Records the why, the owner, and the blast radius next to the job. | MIT |
 | [Documentation](../skills/documentation/SKILL.md) | Documentation generation workflow covering API docs, architecture docs, README files, code comments, and technical writing. | MIT |
-| [Documentation and ADRs](../skills/documentation-and-adrs/SKILL.md) | Records decisions and documentation. | MIT |
+| [Documentation and ADRs](../skills/documentation-and-adrs/SKILL.md) | Writes down why a technical decision was made, as an architecture decision record (ADR) with the options that were rejected, and documents APIs and tricky code. | MIT |
 | [Documentation Generation Doc Generate](../skills/documentation-generation-doc-generate/SKILL.md) | Generate API, architecture or user documentation from current code and tests; validate examples and label gaps without inventing behavior or deploying a site. | MIT |
 | [Documentation Sync Audit](../skills/documentation-sync-audit/SKILL.md) | Compare repository behavior and documentation to find stale guidance. | MIT |
 | [Documentation Template](../skills/documentation-template/SKILL.md) | Generate a reusable documentation scaffold for components, patterns, or guidelines. | MIT |
 | [Documentation Templates](../skills/documentation-templates/SKILL.md) | Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation. | MIT |
-| [Documentation Update Instructions](../skills/documentation-update-instructions/SKILL.md) | Keep interface and setup documentation aligned with code changes. | MIT |
+| [Documentation Update Instructions](../skills/documentation-update-instructions/SKILL.md) | Updates the README, API docs, setup guide, config examples and changelog after a code change, so that they describe what the code does now. | MIT |
 | [Documentation Writer](../skills/documentation-writer/SKILL.md) | Plan and draft user or developer documentation. | MIT |
 | [Draft a Customer Facing Incident Message](../skills/draft-a-customer-facing-incident-message/SKILL.md) | Use when writing the customer-visible notice for an outage. Keeps to plain language, owns the impact, avoids speculation and internal jargon, and commits to the next update time. | MIT |
 | [Drafting](../skills/ac-drafting/SKILL.md) | Guides starting a new document from a brief and answer-first outline through the first full draft. | MIT |
@@ -201,7 +201,7 @@
 | [Portable Writing Profile](../skills/portable-writing-profile/SKILL.md) | Turn your own samples into a short, reusable style guide. Test it in a fresh chat so a joke, a date or someone else’s experience stays in its original context. | MIT |
 | [Presentations](../skills/presentations/SKILL.md) | Create, edit, and check structured slide decks. | Apache-2.0 |
 | [Presenting Conference Talks](../skills/presenting-conference-talks/SKILL.md) | Generates conference presentation slides (Beamer LaTeX PDF and editable PPTX) from a compiled paper with speaker notes and talk script. | MIT |
-| [Professional Proofreader](../skills/professional-proofreader/SKILL.md) | Use when a user asks to "proofread", "review and correct", "fix grammar", "improve readability while keeping my voice", and to proofread a document file and save an updated version. | MIT |
+| [Professional Proofreader](../skills/professional-proofreader/SKILL.md) | Corrects spelling, grammar, punctuation and unclear sentences in a text or document, keeps the voice of the writer and lists what was changed. | MIT |
 | [Project Material Onboarding](../skills/project-material-onboarding/SKILL.md) | Decompose mixed project materials (code, docs, PDF/Excel/PPT) into a sourced overview and a goal-driven three-tier learning path, then teach it interactively. | MIT |
 | [Project Workflow Analysis Blueprint Generator](../skills/project-workflow-analysis-blueprint-generator/SKILL.md) | Generates technology-agnostic prompts that document end-to-end application workflows and implementation blueprints. | MIT |
 | [Proposal Writing](../skills/ac-proposal-writing/SKILL.md) | Writes proposals, RFP responses with compliance matrices and win themes, grant narratives, cover letters, personal statements and admissions essays. | MIT |
@@ -209,7 +209,7 @@
 | [Quality Documentation Manager](../skills/quality-documentation-manager/SKILL.md) | Use for QMS document control: numbering, versioning, change control or 21 CFR Part 11 e-signatures. Validates documents with document_validator.py and tracks versions with document_version_control.py. | MIT |
 | [Quantify Claims with Numbers](../skills/quantify-claims-with-numbers/SKILL.md) | Use when a report leans on adjectives like fast, many, or significant. Replace each vague quantity with a measured number, a unit, and a comparison baseline. | MIT |
 | [README](../skills/readme/SKILL.md) | You are an expert technical writer creating comprehensive project documentation. Write an accurate README sized to the project and task, with verified setup instructions and links to detailed references. | MIT |
-| [README Blueprint Generator](../skills/readme-blueprint-generator/SKILL.md) | Generates a comprehensive README.md from project documentation, including stack, architecture, workflow, and coding standards. | MIT |
+| [README Blueprint Generator](../skills/readme-blueprint-generator/SKILL.md) | Writes a README.md for a repository from the documents it already has: tech stack, architecture, folders, workflow, coding standards and tests. | MIT |
 | [README Polish](../skills/readme-polish/SKILL.md) | Upgrades an existing README to match leading repos, rewriting its hero and information hierarchy with a lint gate. | MIT |
 | [README Standard](../skills/readme-standard/SKILL.md) | House README standard: structure, badge row, tone, per-archetype templates, and verification gates for steipete/openclaw repos. | MIT |
 | [Related Work Writing](../skills/related-work-writing/SKILL.md) | Use when writing or auditing the Related Work section. Organises prior work by axis rather than chronology, builds the asymptotic comparison table with an "Ours" row, writes the bridge and "Our work" paragraphs, and checks every characterisation of prior work against its source. | MIT |
@@ -292,7 +292,7 @@
 | [Wiki QA](../skills/wiki-qa/SKILL.md) | Answer repository questions grounded entirely in source code evidence. | MIT |
 | [Wiki VitePress](../skills/wiki-vitepress/SKILL.md) | Transform generated wiki Markdown files into a polished VitePress static site with dark theme and interactive Mermaid diagrams. | MIT |
 | [Wiki YYLO](../skills/wiki-yylo/SKILL.md) | Use YYLO Ledger wiki Records as durable project knowledge. Search before creating, classify information correctly, and make revision-safe Markdown updates without editing Ledger storage directly. | MIT |
-| [Word Documents](../skills/word-documents/SKILL.md) | Create, inspect, and edit Word documents. | Apache-2.0 |
+| [Word Documents](../skills/word-documents/SKILL.md) | Creates, reads and edits Word documents (DOCX files), including comments and tracked changes, and turns the result into page images to check how it looks. | Apache-2.0 |
 | [Work Humanizer](../skills/work-humanizer/SKILL.md) | 'Make this sound human', 'less AI': edit AI-sounding work writing so a careful person could have written it, without changing what it says. | MIT |
 | [Write a Design Doc](../skills/write-a-design-doc/SKILL.md) | Use when proposing a non-trivial system change that needs review before build. Frames the problem, options with costs, the chosen design, and the risks, for a reviewer to attack. | MIT |
 | [Write a First Week Runbook for Oncall](../skills/write-a-first-week-runbook-for-oncall/SKILL.md) | Use when a new on-call engineer must act before they know the system. Maps each alert to a first safe action, a copy-paste command, and an escalation path, so nothing on the first shift depends on memory. | MIT |
@@ -308,7 +308,7 @@
 | [Write an Annotated Code Walkthrough](../skills/write-an-annotated-code-walkthrough/SKILL.md) | Use when introducing a subsystem to a reader. Writes an ordered hop-by-hop path through named files with line anchors and one paragraph per hop, so a newcomer can follow execution instead of guessing where to start. | MIT |
 | [Write in My Voice](../skills/write-in-my-voice/SKILL.md) | Draft a Twitter or LinkedIn post that sounds like the person asking, from posts they already wrote. | MIT |
 | [Write Terse Action Oriented Copy](../skills/write-terse-action-oriented-copy/SKILL.md) | Use when UI text is verbose or vague. Cuts labels, buttons and errors to the shortest string that keeps the action unambiguous, and sets a length budget per surface. | MIT |
-| [Writing Docs](../skills/writing-docs/SKILL.md) | Guides for writing and editing Remotion documentation. | Apache-2.0 |
+| [Writing Docs](../skills/writing-docs/SKILL.md) | Writes and edits pages of the Remotion documentation: MDX files, sidebar entry, type-checked code examples, demos and preview cards in the style of that project. | Apache-2.0 |
 | [Writing Guidelines](../skills/writing-guidelines/SKILL.md) | Review docs/prose for Writing Guidelines compliance. | MIT |
 | [Writing Standards](../skills/ac-writing-standards/SKILL.md) | Reference naming style guides, standards, and reporting guidelines and their editions, plus editorial done criteria. | MIT |
 | [Writing Style and Tone](../skills/writing-style-and-tone/SKILL.md) | Edits and writes copy for style, tone, rhythm, and specificity so it sounds human and fits the brand voice. | MIT |

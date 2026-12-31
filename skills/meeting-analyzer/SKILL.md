@@ -1,6 +1,6 @@
 ---
 name: meeting-analyzer
-description: "Use when the user shares meeting transcripts (.vtt, .srt, .txt, Otter, Granola, Zoom) or asks how they come across in meetings. Measures speaking ratio, filler words and avoidance patterns and gives coaching."
+description: "Turns meeting transcripts into a feedback report on speaking time, filler words, directness and facilitation for English speech, from VTT, SRT, TXT, DOCX or JSON. Use when someone asks how they came across in a meeting, whether they talk too much or interrupt, or wants feedback on filler words and directness. Not for live meeting notes."
 ---
 
 # Meeting Insights Analyzer
@@ -253,3 +253,5 @@ Recommend `YYYY-MM-DD - Meeting Name.ext` naming convention for easy chronologic
 | `project-management/scrum-master` | Agile ceremonies — pairs with meeting-analyzer for retro quality |
 | `project-management/confluence-expert` | Store meeting analysis outputs as Confluence pages |
 | `c-level-advisor/executive-mentor` | Executive communication coaching — complementary perspective |
+
+<!-- Changed by Cheezer AI. -->

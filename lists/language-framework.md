@@ -262,13 +262,13 @@
 | [Graal](../skills/graal/SKILL.md) | Build, configure, and troubleshoot GraalVM Native Image applications. | UPL-1.0 |
 | [GraphQL](../skills/graphql/SKILL.md) | GraphQL gives clients exactly the data they need - no more, no less. One endpoint, typed schema, introspection. But the flexibility that makes it powerful also makes it dangerous. Without proper controls, clients can craft queries that bring down your server. | Apache-2.0 |
 | [GraphQL Schema](../skills/graphql-schema/SKILL.md) | GraphQL queries, mutations, and code generation patterns. | MIT |
-| [gRPC Golang](../skills/grpc-golang/SKILL.md) | Build production-ready gRPC services in Go with mTLS, streaming, and observability. | MIT |
+| [gRPC Golang](../skills/grpc-golang/SKILL.md) | Builds gRPC services in Go with Protobuf contracts, Buf linting, mTLS, streaming and OpenTelemetry tracing, metrics and logging. | MIT |
 | [Guidance](../skills/guidance/SKILL.md) | Control LLM output with regex and grammars, guarantee valid JSON/XML/code generation, enforce structured formats, and build multi-step workflows with Guidance - Microsoft Research's constrained generation framework | MIT |
 | [Holoscan Install Wheel](../skills/holoscan-install-wheel/SKILL.md) | Install Holoscan SDK 5.x or compatible Holoscan Camera CUDA 13 Python wheels in an isolated environment, selecting published versions and supported backends. _Needs: app:GPU._ | Apache-2.0 |
 | [Hono Edge APIs](../skills/hono-edge-apis/SKILL.md) | Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime. | MIT |
 | [Instructor](../skills/instructor/SKILL.md) | Extract structured data from LLM responses with Pydantic validation, retry failed extractions automatically, parse complex JSON with type safety, and stream partial results with Instructor - battle-tested structured output library | MIT |
 | [IntelliJ Java Kotlin](../skills/intellij-java-kotlin/SKILL.md) | Guides Java and Kotlin development in IntelliJ IDEA with Gradle or Maven builds and CI-aligned checks. | MIT |
-| [Java Development](../skills/java-development/SKILL.md) | Apply Java project conventions and implementation practices. | MIT |
+| [Java Development](../skills/java-development/SKILL.md) | Writes and changes plain Java code so that it fits the project: its Java version, Maven or Gradle build, dependencies, style and tests, then runs the build. | MIT |
 | [Java Helidon](../skills/java-helidon/SKILL.md) | Get best practices for developing applications with Helidon 4 (SE and MP). | MIT |
 | [Java Hibernate JPA](../skills/java-hibernate-jpa/SKILL.md) | Diagnoses and fixes Hibernate ORM and Jakarta Persistence problems in plain Java, from N+1 queries to locking and caching. | MIT |
 | [Java JUnit](../skills/java-junit/SKILL.md) | Write Java tests with JUnit and appropriate assertions. | MIT |
@@ -287,7 +287,7 @@
 | [Kotlin Coroutines Expert](../skills/kotlin-coroutines-expert/SKILL.md) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. | MIT |
 | [Kotlin Spring Boot](../skills/kotlin-spring-boot/SKILL.md) | Design services using Kotlin and Spring Boot conventions. | MIT |
 | [LangChain Python](../skills/langchain-python/SKILL.md) | Guidance for building LangChain Python applications with runnable composition, chat models, caching, observability and security. | MIT |
-| [Laravel Development Workflow](../skills/laravel-development-workflow/SKILL.md) | Build and fix existing Laravel applications through root-cause diagnosis, repository-native implementation, regression coverage, and risk-based verification. | MIT |
+| [Laravel Development Workflow](../skills/laravel-development-workflow/SKILL.md) | Builds features and fixes bugs in an existing Laravel app: reads its routes, models and tests, finds the real cause, keeps to the style of the code and adds a test. | MIT |
 | [Laravel Expert](../skills/laravel-expert/SKILL.md) | Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean architecture, security, performance, and modern standards (Laravel 10/11+). | MIT |
 | [Lightweight Charts React Components](../skills/lightweight-charts-react-components/SKILL.md) | Recipes for building financial and trading charts in React with lightweight-charts components, series, indicators, live updates, and axes. | MIT |
 | [Lume](../skills/lume/SKILL.md) | Diagnose invisible LUME custom elements, camera placement and sizing in a web component scene. | CC-BY-4.0 |
@@ -450,8 +450,8 @@
 | [R Guidelines](../skills/r/SKILL.md) | Guidance for idiomatic, safe and maintainable R code, including tidyverse conventions, tooling and Quarto documents. | MIT |
 | [Rails Dev](../skills/rails-dev/SKILL.md) | Opinionated Ruby on Rails conventions for rich models, concerns, CRUD, state as records, and minimal dependencies. | MIT AND CC-BY-4.0 |
 | [Rayden Code](../skills/rayden-code/SKILL.md) | Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns | MIT |
-| [React](../skills/react/SKILL.md) | Component architecture, hooks and React 19 patterns. Load when building or refactoring React components, custom hooks, forms, or async UI. | MIT |
-| [React Best Practices (Performance)](../skills/react-best-practices-performance/SKILL.md) | Review React and Next.js rendering, data loading, and bundle performance. | MIT |
+| [React](../skills/react/SKILL.md) | Builds React 19 components, custom hooks, forms and async UI with ref as prop, typed props, error boundaries and useActionState, useFormStatus, useOptimistic and use(). | MIT |
+| [React Best Practices (Performance)](../skills/react-best-practices-performance/SKILL.md) | Makes React and Next.js apps faster: fewer re-renders, smaller bundles, data loaded in parallel and quicker server rendering, with a code example for each rule. | MIT |
 | [React Compiler Migration](../skills/react-compiler-migration/SKILL.md) | Migrates React files so the React Compiler can optimize them, using react-compiler-marker reports as the guide. | MIT |
 | [React Composition Patterns](../skills/react-composition-patterns/SKILL.md) | Design reusable component APIs with explicit composition and shared state. | MIT |
 | [React Container Presentation Component](../skills/react-container-presentation-component/SKILL.md) | Scaffolds React Container/Presentation components in src/components following the repository's TypeScript, Storybook, and SCSS conventions. | MIT |
@@ -553,8 +553,8 @@
 | [Svelte](../skills/svelte/SKILL.md) | Svelte 5 runes — $state, $derived, $effect, $props, $bindable, snippets, callback props, context. Load when writing Svelte 5 components or reactive modules. | MIT |
 | [Svelte 5 Coding Rules](../skills/svelte-5-coding-rules/SKILL.md) | Development standards for Svelte 5 and SvelteKit 2 apps covering runes, components, routing, accessibility, and performance. | MIT |
 | [SvelteKit](../skills/sveltekit/SKILL.md) | SvelteKit full-stack framework - file-based routing, load functions, form actions, server hooks, SSR/SSG, API routes, streaming, progressive enhancement. | MIT |
-| [Swift Concurrency](../skills/swift-concurrency/SKILL.md) | Covers Swift 6 concurrency, including async/await, actors, Sendable, task lifetimes, cancellation, and data-race fixes. | MIT |
-| [Swift Concurrency Expert](../skills/swift-concurrency-expert/SKILL.md) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. | MIT |
+| [Swift Concurrency](../skills/swift-concurrency/SKILL.md) | Writes and fixes race-free Swift 6 async code using async/await, actors, Sendable, isolation and task cancellation. | MIT |
+| [Swift Concurrency Expert](../skills/swift-concurrency-expert/SKILL.md) | Reviews and fixes Swift 6.2+ concurrency errors, actor isolation and Sendable violations, and stale state or late UI overwrites after await. | MIT |
 | [Swift Language](../skills/swift-language/SKILL.md) | Reference guide to the Swift language covering types, generics, protocols, memory, errors, macros and C++ interop. | MIT |
 | [Swift SwiftUI SwiftData](../skills/swift-swiftui-swiftdata/SKILL.md) | Coding rules for Swift, SwiftUI and SwiftData covering concurrency, state, persistence, UI and tests. | MIT |
 | [SwiftData](../skills/swiftdata/SKILL.md) | Covers SwiftData persistence for Apple apps, including models, queries, containers, migrations, CloudKit sync, and background work. | MIT |
@@ -594,7 +594,7 @@
 | [tRPC Fullstack](../skills/trpc-fullstack/SKILL.md) | Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, subscriptions, and Next.js/React integration patterns. | MIT |
 | [Tweenjs](../skills/tweenjs/SKILL.md) | Trace CreateJS TweenJS timelines and resolve conflicting target updates or duplicate ticks. | CC-BY-4.0 |
 | [Typesafe AI](../skills/typesafe-ai/SKILL.md) | Builds AI-powered software using TypeSafe System One models that return typed judgments and probabilities. _Needs: key:TypeSafe._ | MIT |
-| [TypeScript Expert](../skills/typescript-expert/SKILL.md) | TypeScript and JavaScript expert. | MIT |
+| [TypeScript Expert](../skills/typescript-expert/SKILL.md) | Fixes TypeScript errors and setup: confusing compiler messages, strict mode, tsconfig, missing types, imports not found, slow type checks and monorepos. | MIT |
 | [TypeScript Isolated Declaration Exports](../skills/typescript-isolated-declaration-exports/SKILL.md) | Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type check. | CC-BY-4.0 |
 | [TypeScript MCP Server Instructions](../skills/typescript-mcp-server-instructions/SKILL.md) | Apply conventions for a TypeScript MCP server. | MIT |
 | [TypeScript Type Patterns](../skills/typescript-type-patterns/SKILL.md) | Model types with generics, discriminated unions, and utility types. | MIT |
@@ -616,7 +616,7 @@
 | [Winforms Expert](../skills/winforms-expert/SKILL.md) | Creates, modifies, debugs, and reviews Windows Forms applications and Visual Studio Designer files. _Needs: app:Windows, ide._ | MIT |
 | [WinUI3](../skills/winui3/SKILL.md) | Gives WinUI 3 rules for XAML, threading, windowing, dialogs, testing, and avoiding legacy UWP APIs. | MIT |
 | [WinUI3 Migration Guide](../skills/winui3-migration-guide/SKILL.md) | Reference for migrating UWP apps to WinUI 3, mapping legacy UWP APIs to Windows App SDK equivalents. | MIT |
-| [WordPress](../skills/wordpress/SKILL.md) | Coding, security, i18n, and testing rules for WordPress plugins and themes. | MIT |
+| [WordPress](../skills/wordpress/SKILL.md) | Writes and reviews WordPress plugin and theme code for security, speed, translation, tests and the official coding standards, including the WordPress.org plugin directory rules. | MIT |
 | [WordPress Plugin Development](../skills/wordpress-plugin-development/SKILL.md) | WordPress plugin development workflow covering plugin architecture, hooks, admin interfaces, REST API, security best practices, and WordPress 7.0 features: Real-Time Collaboration, AI Connectors, Abilities API, DataViews, and PHP-only blocks. | MIT |
 | [WordPress Theme Development](../skills/wordpress-theme-development/SKILL.md) | WordPress theme development workflow covering theme architecture, template hierarchy, custom post types, block editor support, responsive design, and WordPress 7.0 features: DataViews, Pattern Editing, Navigation Overlays, and admin refresh. | MIT |
 | [Write Swift](../skills/write-swift/SKILL.md) | Write and review modern Swift with value types, concurrency, protocols, API design, memory management, and testing. | MIT |

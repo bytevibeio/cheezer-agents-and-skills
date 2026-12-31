@@ -1,6 +1,6 @@
 ---
 name: finance-calendar
-description: "Economic calendar skill that fetches real-time financial events from Forex Factory (traditional finance) and Coindar (crypto). Automatically pushes daily briefings to Feishu and Telegram at 08:00 and 20:00 Beijing time. Integrates with ai-daily-briefing for morning reminders."
+description: "Creates daily financial and crypto event briefings from Forex Factory and Coindar (API key needed), with Chinese labels and Beijing times, sent to Feishu and Telegram. Use when someone asks what economic or crypto events are ahead, wants a daily economic calendar briefing, or types 经济日历, 财经日历, FOMC, CPI 数据 or 非农. Covers rates, jobs, GDP and Bitcoin halvings."
 ---
 
 # Economic Calendar Skill (Forex Factory + Coindar)

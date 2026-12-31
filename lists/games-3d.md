@@ -209,7 +209,7 @@
 | [FPS Shooter](../skills/fps-shooter/SKILL.md) | Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. | Apache-2.0 |
 | [FreeCAD Scripts](../skills/freecad-scripts/SKILL.md) | Writes production-quality FreeCAD Python scripts for 3D geometry, parametric objects, workbench tools and GUI dialogs. | MIT |
 | [G Assist MCP Skill](../skills/g-assist-mcp-skill/SKILL.md) | Use this skill to check or change this machine's NVIDIA display and GPU settings, such as resolution, refresh rate, V-Sync, G-SYNC, brightness, color, and GPU performance. _Needs: mcp:g-assist, app:GPU, app:Windows._ | CC-BY-4.0 |
-| [Game AI](../skills/game-ai/SKILL.md) | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. | Apache-2.0 |
+| [Game AI](../skills/game-ai/SKILL.md) | Designs how enemies and other characters in a game see, decide and move: patrol, chase and attack states, sight and hearing, A* paths and steering, in any engine. | Apache-2.0 |
 | [Game Art](../skills/game-art/SKILL.md) | Game art principles. Visual style selection, asset pipeline, animation workflow. | MIT |
 | [Game Audio](../skills/game-audio/SKILL.md) | Game audio principles. Sound design, music integration, adaptive audio systems. | MIT |
 | [Game Bosses](../skills/game-bosses/SKILL.md) | Design, implement or debug a playable boss fight with readable tells, committed attacks, phase changes, counterplay and persistent rewards. | MIT |
@@ -219,7 +219,7 @@
 | [Game Dev Combat Animation](../skills/game-dev-combat-animation/SKILL.md) | Builds, fixes and reviews character combat animations using per-frame tests, camera checks and blind comparisons. | MIT |
 | [Game Dev Combat Skill Polish](../skills/game-dev-combat-skill-polish/SKILL.md) | Scores a game's combat skills and spells with blind judges, then polishes the weakest toward readability and art bars. _Needs: subagents._ | MIT |
 | [Game Development](../skills/game-development/SKILL.md) | Game development orchestrator. Routes by platform, dimension, and engine fit (web 2D/3D, hybrid DOM+canvas, narrative tools). | MIT |
-| [Game Engine](../skills/game-engine/SKILL.md) | Builds web-based games and game engines using HTML5 Canvas, WebGL and JavaScript. | MIT |
+| [Game Engine](../skills/game-engine/SKILL.md) | Builds web-based 2D and 3D games and game engines with JavaScript, HTML5 Canvas, WebGL, and frameworks including Phaser, Three.js, Babylon.js, and A-Frame. | MIT |
 | [Game Feel](../skills/game-feel/SKILL.md) | Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. | Apache-2.0 |
 | [Game Jam](../skills/game-jam/SKILL.md) | Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build before submitting. | Apache-2.0 |
 | [Game System Design Document](../skills/game-system-design-document/SKILL.md) | Section-by-section GDD authoring for one system — walks through each required section, cross-references dependencies. | MIT |
@@ -241,8 +241,8 @@
 | [glTF Sparse Accessor Override Audit](../skills/gltf-sparse-accessor-override-audit/SKILL.md) | Replay decoded SCALAR sparse overrides and compare the observed elements after the loader applies them. | CC-BY-4.0 |
 | [Godogen Asset Gen](../skills/godogen-asset-gen/SKILL.md) | Generate assets for a game, a video or any other project: images, transparent sprites and animated GIF sprites (GPT-Image-2.6, batched at half price), textured GLB models, rigged humanoids with generated moves. _Needs: key:OpenAI, app:Blender._ | MIT |
 | [Godogen Engine Guide](../skills/godogen-engine-guide/SKILL.md) | Building on Godot 4 (C# or GDScript), Bevy, Babylon.js, three.js or HTML: which to choose, installing its toolchain, the project sketch, build commands, headless capture to screenshots and video, and the traps that fail silently. | MIT |
-| [Godot 2D Movement](../skills/godot-2d-movement/SKILL.md) | Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test. _Needs: app:Godot._ | Apache-2.0 |
-| [Godot 3D Essentials](../skills/godot-3d-essentials/SKILL.md) | Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check. _Needs: app:Godot._ | Apache-2.0 |
+| [Godot 2D Movement](../skills/godot-2d-movement/SKILL.md) | Builds 2D character movement in Godot 4.7 with GDScript: platformer run and jump, top-down eight-way motion, slopes, one-way platforms and a headless landing test. _Needs: app:Godot._ | Apache-2.0 |
+| [Godot 3D Essentials](../skills/godot-3d-essentials/SKILL.md) | Sets up a 3D scene in Godot 4: camera, lights, sky and fog, materials, GridMap levels and rotations, and checks from the command line that things can be seen. _Needs: app:Godot._ | Apache-2.0 |
 | [Godot 4 GDScript](../skills/godot-4-gdscript/SKILL.md) | Prevents Godot 3 syntax in Godot 4 GDScript, covering annotations, await, setters, RPC, signals and Callables. | MIT |
 | [Godot 4 Migration](../skills/godot-4-migration/SKILL.md) | Specialized guide for migrating Godot 3.x projects to Godot 4 (GDScript 2.0), covering syntax changes, Tweens, and exports. | MIT |
 | [Godot Animation](../skills/godot-animation/SKILL.md) | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test. _Needs: app:Godot._ | Apache-2.0 |
@@ -393,7 +393,7 @@
 | [Three.js Lighting](../skills/threejs-lighting/SKILL.md) | Three.js lighting - light types, shadows, environment lighting. | MIT |
 | [Three.js Loaders](../skills/threejs-loaders/SKILL.md) | Three.js asset loading - GLTF, textures, images, models, async patterns. | MIT |
 | [Three.js Materials Lighting](../skills/threejs-materials-lighting/SKILL.md) | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. | Apache-2.0 |
-| [Three.js Scene](../skills/threejs-scene/SKILL.md) | Builds real-time 3D websites in three.js from code alone, with no model files. | MIT |
+| [Three.js Scene](../skills/threejs-scene/SKILL.md) | Builds real-time 3D scenes and websites in three.js entirely from code, with no imported model files. | MIT |
 | [Three.js Scene Setup](../skills/threejs-scene-setup/SKILL.md) | Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. | Apache-2.0 |
 | [Three.js Shaders](../skills/threejs-shaders/SKILL.md) | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. | MIT |
 | [Three.js Skills](../skills/threejs-skills/SKILL.md) | Create 3D scenes, interactive experiences, and visual effects using Three.js. | MIT |

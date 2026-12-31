@@ -37,7 +37,7 @@
 | [API Vector DB Weaviate](../skills/api-vector-db-weaviate/SKILL.md) | Weaviate vector database patterns with weaviate-client v3 -- collection management, vectorizer modules, hybrid search, filtering, generative search (RAG), multi-tenancy. | MIT |
 | [Apify Ecommerce](../skills/apify-ecommerce/SKILL.md) | Extract product data, prices, reviews, and seller information from any e-commerce platform using Apify's E-commerce Scraping Tool. _Needs: key:Apify._ | Apache-2.0 |
 | [Apify Ultimate Scraper](../skills/apify-ultimate-scraper/SKILL.md) | Use when asked to scrape public posts, reviews or listings via Apify. Select an Actor, check its schema and costs, then run an approved extraction and export CSV or JSON. _Needs: key:Apify._ | Apache-2.0 |
-| [Apify YouTube Transcript Scraper](../skills/apify-youtube-transcript-scraper/SKILL.md) | Get YouTube captions, timestamped quotations, SRT/VTT and translated transcripts for videos, channels and playlists through the harshmaur/youtube-transcript-scraper Apify Actor. _Needs: key:Apify._ | MIT |
+| [Apify YouTube Transcript Scraper](../skills/apify-youtube-transcript-scraper/SKILL.md) | Gets YouTube transcripts, timestamped quotations, subtitle files and, when available, translated transcripts for videos, channels and playlists through the Apify platform. _Needs: key:Apify._ | MIT |
 | [Appwrite](../skills/appwrite/SKILL.md) | Appwrite backend-as-a-service — Auth, TablesDB, Storage, Functions, Realtime, permissions model, typed client. | MIT |
 | [Arbor](../skills/arbor/SKILL.md) | Runs autonomous optimization loops that improve an artifact through a persistent hypothesis tree and isolated experiments. _Needs: subagents._ | MIT |
 | [Arize AI Provider Integration](../skills/arize-ai-provider-integration/SKILL.md) | Creates, reads, updates, and deletes Arize AI integrations that store LLM provider credentials for evaluators and other features. _Needs: key:Arize._ | MIT |
@@ -160,7 +160,7 @@
 | [Data Quality Audit](../skills/data-quality-audit/SKILL.md) | Systematically audit a dataset before modeling: nulls, leakage, duplicates, dtype lies, target contamination. | MIT |
 | [Data Quality Auditor](../skills/data-quality-auditor/SKILL.md) | Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation plan. | MIT |
 | [Data Quality Frameworks](../skills/data-quality-frameworks/SKILL.md) | Define dataset expectations and monitor pipeline data quality. | MIT |
-| [Data Storytelling](../skills/data-storytelling/SKILL.md) | Turn verified analysis into audience-specific charts and explanations. | MIT |
+| [Data Storytelling](../skills/data-storytelling/SKILL.md) | Turns finished numbers into a clear story for managers, investors or customers: the main message first, charts that fit, what it means and what to do next. | MIT |
 | [Data Viz](../skills/data-viz/SKILL.md) | Create data visualizations from the command line. Generate charts, graphs, and plots from CSV/JSON data without leaving the terminal. | MIT |
 | [Database Designer](../skills/database-designer/SKILL.md) | Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. | MIT |
 | [Database Migration](../skills/database-migration/SKILL.md) | Plan schema changes, backfills, compatibility checks, and rollback. | MIT |
@@ -229,7 +229,7 @@
 | [Evaluating Machine Learning Models](../skills/evaluating-machine-learning-models/SKILL.md) | Evaluate trained machine learning models with the right metrics and comparison logic. | MIT |
 | [Experiment Tracking Swanlab](../skills/experiment-tracking-swanlab/SKILL.md) | Provides guidance for experiment tracking with SwanLab. | MIT |
 | [Explaining Machine Learning Models](../skills/explaining-machine-learning-models/SKILL.md) | Explain trained machine learning models through feature attribution, local explanations, and behavior summaries. Use as an explicit/manual helper once a model already exists, not for training ownership, leakage auditing, or general ML strategy selection. | MIT |
-| [Exploratory Data Analysis](../skills/exploratory-data-analysis/SKILL.md) | Performs bounded local exploratory analysis of scientific data files with missingness, leakage and outlier checks. | MIT |
+| [Exploratory Data Analysis](../skills/exploratory-data-analysis/SKILL.md) | Takes a first look at a data file before modeling: missing values, outliers, odd distributions and leaks between training and test data, with a short report. | MIT |
 | [Extract Document Data](../skills/extract-document-data/SKILL.md) | Extract structured, grounded fields from documents — values cite their page, missing values abstain instead of hallucinating. | Apache-2.0 |
 | [Fabric Lakehouse](../skills/fabric-lakehouse/SKILL.md) | Explains Microsoft Fabric Lakehouse concepts and offers guidance for designing, building, and optimizing Lakehouse solutions. | MIT |
 | [FAISS](../skills/faiss/SKILL.md) | Explains FAISS, a library for efficient similarity search and clustering of dense vectors, with GPU acceleration and multiple index types. | MIT |
@@ -249,7 +249,7 @@
 | [Fine Tuning Openvla Oft](../skills/fine-tuning-openvla-oft/SKILL.md) | Fine-tunes and evaluates OpenVLA-OFT and OpenVLA-OFT+ robot policies with LoRA, continuous action heads and FiLM on LIBERO and ALOHA. _Needs: app:GPU._ | MIT |
 | [Fine Tuning Serving Openpi](../skills/fine-tuning-serving-openpi/SKILL.md) | Fine-tunes and serves OpenPI robot-policy models with JAX or PyTorch for robot manipulation tasks. _Needs: app:GPU._ | MIT |
 | [Fine Tuning with TRL](../skills/fine-tuning-with-trl/SKILL.md) | Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/GRPO for reward optimization, and reward model training. _Needs: app:GPU._ | MIT |
-| [Finetune LLM](../skills/finetune-llm/SKILL.md) | Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke test, train instrumented, verify with a neutral evaluator. _Needs: app:GPU._ | MIT |
+| [Finetune LLM](../skills/finetune-llm/SKILL.md) | Produces a fine-tuned LLM adapter that fits the measured GPU memory, with held-out loss and provenance, using LoRA, QLoRA, Unsloth, TRL, Soup or MLX. _Needs: app:GPU._ | MIT |
 | [Finetuning Method Selection](../skills/finetuning-method-selection/SKILL.md) | Decides whether fine-tuning is warranted and routes to the right method and base-model size class. | MIT |
 | [Firebase](../skills/firebase/SKILL.md) | Firebase backend-as-a-service — Firestore, Authentication, Cloud Functions v2, Storage, Hosting, Admin SDK, security rules, emulator suite. | MIT |
 | [Firecrawl Scraper](../skills/firecrawl-scraper/SKILL.md) | Extract relevant content from authorized public URLs with an existing Firecrawl connector. _Needs: mcp:firecrawl._ | CC-BY-4.0 |

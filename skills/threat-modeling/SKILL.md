@@ -1,8 +1,6 @@
 ---
 name: threat-modeling
-description: Conduct threat modeling using STRIDE methodology. Identify threats, assess
-  risks, and design security controls. Use when designing secure systems or assessing
-  application security.
+description: "Finds security threats to a system with the STRIDE method, rates how likely and how harmful each one is, and proposes controls, using data flow diagrams and worksheets. Use when asked what could be attacked in a system, or for a threat model of a new design, an architecture change or a third-party integration, before a security audit or after an incident. Needs a description or diagram of the system."
 category: security
 risk: critical
 license: MIT

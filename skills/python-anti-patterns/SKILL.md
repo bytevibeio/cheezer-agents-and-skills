@@ -1,6 +1,6 @@
 ---
 name: python-anti-patterns
-description: Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, before finalizing implementations, or when debugging issues that might stem from known bad practices.
+description: "Reviews Python code for common anti-patterns in retries, configuration, architecture, error handling, resources, types and tests. Use when reviewing Python code before a merge, finalizing an implementation, debugging odd problems, learning best practices, refactoring legacy code or setting team coding standards. Not for guidance on positive design patterns or architecture."
 ---
 
 # Python Anti-Patterns Checklist
@@ -348,3 +348,5 @@ Before finalizing code, verify:
 | Blocking in async | Async-native libraries |
 | Missing types | Type annotations on all public APIs |
 | Only happy path tests | Test errors and edge cases |
+
+<!-- Changed by Cheezer AI. -->

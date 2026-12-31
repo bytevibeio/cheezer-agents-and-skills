@@ -1,7 +1,6 @@
 ---
 name: professional-proofreader
-description: >
-    Use when a user asks to "proofread", "review and correct", "fix grammar", "improve readability while keeping my voice", and to proofread a document file and save an updated version.
+description: "Corrects spelling, grammar, punctuation and unclear sentences in a text or document, keeps the voice of the writer and lists what was changed. Use when somebody asks to proofread, correct or polish an email, letter, article, essay or a Word, PDF or text file, even a few lines. Not for writing new text or for button and error texts in an app."
 risk: safe
 license: MIT
 ---

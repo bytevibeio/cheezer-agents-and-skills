@@ -1,6 +1,6 @@
 ---
 name: webapp-testing
-description: Use this skill to verify a change in a local web app and to diagnose a broken or blank page. The skill opens the app in a real browser. It collects console errors, failed requests, and screenshots as evidence. Then it finds the cause in the code and confirms the fix. Use it when the user asks if a UI change works or reports a UI bug, a blank page, console errors, or failed requests. Do not use it to write a committed test suite, unit tests, API tests, or native mobile tests.
+description: "Opens a local web app in a real browser, reads console errors, failed requests and screenshots, finds the cause in the code and confirms the fix. Use when a local page is blank or broken, a button does nothing or the console shows errors, or to check that a UI change works, even a tiny one. Not for writing unit tests or a test suite."
 compatibility: 'Requires Node.js 22 or later. Requires a shell or the Playwright MCP server. Needs a running local web app. Needs network access once to install @playwright/cli.'
 ---
 
@@ -76,3 +76,5 @@ Use this template.
 - Network: <failed requests or "none">
 - Cause and fix: <file:line and the change, or "none">
 ```
+
+<!-- Changed by Cheezer AI. -->
